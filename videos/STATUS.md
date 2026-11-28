@@ -1,5 +1,64 @@
 # Video status log
 
+## 29 November 2026 · integrate the recent transcript/exercise fixes
+
+Source: live PR #4 head c3d14b9e23ce1b1a17ec8d791bd34f78d38b61a0;
+freshly fetched exact commit/tree into isolated codex/video-* worktree.
+Read main README, #1 README/AGENTS/ROADMAP/source registry/full FFT notebook,
+video README/latest status and open #1–4. Main/video have no root
+AGENTS/ROADMAP; #1–4 remain open/unmerged, #4 draft with no feedback.
+Continue codex/video-teaser-pacing/PR #4; no new external PR stack.
+
+Bounded increment: close the combined-regression evidence gap after the
+recent transcript message and overhead-feedback/precision fixes. Previous
+focused results are retained; this is the first new full-suite receipt for
+their combined current tree, not a new candidate, feature or release approval.
+
+Created a fresh local environment using uv sync --locked; Pillow 12.3.0
+and uv.lock retained. CPython 3.12.14, uv 0.13.9; imports resolve to THIS
+worktree and its environment. Install's hardlink warning fell back to a
+successful copy. System runtime/FFmpeg/fonts and possible cache remain
+shared: not a clean-host, cold-cache or cross-platform test.
+
+Actual command from videos/:
+uv run --locked python -m unittest discover -p 'test_*.py'
+Result: 192 tests passed in 90.714s, OK, no skips reported.
+This exercises the new feedback/precision cases alongside existing
+render-source/frame-fit and synthetic media fixtures. Existing Pillow
+getdata deprecation warnings remain non-fatal; no dependency upgrade.
+CLI "choose a new output file" messages occur in expected overwrite-rejection
+tests, not a failed suite or lost evidence.
+
+Generated overhead, descriptive transcript, review HTML, rehearsal script,
+source contrast and caption-pacing --check commands all pass.
+Node 24.22.3 DOM-shim logic tests pass; these are not real-browser/native
+media/keyboard/accessibility checks. Twenty-six local link occurrences
+resolve across README, current playback worksheet, text/frame comparison
+and overhead exercise; no external access, anchor or content validation
+is implied. Whitespace and clean-before-log checks pass.
+
+File changed: this status log ONLY. No production/test/scene/model/lesson/
+caption/transcript/exercise text, dependency/lock, archived evidence, package,
+notebook or research change. Test fixtures render/decode local synthetic
+media; no new review-movie render, pixel/equation/clipping inspection,
+candidate full-decode/hash recheck, normal-speed/device playback or speech-
+sync evidence is claimed. The review film is unchanged and silent.
+
+Official Pillow about/licensing context and FFmpeg legal page rechecked:
+https://pillow.readthedocs.io/en/stable/about.html and
+https://ffmpeg.org/legal.html. Current system FFmpeg is 7.1.5-0+deb13u1,
+GPL-enabled with libx264; no binaries/fonts bundled. Existing build/font/
+codec caveats remain, no new tool choice or blanket commercial clearance.
+No paid service, voice, private/operator data, deployment/Open Notebook
+assumption, publishing, merge, account/sharing change or new automation.
+
+Next: full intended-device playback and human text-equivalence feedback,
+then one observed issue/release-design recommendation. Gates remain human
+math/editorial/rights, accessible playback, audio choice/retiming, source-only
+adoption, parent reconciliation, authorized review route and exact-version
+publication approval. No technical render blocker; a passing integrated
+suite does not turn the rendered test into a finished reviewed video.
+
 ## 28 November 2026 · evening, refuse false printed exercise equalities
 
 Source: live PR #4 head 268b08d50e32967ea866abc53ca51dfe108d22d8;
