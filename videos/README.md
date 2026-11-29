@@ -134,7 +134,8 @@ manager; do not assume byte-for-byte output on every machine.
   provenance hashes and input/no-overwrite guards; no device approval.
 - `fft-latency/review-version.json` / `test_package.py`: current candidate
   identity, title template and credited-source consistency; no publishing authority.
-- `STATUS.md`: provenance, actual validation and next bounded task.
+- [Short status log](STATUS.md): current provenance, validation and next task;
+  [dated archive](STATUS_ARCHIVE.md) preserves earlier receipts and decisions.
 
 The script is the ordered caption text in `lesson.json`, after expanding its
 numeric placeholders (also readable in generated VTT). `load_lesson()` is the
