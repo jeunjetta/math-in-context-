@@ -37,6 +37,41 @@ class OverheadCheckTests(unittest.TestCase):
             with self.subTest(h=h),self.assertRaises(ValueError):
                 o.evaluate(self.lesson,h)
 
+    def test_exact_model_grid_break_even_and_time_unit_invariance(self):
+        # Independent sequential accounting, not the production metrics helper.
+        # These are synthetic algebra cases, not latency measurements.
+        cases = 0
+        for baseline in (100, 200, 400):
+            for share in (F(1,4), F(1,2), F(3,4)):
+                fourier = baseline * share
+                for gain in (2, 2.5, 4):
+                    s = F(str(gain))
+                    saving = fourier * (1 - 1/s)
+                    for h, outcome in ((F(0), 'faster'), (saving/2, 'faster'),
+                                       (saving, 'break-even'),
+                                       (saving+F(1,100), 'slower')):
+                        with self.subTest(baseline=baseline, share=share, gain=gain, h=h):
+                            model = dict(baseline_ms=baseline, fourier_ms=int(fourier),
+                                         kernel_speedup=gain)
+                            expected = (baseline-fourier) + fourier/s + h
+                            before = copy.deepcopy(model)
+                            row = o.evaluate(model, float(h))
+                            self.assertEqual(row['total'], expected)
+                            self.assertEqual(row['saved'], saving-h)
+                            self.assertEqual(row['break_even'], saving)
+                            self.assertEqual(row['speedup'], F(baseline)/expected)
+                            self.assertEqual(row['outcome'], outcome)
+                            scaled = dict(model, baseline_ms=10*baseline,
+                                          fourier_ms=10*int(fourier))
+                            other = o.evaluate(scaled, float(10*h))
+                            for key in ('total', 'saved', 'break_even', 'overhead'):
+                                self.assertEqual(other[key], 10*row[key])
+                            self.assertEqual(other['speedup'], row['speedup'])
+                            self.assertEqual(other['outcome'], outcome)
+                            self.assertEqual(model, before)
+                            cases += 1
+        self.assertEqual(cases, 108)
+
     def test_feedback_uses_actual_speedup_not_always_halving(self):
         for baseline,fourier,gain,new_fourier,total,saving in (
                 (200,100,4,25,133,75), (100,20,2.5,8,96,12)):

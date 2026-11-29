@@ -4,6 +4,48 @@ Current review: [the complete source-only draft](fft-latency/SOURCE_PLAYBACK_REV
 It remains unadopted and unapproved. [History through 28 November 2026](STATUS_ARCHIVE.md)
 preserves earlier copies, tests and decisions; it is not the current review request.
 
+## 30 November 2026 · exact arithmetic reuse cross-check
+
+Source: live PR #4 head cbb8289c1530a1b82ab9b64a7974793124e03e41;
+fresh exact-head codex/video-* worktree. Read main README/inventory,
+#1 README/AGENTS/ROADMAP/source registry/full FFT notebook, current video
+README/status and open #1–4. Main/video lack root AGENTS/ROADMAP; #1–4
+remain open/unmerged, #4 draft with no combined feedback. Continue existing
+codex/video-teaser-pacing / PR #4, not a new external PR stack.
+
+Bounded increment: one regression test independently reconstructs sequential
+time accounting across 108 synthetic cases: three baselines, three Fourier
+shares, three gains, and four overhead positions (zero, below break-even,
+exactly break-even and above). Each case also multiplies ALL times by ten
+and checks unchanged speedup/outcome and proportionally scaled times/saving.
+216 evaluate calls; exact Fraction oracle does not call production metrics.
+Input dictionaries stay unchanged. No defect found in the current evaluator;
+this extends the guard for reuse beyond the two earlier hand-picked models.
+It is not measured latency, a numerical-stability test or a learner study.
+
+Files: test_overhead_check.py and this log only. Validation from videos/:
+python3 -m unittest test_overhead_check -v: nine tests pass in 0.017s,
+including the new 108-case grid. Generated overhead text --check and final
+whitespace checks pass. Previous full-suite receipt remains historical;
+no new full-suite, render/decode, frame/clipping/equation inspection,
+device/normal-speed playback, accessibility or audio-sync evidence claimed.
+Movie, renderer/models, captions, exercise wording, identities, dependencies/
+lock, notebooks and research remain unchanged. No new candidate or variant.
+
+Official Python Fraction docs and Pillow about/licensing context checked
+30 November: https://docs.python.org/3/library/fractions.html and
+https://pillow.readthedocs.io/en/stable/about.html. Existing pinned renderer
+and build/font/codec caveats retained; no new tool/licensing choice, bundled
+asset, voice, paid service or blanket commercial clearance.
+
+Next: collect complete intended-device playback/text-equivalence feedback
+on the SAME source-only review copy, then address one observed issue.
+Exact blockers remain human math/editorial/rights, accessible playback,
+audio choice/retiming, source-only adoption, parent reconciliation, authorized
+review route and exact-version publication approval. No technical rendering
+blocker. Nothing published, merged, deployed, purchased or shared; no account
+change, private/operator data, assumed Open Notebook deployment or automation.
+
 ## 29 November 2026 · evening, keep the working status short
 
 Source: live PR #4 head a2b5500c0f6dc8258888e26078f8956ec45e3c99;
