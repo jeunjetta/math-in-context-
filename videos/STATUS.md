@@ -4,6 +4,42 @@ Current review: [the complete source-only draft](fft-latency/SOURCE_PLAYBACK_REV
 It remains unadopted and unapproved. [History through 28 November 2026](STATUS_ARCHIVE.md)
 preserves earlier copies, tests and decisions; it is not the current review request.
 
+## 1 December 2026 · carry review-access instructions into the PR entry
+
+Source: live #4 head 7152f62bbabec1d02ad42761c727c358bfcaf2c0; fresh
+exact-head codex/video-* worktree. Read main README, #1 README/AGENTS/
+ROADMAP/source registry/FFT notebook, video README/status, verification and
+handoff sources, and open #1–4. Main/video root instructions remain absent;
+#1–4 open/unmerged, #4 draft with no combined feedback. Continue existing #4.
+
+Found an actual propagation gap: the PR opening still pinned the older
+23 November worksheet, bypassing the new access/not-checked/mismatch paths.
+Update tracked PR_HANDOFF.md and the live #4 opening to one immutable source
+snapshot (7152f62...), including those paths. No new movie or review request.
+Preserved the entire historical PR suffix byte-for-byte; fetched the updated
+live body and compared it exactly with the intended replacement.
+
+Files: fft-latency/PR_HANDOFF.md, test_package.py and this status log;
+only PR body metadata changed externally. Seven focused package tests pass
+in 0.026s. New static guard checks one explicit source snapshot across all
+six immutable links and the access/identity/nonapproval wording. All six
+target paths exist at that named commit; this is not external access or
+anchor/content validation. Final whitespace check passes. No full-suite rerun.
+
+Movie/captions, scene/model/render code, descriptions/exercise text,
+archived media evidence, dependency/lock, notebooks and research unchanged.
+No new encode/decode, frame/equation/clipping, normal-speed/device playback,
+audio synchronization, accessibility or rights approval. No renderer/license
+choice, asset/voice, purchase, private link or sharing permission added.
+
+Next: complete intended-device playback of the SAME source-only copy, or
+record a truthful access/identity blocker; address one observed issue.
+Human math/editorial/rights, accessible playback, audio choice/retiming,
+source-only adoption, parent reconciliation, authorized review route and
+exact-version publication approval remain open. No technical render blocker.
+Nothing published/merged/deployed; no account/settings change, private or
+operator data, Open Notebook deployment assumption or new automation.
+
 ## 30 November 2026 · evening, distinguish file access from playback evidence
 
 Source: live PR #4 head 9d2d4c0f922007ea79026ef0943048414475f501;

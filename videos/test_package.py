@@ -106,6 +106,21 @@ class PackageTests(unittest.TestCase):
             self.assertNotIn(private_marker, sheet)
         # Text contract only: not live access, hash acceptance, playback or approval.
 
+    def test_pr_entry_links_one_explicit_snapshot_and_preserves_access_limits(self):
+        entry = (ROOT / "fft-latency/PR_HANDOFF.md").read_text()
+        baseline = re.search(r'Summary source baseline: `([0-9a-f]{40})`', entry).group(1)
+        refs = re.findall(r'https://github.com/jeunjetta/math-in-context-/blob/([0-9a-f]{40})/', entry)
+        self.assertGreaterEqual(len(refs), 6)
+        self.assertEqual(set(refs), {baseline})
+        self.assertIn(f'/blob/{baseline}/videos/fft-latency/SOURCE_PLAYBACK_REVIEW.md', entry)
+        for phrase in ('not checked', 'file unavailable', 'copy mismatch',
+                       'not a local verification result', 'not approved for publication'):
+            # Markdown line wrapping must not change the response choices.
+            self.assertIn(phrase, ' '.join(entry.split()))
+        for private_marker in ('chatgpt.com/library', 'libfile_', 'file://'):
+            self.assertNotIn(private_marker, entry)
+        # Static consistency, not a live-PR/body, link-access or playback test.
+
 
 if __name__ == "__main__":
     unittest.main()
