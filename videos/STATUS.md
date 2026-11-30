@@ -4,6 +4,46 @@ Current review: [the complete source-only draft](fft-latency/SOURCE_PLAYBACK_REV
 It remains unadopted and unapproved. [History through 28 November 2026](STATUS_ARCHIVE.md)
 preserves earlier copies, tests and decisions; it is not the current review request.
 
+## 30 November 2026 · evening, distinguish file access from playback evidence
+
+Source: live PR #4 head 9d2d4c0f922007ea79026ef0943048414475f501;
+fresh exact-head codex/video-* worktree. Read current main README/inventory,
+#1 README/AGENTS/ROADMAP/source registry/FFT notebook, video README/status,
+current source-only worksheet and sampled text comparison. Main/video lack
+root AGENTS/ROADMAP. #1–4 remain open/unmerged; #4 draft, feedback empty.
+Continue codex/video-teaser-pacing / PR #4; no new external PR stack.
+
+Bounded handoff fix: the worksheet formerly requested an "Exact filename/hash"
+without distinguishing the printed reference from a locally checked hash.
+Now separate file access, filename and hash-check status; allow "not checked"
+for nontechnical feedback without implying verification. Add file-unavailable
+and copy-mismatch stop paths, no invented timestamps for access problems,
+no substitution of an older movie/text for playback, and no private links,
+local paths or account screenshots in public feedback. This does not assert
+that a reviewer lacks access or create/grant a download route.
+
+Files: fft-latency/SOURCE_PLAYBACK_REVIEW.md, test_package.py and this log.
+Validation from videos/: python3 -m unittest test_package -v;
+six tests pass in 0.027s. New guard checks the worksheet's reference identity,
+separate access/checked/not-checked choices, retained nonapproval wording and
+absence of private artifact links. Text contract only, not real-player or
+live-access validation. Twenty-six relative link occurrences across video
+README/worksheet resolve; external links, anchors and content not tested.
+Final whitespace check passes. No full-suite rerun claimed.
+
+Movie, captions, transcript, lesson/model/render code, archived evidence,
+dependencies/lock, notebook and research unchanged. No render/decode, new
+frame/equation/clipping inspection, human/device playback, accessibility,
+speech-sync or licensing clearance. No new tool choice, asset or voice.
+
+Next: obtain a complete intended-device pass on the SAME exact source-only
+copy, or a truthful access/identity blocker, then address one observed issue.
+Gates remain human math/editorial/rights, accessible playback, audio choice/
+retiming, source-only adoption, parent reconciliation, authorized review route
+and exact-version publication approval. No technical render blocker. Nothing
+published, merged, purchased, deployed or shared; no account/settings change,
+private/operator data, assumed Open Notebook deployment or new automation.
+
 ## 30 November 2026 · exact arithmetic reuse cross-check
 
 Source: live PR #4 head cbb8289c1530a1b82ab9b64a7974793124e03e41;

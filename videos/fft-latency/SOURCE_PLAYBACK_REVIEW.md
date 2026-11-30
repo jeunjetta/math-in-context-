@@ -13,6 +13,18 @@ File: **fft-source-only-review.mp4**, 732,406 bytes, 80 seconds,
 `790584a85d73529c882106a0202a26fbdd512018433441d8088f5ad069dbeb5e`.
 The review file was supplied separately. No public video link, download,
 new sharing grant or installation is provided by this sheet.
+If you do not have the file, report **cannot assess — file unavailable**.
+Do not substitute an older movie or treat the text alternative as a playback
+review. No timestamp is needed for an access problem; do not post private
+download links, local paths or account screenshots. The exact copy must be
+supplied through an authorized route before playback can be assessed.
+
+The hash above is the **reference hash**, not evidence that your local file
+was checked. Computing a hash is optional for nontechnical feedback: mark
+**not checked** if you did not verify it, and label any observations accordingly.
+If a checked hash differs, stop and report **cannot assess — copy mismatch**;
+do not relabel the different file or overwrite archived evidence.
+
 Use the existing file in a trusted local player at your normal viewing size.
 Watch once at normal speed without pausing/seeking; then revisit trouble spots.
 If the player cannot display it at a useful size, mark **cannot assess**.
@@ -36,7 +48,9 @@ points to public notebook source, **not** a deployed interactive lesson.
 
 Copy this public-safe response format; do not include operator data:
 
-> Exact filename/hash: …
+> File access: available / unavailable / cannot open
+> Local filename (or unknown): …
+> Local hash: checked and matches / checked and differs / not checked
 > Entire 0–80 s watched at normal speed: yes/no
 > Device/player and approximate viewing width (or unknown): …
 > Window/timestamp: … / observed issue: … / effect on understanding: …

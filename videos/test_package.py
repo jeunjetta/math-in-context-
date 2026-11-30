@@ -92,6 +92,20 @@ class PackageTests(unittest.TestCase):
         self.assertIn("ADD_APPROVED_VIDEO_URL_BEFORE_PUBLICATION", self.article)
         self.assertIn("not evidence for the invented timing numbers", self.review)
 
+    def test_source_playback_separates_access_identity_and_observation(self):
+        sheet = (ROOT / "fft-latency/SOURCE_PLAYBACK_REVIEW.md").read_text()
+        identity = json.loads((ROOT / "fft-latency/source-only-review/render-report.json").read_text())
+        self.assertIn(identity['sha256'], sheet)
+        for phrase in ('reference hash', 'not checked', 'file unavailable',
+                       'copy mismatch', 'No timestamp is needed for an access problem',
+                       'Entire 0–80 s watched at normal speed: yes/no',
+                       'Recommendations do not authorize publication'):
+            self.assertIn(phrase, sheet)
+        self.assertNotIn('> Exact filename/hash:', sheet)
+        for private_marker in ('chatgpt.com/library', 'libfile_', 'file://'):
+            self.assertNotIn(private_marker, sheet)
+        # Text contract only: not live access, hash acceptance, playback or approval.
+
 
 if __name__ == "__main__":
     unittest.main()
