@@ -7,7 +7,9 @@ movie, canonical captions, review identity or publication package. The live
 lesson release dependency is unchanged. No deployment, grid telemetry or
 operational claim is added.
 
-[Watch the exact draft](https://chatgpt.com/library?file_id=libfile_a2459d2512648191a7db2d85689143e9&account_id=personal).
+The review copy was supplied separately; this public note provides no download
+link or sharing grant. Owner-only review link removed 1 December 2026;
+the historical media evidence below is unchanged.
 MP4 SHA256: `c6735b9bc729204db6c6238ecda204d22643489807a918dee92c8115eee65f79`.
 Do not treat this excerpt as a complete educational video: the 100→90 ms
 calculation and four distinctions are taught earlier in the existing pilot.

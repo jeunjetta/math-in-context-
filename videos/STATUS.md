@@ -4,6 +4,48 @@ Current review: [the complete source-only draft](fft-latency/SOURCE_PLAYBACK_REV
 It remains unadopted and unapproved. [History through 28 November 2026](STATUS_ARCHIVE.md)
 preserves earlier copies, tests and decisions; it is not the current review request.
 
+## 1 December 2026 · evening, remove owner-only links from public handoffs
+
+Source: live #4 head 1266548d374bb1a642b2ef9bbb069c8878e6aecf; fresh
+exact-head codex/video-* worktree. Read main README, #1 README/AGENTS/
+ROADMAP/source registry/FFT notebook, current video README/status, optional
+review player and excerpt/verification sources, and open #1–4. Main/video
+root instructions remain absent; #1–4 open/unmerged, #4 draft, feedback empty.
+Continue existing codex/video-teaser-pacing / PR #4.
+
+Found the same owner-only review-file URL in an older public excerpt note
+and one historical PR entry. Removed both references, replacing them with
+explicit separately-supplied-copy/no-public-download wording. No access
+permission changed or public media route created. The excerpt SHA256,
+technical evidence and all other PR text remain unchanged. Fetched the live
+PR body after editing and verified exact equality to the intended one-link
+replacement; reversing just that replacement recovers the previous body.
+
+Files: fft-latency/SOURCE_ENDCARD_EXCERPT.md, test_package.py, this log;
+external change only to that PR-body reference. Added a narrow literal
+reference guard over 112 public Markdown/JSON/HTML files, excluding local
+outputs, environments, dependencies and caches. Failure reports a path,
+not the offending document text. This is NOT a complete secrets/privacy
+certification, a history purge or a check of every repository/PR.
+
+Validation from videos/: python3 -m unittest test_package
+test_fft_source_endcard_media test_verify_source_ending -v;
+18 tests pass in 0.120s, including unchanged excerpt source/caption/evidence
+identities and input/no-overwrite guards. The expected overwrite-rejection
+CLI message is a passing negative test. Final whitespace check passes.
+No full-suite, new render/decode, frame/equation/clipping inspection,
+normal-speed/device playback, accessibility or speech-sync review claimed.
+
+Movie, captions, scene/model/render/verification code, archive evidence,
+dependencies/lock, notebooks and research unchanged. No new tool/license
+choice, asset, voice or commercial clearance. Next: intended-device playback
+of the SAME full source-only copy, or a truthful access/identity blocker,
+then one observed fix. Human math/editorial/rights, accessible playback,
+audio choice/retiming, source-only adoption, parent reconciliation, authorized
+review route and exact-version publication approval remain open. No technical
+render blocker. Nothing published/merged/deployed/purchased; no account or
+sharing change, private/operator data, Open Notebook assumption or automation.
+
 ## 1 December 2026 · carry review-access instructions into the PR entry
 
 Source: live #4 head 7152f62bbabec1d02ad42761c727c358bfcaf2c0; fresh

@@ -121,6 +121,25 @@ class PackageTests(unittest.TestCase):
             self.assertNotIn(private_marker, entry)
         # Static consistency, not a live-PR/body, link-access or playback test.
 
+    def test_public_documents_do_not_embed_owner_only_review_links(self):
+        private = re.compile(r'https?://chatgpt\.com/library\b|oai-library://|\blibfile[_-][A-Za-z0-9_-]+')
+        checked = 0
+        for path in ROOT.rglob('*'):
+            relative = path.relative_to(ROOT)
+            if (path.suffix not in {'.md', '.json', '.html'}
+                    or set(relative.parts) & {'out', '.venv', '__pycache__', 'node_modules', '.git'}):
+                continue
+            with self.subTest(path=str(relative)):
+                self.assertFalse(bool(private.search(path.read_text())),
+                                 'Owner-only review reference found; inspect locally')
+            checked += 1
+        self.assertGreater(checked, 0)
+        excerpt = (ROOT / 'fft-latency/SOURCE_ENDCARD_EXCERPT.md').read_text()
+        report = json.loads((ROOT / 'fft-latency/source-ending-excerpt/render-report.json').read_text())
+        self.assertIn(report['sha256'], excerpt)
+        self.assertIn('no download', excerpt)
+        # Narrow literal scan only: no secrets certification or live-access check.
+
 
 if __name__ == "__main__":
     unittest.main()
