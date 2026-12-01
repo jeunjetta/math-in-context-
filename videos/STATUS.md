@@ -4,6 +4,53 @@ Current review: [the complete source-only draft](fft-latency/SOURCE_PLAYBACK_REV
 It remains unadopted and unapproved. [History through 28 November 2026](STATUS_ARCHIVE.md)
 preserves earlier copies, tests and decisions; it is not the current review request.
 
+## 2 December 2026 · recover the complete review copy for direct handoff
+
+Source: live PR #4 head 0f48bd9e434604ab4438178d09f11522183940dc;
+fresh exact-head codex/video-* worktree, continuing
+codex/video-teaser-pacing / PR #4. Read current main/project README,
+#1 AGENTS/ROADMAP/source registry/FFT notebook, video README/status,
+source-only worksheet and verifier; inspected open PRs #1–4 and #4 feedback.
+#1 remains unmerged; #4 remains draft with no new feedback. No research edits.
+
+Recovered the existing full fft-source-only-review.mp4 for a direct owner
+handoff in this run. This is the SAME 80-second, silent, unadopted copy,
+not a new render, the ten-second ending excerpt or older v7. Movie size
+732,406 bytes; SHA256
+790584a85d73529c882106a0202a26fbdd512018433441d8088f5ad069dbeb5e.
+No private file IDs, download URLs or local recovery paths are committed.
+Recovery and technical verification do not prove that the chat player or
+a reviewer's intended device can play it successfully.
+
+Files: this log and fft-latency/source-only-review/copy-check-20261202.json.
+The new dated receipt preserves the earlier receipt without replacement.
+From videos/: uv sync --locked; uv run --locked python
+verify_source_review.py <recovered-local-movie> --out <new-local-report>;
+uv run --locked python -m unittest test_verify_source_review test_package -v.
+All 17 focused tests pass in 0.086s; the overwrite-rejection CLI error is an
+expected negative test. Fresh environment: Python 3.12.16, pinned Pillow
+12.3.0; external FFmpeg/FFprobe 7.1.5-0+deb13u1. The exact movie/caption,
+pinned manifest, resolved lesson and all twelve render-source identities
+match; all 1,920 frame timestamps and media properties pass and a complete
+error-stop decode succeeds. publication_approved remains false.
+No full-suite, new encode, OCR/pixel/clipping/equation inspection,
+normal-speed/device playback, accessibility or speech-sync review claimed.
+After adding the receipt/log, eight package tests pass in 0.096s;
+final whitespace check passes.
+
+Rechecked official https://ffmpeg.org/ffprobe.html and
+https://ffmpeg.org/legal.html. Existing renderer and license caveats unchanged;
+no new tool choice, dependency/lock change, asset, voice or commercial clearance.
+Movie/captions/model/render sources, notebooks and research unchanged.
+Next: Karin watches this exact complete copy once at normal speed, especially
+49–61 s and 70–80 s, then records one concrete issue or cannot assess.
+No technical decode blocker; actual intended-device playback and feedback
+remain unverified. Human math/editorial/rights, accessibility, audio choice/
+retiming, source-only adoption, parent reconciliation, authorized review
+route and exact-version publication approval stay open. Nothing published,
+merged, deployed or purchased; no account/sharing change, Open Notebook
+deployment assumption, private/operator data or new automation.
+
 ## 1 December 2026 · evening, remove owner-only links from public handoffs
 
 Source: live #4 head 1266548d374bb1a642b2ef9bbb069c8878e6aecf; fresh
