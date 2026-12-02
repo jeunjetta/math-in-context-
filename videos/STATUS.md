@@ -4,6 +4,62 @@ Current review: [the complete source-only draft](fft-latency/SOURCE_PLAYBACK_REV
 It remains unadopted and unapproved. [History through 28 November 2026](STATUS_ARCHIVE.md)
 preserves earlier copies, tests and decisions; it is not the current review request.
 
+## 2 December 2026 · evening, self-contained descriptive reading view
+
+Source: live PR #4 head 585f0c9fdb5045a9aa4d9edc6efaa3d7ff659a32;
+fresh exact-head codex/video-* worktree, continuing the existing
+codex/video-teaser-pacing / PR #4. Read current main README/inventory,
+#1 README/AGENTS/ROADMAP/source registry/FFT notebook, video README/status,
+descriptive-transcript data/generator/tests and source-only handoffs.
+Main/video root AGENTS/ROADMAP remain absent. Open #1–4 unchanged/unmerged;
+#4 is draft, combined feedback empty. No research work performed.
+
+Added a self-contained HTML reading view of the SAME source-only descriptive
+alternative, not a new movie/candidate, narration or revised lesson text.
+It derives all eight scene descriptions, 19 cue texts/times, four active
+panels, assumptions, source links and movie identity from the existing pinned
+data. A scene index, skip link, single column, relative type and wrapping
+hash text support enlargement in the source design; actual browser/device
+reflow and assistive-technology behavior remain untested. No claim of an
+accessibility pass, human equivalence review or normal-speed playback.
+
+Files: transcript_reading_view.py, test_transcript_reading_view.py,
+fft-latency/DESCRIPTIVE_TRANSCRIPT.html, README.md and this log.
+Standard-library generation only; no dependency/lock, renderer, font or
+license selection changed. HTML uses system fonts, no script/media/resource
+loads or server. Only explicit public HTTPS source links leave the file if
+followed; no movie delivery route, private identifier, account or sharing
+grant added. The existing Markdown and movie/captions remain unchanged.
+
+Validation from videos/: python3 transcript_reading_view.py --write, then
+--check; python3 -m unittest test_transcript_reading_view
+test_descriptive_transcript test_package test_verify_source_review -v.
+All 31 focused tests pass in 0.094s: generated freshness, full derived-text
+coverage, timing labels, unique/valid fragment targets, source-design guards,
+escaped fixture markup/rejected active links, no automatic resource tags,
+check-mode no-write, and existing pin/drift/scope/privacy guards.
+An initial CSS guard falsely matched line-height as fixed height; corrected
+it to match a height property before the passing run. The expected verifier
+overwrite-rejection error is a passing negative test. No full-suite,
+browser screenshot/layout/zoom/keyboard test, fresh movie encode/decode,
+pixel/clipping/equation inspection or audio-sync review claimed.
+Runtime: Python 3.12.16. After the log/README edits, 14 reading-view/package
+tests pass in 0.068s; final whitespace check passes. HTML is 11,415 bytes.
+
+Official W3C WAI transcript and reflow guidance checked 2 December 2026:
+https://www.w3.org/WAI/media/av/transcripts/ and
+https://www.w3.org/WAI/WCAG22/Understanding/reflow.html.
+These informed design, not a conformance determination. Next: review this
+optional file at narrow width/zoom in an existing browser, and collect the
+still-needed complete intended-device movie pass before one observed fix.
+If the file cannot open, retain the Markdown alternative; reading either is
+not playback evidence. Exact open gates: human math/editorial/rights,
+text-equivalence/assistive-tech/device playback, audio choice/retiming,
+source-only adoption, parent reconciliation and publication approval.
+No technical render blocker; human feedback and actual-device validation
+remain missing. Nothing published/merged/deployed/purchased; no account
+change, Open Notebook deployment assumption, operator data or automation.
+
 ## 2 December 2026 · recover the complete review copy for direct handoff
 
 Source: live PR #4 head 0f48bd9e434604ab4438178d09f11522183940dc;

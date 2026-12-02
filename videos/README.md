@@ -59,6 +59,29 @@ An equivalent [plain UTF-8 SRT reading track](fft-latency/SRT_SIDECAR.md)
 is available for compatible editors/players. It preserves the 19 WebVTT
 cues; it is not speech or a readability fix for the burned-in text.
 
+## Optional offline reading view
+
+[Download/open the descriptive HTML](fft-latency/DESCRIPTIVE_TRANSCRIPT.html)
+as a local file in an existing browser for reading at your own pace. GitHub
+may show its source rather than render it. No server, installation, scripts,
+external fonts or movie file is needed. Explicit source links require network
+access if followed. Scene links navigate the text, not video playback.
+
+This derives the SAME eight visual descriptions, 19 caption cues and four
+active panels from the existing pinned data; it is not new narration or a
+replacement for watching the exact movie. Single-column flow, relative text
+sizes, wrapping hash text, scene headings and a skip link support enlargement
+in the source design. Actual browser reflow/zoom, keyboard navigation, Android
+opening and assistive-technology behavior are **not tested or certified**.
+If it cannot open, retain the Markdown alternative; do not report a playback
+review or accessibility pass from reading either version.
+
+From `videos/`: `python3 transcript_reading_view.py --check` checks generated
+freshness and pinned inputs. After a deliberate source change, regenerate
+with `python3 transcript_reading_view.py --write`. No dependency/lock change.
+Run `python3 -m unittest test_transcript_reading_view test_descriptive_transcript -v`.
+The CLI checks structure/identity, not visual equivalence or accessibility.
+
 ## Retained studies and supporting drafts
 
 The [retained production studies](PRODUCTION_STUDIES.md) preserve the earlier
