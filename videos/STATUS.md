@@ -4,6 +4,59 @@ Current review: [the complete source-only draft](fft-latency/SOURCE_PLAYBACK_REV
 It remains unadopted and unapproved. [History through 28 November 2026](STATUS_ARCHIVE.md)
 preserves earlier copies, tests and decisions; it is not the current review request.
 
+## 3 December 2026 · check caption-to-window associations in the reading view
+
+Source: live PR #4 head 4a2392f4e6cad3927776f34695f29212b308278b;
+fresh exact-head codex/video-* worktree, continuing existing
+codex/video-teaser-pacing / PR #4. Read main/project/video README,
+#1 AGENTS/ROADMAP/source registry/FFT notebook, current video status,
+reading-view generator/tests, descriptive data, SRT checks and handoffs.
+Main/video root AGENTS/ROADMAP absent; #1–4 remain open/unmerged,
+#4 draft with no combined feedback. No research conclusions touched.
+
+Found a narrow test gap, NOT an observed movie or reading-copy error:
+the reading-view guard checked global word presence and timeline endpoints,
+but could accept text assigned to the wrong interior cue. Extend its existing
+test-only HTML parser to retain each cue label and active panel together.
+Compare every ordered caption/time tuple with the pinned WebVTT through the
+existing plain-text fixture parser; compare all visible time labels with
+their attributes using exact millisecond arithmetic, and each active panel
+with its expected cue. No new production parser or format support claimed.
+
+Files: test_transcript_reading_view.py and this log. Added five in-memory
+negative controls: swapped captions, swapped panels, shifted interior
+attribute, shifted visible time, and reordered whole cues. All retain the
+old global caption/panel-presence checks, but the new association checks
+reject them. The actual generated HTML remains byte-for-byte untouched.
+Fixtures do not change a public lesson, movie, caption, source or manifest.
+
+Validation from videos/: python3 -m unittest test_transcript_reading_view
+test_descriptive_transcript test_source_srt test_package -q;
+27 tests pass in 0.182s on Python 3.12.16, including the existing FFmpeg
+subtitle-container round-trip (not skipped). No movie encode/decode or
+audio synchronization test: the reading track is silent, not speech.
+Whitespace check passes. No full-suite or browser/device/zoom/keyboard/
+assistive-tech, pixel/clipping/equation inspection or human review claimed.
+After the log edit, all 16 reading-view/package tests pass in 0.076s;
+final whitespace check passes.
+
+Official Python 3.12 HTMLParser documentation checked 3 December 2026:
+https://docs.python.org/3.12/library/html.parser.html.
+The parser is not a browser DOM or validator; this guard handles only the
+archive's explicit plain-text HTML profile, not arbitrary HTML or visual
+equivalence. No dependency/lock, renderer/tool/license choice, source
+copy, asset or voice changed. No new draft/render or access route.
+
+Next remains an actual narrow-width/zoom check of the optional reading view
+and complete intended-device playback of the SAME full source-only movie,
+then one observed fix. Human math/editorial/rights, text-equivalence/
+assistive-tech/device playback, audio choice/retiming, source-only adoption,
+parent reconciliation and exact-version publication approval remain open.
+No technical render blocker; missing human/device evidence is not supplied
+by these tests. Nothing published/merged/deployed/purchased; no account,
+sharing or settings change, private/operator data, Open Notebook deployment
+assumption, research edit or new automation.
+
 ## 2 December 2026 · evening, self-contained descriptive reading view
 
 Source: live PR #4 head 585f0c9fdb5045a9aa4d9edc6efaa3d7ff659a32;
