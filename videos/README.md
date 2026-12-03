@@ -47,6 +47,15 @@ it does not complete human text-equivalence or accessibility review.
 The [six motion-landmark samples](fft-latency/MOTION_LANDMARK_CHECK.md)
 inspect encoded labels immediately before/at 21 s, 43 s and 44.5 s;
 they do not establish continuous motion, pacing or device readability.
+The [top-level container receipt](fft-latency/source-only-review/container-layout-check-20261204.json)
+checks that the existing MP4's `moov` box precedes `mdat`; its first payload
+byte is 23,862. This is box placement only, not nested/sample-table validation,
+HTTP/progressive-loading or device-playback evidence. It does not clear a gate.
+Reproduce from `videos/` with `uv run --locked python source_container_layout.py
+/absolute/path/fft-source-only-review.mp4 --out out/layout-check-new.json`
+(parent directory must exist; the receipt must not). No media is changed.
+See [FFmpeg's MOV/MP4 guidance](https://ffmpeg.org/ffmpeg-formats.html) on
+front-loaded metadata; actual loading still depends on the delivery/player.
 The [contrast audit](fft-latency/CONTRAST_AUDIT.md) checks intended source
 colors, not small-text readability. Neither check completes human review.
 The [four encoded caption samples](fft-latency/ENCODED_CAPTION_AUDIT.md)

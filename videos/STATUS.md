@@ -4,6 +4,66 @@ Current review: [the complete source-only draft](fft-latency/SOURCE_PLAYBACK_REV
 It remains unadopted and unapproved. [History through 28 November 2026](STATUS_ARCHIVE.md)
 preserves earlier copies, tests and decisions; it is not the current review request.
 
+## 4 December 2026 · inspect existing MP4 top-level index placement
+
+Source: live PR #4 head d4a3360254baea9a2d9a7693af5a7e3e98ad00e3;
+fresh exact-head codex/video-* worktree, continuing
+codex/video-teaser-pacing / PR #4. Read main/project/video README,
+#1 AGENTS/ROADMAP/source registry/FFT notebook, status and exact-copy sources.
+Main/video root AGENTS/ROADMAP remain absent; #1–4 open/unmerged,
+#4 draft, combined feedback empty. No research conclusions changed.
+
+One bounded delivery-layout check on the SAME exact source-only movie:
+walk its actual top-level size/type headers, not an embedded-string search
+or the renderer's requested faststart flag. Byte order is ftyp (0/32),
+moov (32/23814), free (23846/8), mdat (23854/708552), using offset/size.
+The index box ends before the first media box; payload begins at byte
+23,862. All 732,406 bytes accounted for; no top-level moof box found.
+This is NOT a nested-box/sample-table validator, proof of nonfragmentation
+inside metadata, codec test, HTTP/range/progressive-loading test or actual
+native/browser/tablet playback. No compatibility or accessibility gate passed.
+
+Files: source_container_layout.py, test_source_container_layout.py,
+fft-latency/source-only-review/container-layout-check-20261204.json,
+README.md and this log. Common top-level base/extended-size and terminal
+size-to-EOF handling only; unexpected layouts stop rather than remux.
+The CLI checks the exact movie/caption/resolved-lesson/12-render-source
+pins, parses immutable local bytes, then rechecks input/evidence pins.
+It creates one NEW receipt exclusively and never changes the movie.
+No fresh decoder run or frame inspection is claimed; receipt explicitly
+records full_decode_performed=false and publication_approved=false.
+
+Validation from videos/: uv sync --locked; uv run --locked python
+source_container_layout.py <existing-exact-movie> --out
+fft-latency/source-only-review/container-layout-check-20261204.json;
+uv run --locked python -m unittest test_source_container_layout
+test_verify_source_review test_package -v. All 22 tests pass in 0.076s.
+Cases include payload words that look like box names, early/late index,
+extended/terminal sizes, truncated/overrun/too-small boxes, wrong narrow
+profiles, existing-receipt no-write and archived source/receipt scope.
+The expected verifier overwrite error is a passing negative test.
+Python 3.12.16 and locked Pillow 12.3.0; no dependency/lock change.
+After the README/log edit, the same 22 focused tests pass in 0.090s;
+final whitespace check passes. No full-suite run claimed.
+
+Official FFmpeg MOV/MP4/faststart guidance and legal page checked
+4 December 2026: https://ffmpeg.org/ffmpeg-formats.html and
+https://ffmpeg.org/legal.html. They explain front-loaded metadata; they do
+not validate this file's actual loading/player behavior. Existing external
+build/font/codec caveats remain. No renderer/tool/license selection changed,
+binary/font/asset/voice added, purchase or blanket commercial clearance.
+
+Movie/captions/content, renderer, prior evidence, notebooks and research
+unchanged. No new render, remux or alternative candidate. Next: preserve
+the same file and obtain a complete intended-device review, especially
+49–61 s and 70–80 s, before one observed fix. Human math/editorial/rights,
+accessible playback, audio choice/retiming, source-only adoption, parent
+reconciliation and exact-version publication approval remain open. No
+technical render blocker; missing human/device evidence is not supplied by
+this byte-layout check. No publication/merge/deployment, account/sharing/
+settings change, private/operator data, Open Notebook deployment assumption
+or new automation.
+
 ## 3 December 2026 · evening, encoded motion-landmark boundary samples
 
 Source: live PR #4 head 86b1abd069ee89cd43b0365cb67bfa649a4a7c9b;
