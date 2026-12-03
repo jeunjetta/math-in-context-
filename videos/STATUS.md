@@ -4,6 +4,64 @@ Current review: [the complete source-only draft](fft-latency/SOURCE_PLAYBACK_REV
 It remains unadopted and unapproved. [History through 28 November 2026](STATUS_ARCHIVE.md)
 preserves earlier copies, tests and decisions; it is not the current review request.
 
+## 3 December 2026 · evening, encoded motion-landmark boundary samples
+
+Source: live PR #4 head 86b1abd069ee89cd43b0365cb67bfa649a4a7c9b;
+fresh exact-head codex/video-* worktree, continuing existing
+codex/video-teaser-pacing / PR #4. Read main/project/video README,
+#1 AGENTS/ROADMAP/source registry/FFT notebook, current status/history,
+prior 16-frame/caption audits, render/source-only and verification sources.
+Main/video root AGENTS/ROADMAP absent; open #1–4 remain unmerged,
+#4 draft with no combined feedback. No research conclusions changed.
+
+Bounded media check, not another cut: decode six frames around three
+landmarks in the SAME exact full source-only review. Prior text comparison
+sampled 21/43/44.5 s but not the immediately preceding motion-end frames.
+New pairs 503/504, 1031/1032 and 1067/1068 show the expected transition
+arrow-to-final label changes at 21/43 s and the 1.25x equation reveal at
+44.5 s. Inspected all six unscaled native crops in the archived sheet;
+no clipping or unreadable equation symbol observed there. The preceding
+bar widths already look settled at pixel resolution: do not infer exact
+continuous completion or millisecond values from those raster widths.
+No full human/device playback, all-frame motion, pacing or readability pass.
+
+Files: motion_landmark_samples.py, test_motion_landmark_samples.py,
+fft-latency/MOTION_LANDMARK_CHECK.md, motion-landmarks/report.json and
+motion-landmarks/motion-landmarks.png, README.md and this log. The PNG is
+an original decoded-crop QA sheet, not a video or new release candidate;
+the six native PNGs are reproducible local outputs, not bundled. No private
+movie path/identifier or access grant is in the public receipt. Movie/captions,
+lesson/descriptive copy, renderer, prior evidence, notebooks and research
+unchanged. No source template or new movie encoded.
+
+Validation from videos/: uv sync --locked; uv run --locked python
+motion_landmark_samples.py <existing-exact-movie> --out <new-directory>;
+uv run --locked python -m unittest test_motion_landmark_samples
+test_verify_source_review test_package -q. All 22 tests pass in 0.091s;
+the expected verifier overwrite-rejection message is a passing negative test.
+Sampler verifies exact input/caption/resolved-lesson/12-render-source pins,
+all 1,920 timestamps and full decode, then decodes immutable input bytes;
+six native RGB PNGs produced, source/input pins rechecked before receipt.
+Tests check exact landmark selection, crop geometry, non-frame/cue-structure
+rejection, changed-input/existing-output stops, and archived source/sheet
+identity. No OCR or pixel-score acceptance claim. Final whitespace passes.
+
+Runtime: locked Pillow 12.3.0, Python 3.12.16, external FFmpeg/FFprobe
+7.1.5-0+deb13u1. A preliminary unlocked sheet used Pillow 13; final evidence
+was generated afresh under the lock into a separate folder and viewed again.
+No dependency/lock/renderer choice changed. Rechecked official FFmpeg select
+and legal guidance; existing external-build/font/codec caveats remain.
+No bundled binary/font, external asset/voice, payment or blanket rights claim.
+
+Next: preserve this movie on the sampled evidence and obtain complete
+intended-device playback, especially 49–61 s and 70–80 s, before one observed
+fix. Human math/editorial/rights, text-equivalence/accessibility, device/browser
+behavior, audio choice/retiming, source-only adoption, parent reconciliation
+and publication approval remain open. No technical render blocker; actual
+human/device evidence still missing. No new audio (speech sync not applicable),
+publication/merge/deployment, account/settings/sharing change, private/operator
+data, Open Notebook deployment assumption or automation.
+
 ## 3 December 2026 · check caption-to-window associations in the reading view
 
 Source: live PR #4 head 4a2392f4e6cad3927776f34695f29212b308278b;

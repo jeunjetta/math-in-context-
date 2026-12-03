@@ -44,6 +44,9 @@ For technical reproduction of this exact copy, use the
 The [sampled text/frame comparison](fft-latency/TRANSCRIPT_VISUAL_CHECK.md)
 records an assistant check of 16 decoded frames across all eight scenes;
 it does not complete human text-equivalence or accessibility review.
+The [six motion-landmark samples](fft-latency/MOTION_LANDMARK_CHECK.md)
+inspect encoded labels immediately before/at 21 s, 43 s and 44.5 s;
+they do not establish continuous motion, pacing or device readability.
 The [contrast audit](fft-latency/CONTRAST_AUDIT.md) checks intended source
 colors, not small-text readability. Neither check completes human review.
 The [four encoded caption samples](fft-latency/ENCODED_CAPTION_AUDIT.md)
