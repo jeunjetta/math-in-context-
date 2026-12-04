@@ -96,6 +96,13 @@ The CLI checks structure/identity, not visual equivalence or accessibility.
 
 ## Retained studies and supporting drafts
 
+If human narration is chosen, the [source-only recording sheet](fft-latency/SOURCE_NARRATION.md)
+now pairs original optional speech with all 19 reading-caption windows for
+this exact review copy, including its source-code ending. It is unrecorded,
+unadopted and not speech-aligned captions. The older v7 rehearsal remains
+separate; neither is a soundtrack decision. Actual consented recording,
+listening, retiming and new caption/candidate review are still required.
+
 The [retained production studies](PRODUCTION_STUDIES.md) preserve the earlier
 comparisons, teasers, packaging and later curves work. They are provenance,
 not extra prerequisites to reviewing the one complete copy above. No study

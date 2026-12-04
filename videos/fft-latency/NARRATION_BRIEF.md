@@ -1,5 +1,10 @@
 # Optional human narration · recording brief
 
+Current-review pointer (4 December 2026): this historical brief targets v7,
+not the source-only review focus. For that copy use the separate
+[source-only recording sheet](SOURCE_NARRATION.md), also unrecorded and
+unadopted. The script and reference identity below remain unchanged.
+
 14 November 2026. **Unrecorded, unapproved rehearsal copy**, not a decision to
 add audio. The current 80-second silent v7 movie and its canonical captions
 remain unchanged. No voice was recorded, synthesized, cloned or impersonated.

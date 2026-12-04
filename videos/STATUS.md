@@ -4,6 +4,71 @@ Current review: [the complete source-only draft](fft-latency/SOURCE_PLAYBACK_REV
 It remains unadopted and unapproved. [History through 28 November 2026](STATUS_ARCHIVE.md)
 preserves earlier copies, tests and decisions; it is not the current review request.
 
+## 4 December 2026 · evening, source-only human recording option
+
+Source: live PR #4 head 72cf87f82dcb3a7879d62ec335ec7d3eb89df621;
+fresh exact-head codex/video-* worktree continuing
+codex/video-teaser-pacing / draft PR #4. Read current main/project/video
+README, #1 AGENTS/ROADMAP/source registry/FFT notebook, current status,
+source-only manifest/resolved lesson/VTT/playback sheet and old narration.
+Root/video AGENTS/ROADMAP absent on the video head; #1–4 still open and
+unmerged, #4 combined feedback empty. Research conclusions untouched.
+
+Bounded text production increment: the optional old narration brief
+references frozen v7, not the current source-only review. Preserve it and
+add a separate original recording option for this exact copy. Pair all
+19 current caption windows with speakable numbers and proposed speech;
+retain the actual source-code-only ending and no-live-lesson disclosure.
+All four assumptions, the 90 ms result, 1.11x quotient, 1.25x ceiling and
+complexity/stability/latency/readiness distinction remain explicit. Content
+and rendering remain separate. This is NOT a decision to narrate or adopt
+the source-only route; the silent movie remains unchanged and unapproved.
+
+Files: fft-latency/source-narration.json, source_narration.py,
+test_source_narration.py, derived fft-latency/SOURCE_NARRATION.md,
+README.md, a pointer in fft-latency/NARRATION_BRIEF.md, and this log.
+The existing descriptive-transcript loader checks the pinned manifest,
+resolved lesson, VTT and twelve render-source hashes before deriving the
+sheet. This is repository identity, not a fresh local MP4 hash/decode.
+No movie is loaded or supplied by this text generator.
+
+Read the generated 19-row sheet against the current reading captions.
+It contains 154 mechanically counted words, two planned pause seconds,
+115.50 wpm across 80 s; max cue 146.67 wpm. These are planning counts,
+not actual speaking duration or comprehension evidence. The sheet flags
+22–26 s extra spoken accuracy/overhead information as a concurrent-load
+issue requiring listening/editorial review. Speech is NOT verbatim VTT:
+future captions must follow the actual authorized take. No recorded voice,
+synthetic placeholder, cloning, music, new asset or creator imitation.
+
+Validation from videos/: uv sync --locked; uv run --locked python
+source_narration.py --write; uv run --locked python source_narration.py
+--check; uv run --locked python -m unittest test_source_narration
+test_descriptive_transcript test_narration_script -q. All 17 focused tests
+pass in 0.042s, including wrong movie/status/approval, timing, invalid pause,
+rate/text, generated-sheet association and check-only no-write negatives.
+The unchanged old rehearsal still passes its tests. Python 3.12.16,
+locked Pillow 12.3.0; no dependency/lock change. No full-suite claim.
+
+Official Python JSON documentation/license and FFTW author accuracy notes
+checked 4 December 2026: https://docs.python.org/3/library/json.html,
+https://docs.python.org/3/license.html, https://fftw.org/accuracy/comments.html.
+The /3 docs currently describe a newer Python than the tested runtime.
+No new renderer selected, binary bundled or blanket commercial rights
+clearance; existing external build/font/codec caveats remain.
+
+No new render, frame/clipping/encoded timing or full-device playback check:
+pixels and all movie/caption/render evidence are unchanged. No audio exists;
+speech/caption sync is not applicable, not passed. Next: choose silent or
+human narration; only if the latter is chosen obtain a consented human read,
+log actual timings and align/retime a separately identified candidate.
+No technical rendering blocker. Audio choice/voice authorization, complete
+intended-device playback, human math/editorial/rights and accessible playback,
+source-only adoption, parent reconciliation and explicit exact-version
+publication approval remain open. No public posting, merge, deployment,
+purchase, account/sharing/settings change, operator/private data, Open Notebook
+deployment assumption or new automation.
+
 ## 4 December 2026 · inspect existing MP4 top-level index placement
 
 Source: live PR #4 head d4a3360254baea9a2d9a7693af5a7e3e98ad00e3;
