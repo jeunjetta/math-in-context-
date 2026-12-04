@@ -12,6 +12,22 @@ DATA = ROOT/'fft-latency/source-narration.json'
 OUTPUT = ROOT/'fft-latency/SOURCE_NARRATION.md'
 
 
+def spoken_words(speech):
+    """Count this English draft only after checking the whole input alphabet.
+
+    Do not silently discard digits, equation symbols or unsupported Unicode
+    and then report a misleadingly low mechanical rate. This is not a
+    pronunciation expander or a mathematical/content validator.
+    """
+    if not isinstance(speech,str) or not re.fullmatch(r"[A-Za-z ,.;:!?'\-]+",speech):
+        raise ValueError('Use spelled-out English speech: ASCII letters, spaces and '
+                         'basic punctuation only; expand numbers and symbols explicitly')
+    words = re.findall(r"[A-Za-z]+(?:'[A-Za-z]+)?",speech)
+    if not words:
+        raise ValueError('Speech needs at least one spoken word')
+    return words
+
+
 def validate(data, lesson, report):
     if (data['status'] != 'unrecorded source-only rehearsal option'
             or data['publication_approved'] is not False
@@ -26,9 +42,7 @@ def validate(data, lesson, report):
     rows = []
     for cue, (_,_,caption) in zip(data['cues'], windows):
         speech = cue['speech']
-        if not isinstance(speech,str) or any(x in speech for x in ('|','\n','\r')):
-            raise ValueError('Speech must be plain single-line table text')
-        count = len(re.findall(r"[A-Za-z]+(?:'[A-Za-z]+)?",speech))
+        count = len(spoken_words(speech))
         pause = cue['pause_seconds']
         duration = cue['end']-cue['start']
         if (isinstance(pause,bool) or not isinstance(pause,(int,float))
@@ -64,6 +78,12 @@ def document(data, lesson, report):
     lines += ['',f"Total: {count} words, {pause:g} s planned pauses; {count*60/80:.2f} mechanical words/minute across 80 s. Maximum cue: {max(r['rate'] for r in rows):.2f} wpm.",
         'Tokenizer keeps internal apostrophes and splits hyphenated words. '
         'The 160-wpm ceiling is only a draft planning budget, not measured duration, intelligibility, accessibility or comprehension.','',
+        'Editor input rule (5 December 2026): speech must use spelled-out English with ASCII letters, '
+        'spaces and basic punctuation (apostrophe, hyphen, comma, period, semicolon, colon, question/exclamation mark). '
+        'Digits, equations, numeric shorthand and unsupported characters fail before counting instead of being silently skipped. '
+        'This rule applies only to proposed speech, not the unchanged reading captions or time fields. '
+        'It is not automatic pronunciation, acronym-duration estimation or mathematical/editorial validation. '
+        'To support other languages or notation, deliberately extend the tokenizer and tests rather than strip characters.','',
         '## Directing and editorial checkpoints','',
         '- Speak naturally to one technically curious person. No creator imitation, synthetic placeholder voice, music, paid recording service or voice cloning.',
         '- Preserve the prediction pause. Say milliseconds and the decimal factors aloud; emphasize that only one step changes. Do not time-stretch a read to fit.',

@@ -36,6 +36,8 @@ Windows and trailing pauses are rehearsal allocations, NOT observed speech times
 Total: 154 words, 2 s planned pauses; 115.50 mechanical words/minute across 80 s. Maximum cue: 146.67 wpm.
 Tokenizer keeps internal apostrophes and splits hyphenated words. The 160-wpm ceiling is only a draft planning budget, not measured duration, intelligibility, accessibility or comprehension.
 
+Editor input rule (5 December 2026): speech must use spelled-out English with ASCII letters, spaces and basic punctuation (apostrophe, hyphen, comma, period, semicolon, colon, question/exclamation mark). Digits, equations, numeric shorthand and unsupported characters fail before counting instead of being silently skipped. This rule applies only to proposed speech, not the unchanged reading captions or time fields. It is not automatic pronunciation, acronym-duration estimation or mathematical/editorial validation. To support other languages or notation, deliberately extend the tokenizer and tests rather than strip characters.
+
 ## Directing and editorial checkpoints
 
 - Speak naturally to one technically curious person. No creator imitation, synthetic placeholder voice, music, paid recording service or voice cloning.

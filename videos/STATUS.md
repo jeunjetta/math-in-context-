@@ -4,6 +4,66 @@ Current review: [the complete source-only draft](fft-latency/SOURCE_PLAYBACK_REV
 It remains unadopted and unapproved. [History through 28 November 2026](STATUS_ARCHIVE.md)
 preserves earlier copies, tests and decisions; it is not the current review request.
 
+## 5 December 2026 · prevent numeric shorthand from understating rehearsal load
+
+Source: live PR #4 head 0274acac7560b699c23d1adb355462573e590b87;
+fresh clone/exact-head codex/video-* branch, continuing the existing
+codex/video-teaser-pacing / draft PR #4. Read current main/project/video
+README, #1 AGENTS/ROADMAP/source registry/FFT notebook, status, source-only
+rehearsal generator/tests and pinned lesson/caption sources. Root/video
+AGENTS/ROADMAP remain absent on the video head. Open PRs #1–4 remain
+unmerged; #4 combined feedback empty. No research conclusions changed.
+
+Reproduced one real checker gap before editing: proposed speech
+"Use 100/90 for 1.11× overall." passed as THREE words and 45 mechanical
+wpm because the old regex silently discarded the numbers and symbols.
+That is not a usable reading-budget estimate for such input. Add an
+explicit narrow English spoken-copy alphabet check BEFORE tokenization;
+require numbers/symbols to be spelled out by the editor rather than
+guessing pronunciation. Unsupported Unicode, digits, equations and control
+characters fail. Existing apostrophe/hyphen handling and all actual spoken
+copy/counts/windows stay unchanged: 154 words, two planned pause seconds,
+max cue 146.67 mechanical wpm. Numeric caption/time notation stays valid.
+This fixes only the current source-only rehearsal checker, not the separate
+historical v7 preparation tool. It is NOT mathematical validation, automatic
+pronunciation/acronym-duration estimation or measured speech pacing.
+
+Files: source_narration.py, test_source_narration.py,
+fft-latency/SOURCE_NARRATION.md (derived editor-rule paragraph only),
+README.md and this log. No speech JSON, movie, VTT/SRT, lesson, renderer,
+prior media evidence, notebook, research, dependency or lockfile change.
+The complete generated sheet was regenerated and checked, not a new script
+variant or an adopted narrated candidate. No audio/voice was created.
+
+Validation from videos/: uv sync --locked; uv run --locked python
+source_narration.py --write; uv run --locked python source_narration.py
+--check; uv run --locked python -m unittest test_source_narration
+test_descriptive_transcript test_narration_script -q. All 19 focused tests
+pass in 0.046s; 18 new malformed/shorthand speech fixtures are rejected,
+including ASCII/Arabic/full-width numerals, fractions, exponents, math
+symbols, unsupported punctuation and controls. Spelled-out copy and exact
+existing word counts still pass. The old preparation tests and current
+caption association/check-only no-write checks still pass. Whitespace clean;
+no full-suite claim. Python 3.12.16 and locked Pillow 12.3.0.
+
+Official Python 3.12 regular-expression documentation, built-in type
+documentation and license checked 5 December 2026:
+https://docs.python.org/3.12/library/re.html,
+https://docs.python.org/3.12/library/stdtypes.html,
+https://docs.python.org/3.12/license.html. No new renderer/tool selection,
+bundled binary/font, paid service or blanket commercial clearance; existing
+external build/font/codec caveats remain. No operational/telemetry claim.
+
+No new render, decoded-frame/clipping/equation inspection or complete
+device playback: pixels did not change. Speech sync remains not applicable,
+not passed. Next: audio-format/source-only route decision, then a consented
+human read only if chosen, actual listening/timing and a separately identified
+caption/candidate update. Complete intended-device review, human mathematical/
+editorial/rights/accessibility review, parent reconciliation and explicit
+exact-version publication approval remain open. No technical render blocker.
+No upload/post, merge, deployment, purchase, private/operator data, account/
+sharing/settings change, Open Notebook deployment assumption or new automation.
+
 ## 4 December 2026 · evening, source-only human recording option
 
 Source: live PR #4 head 72cf87f82dcb3a7879d62ec335ec7d3eb89df621;

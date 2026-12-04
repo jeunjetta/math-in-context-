@@ -36,6 +36,28 @@ class SourceNarrationTests(unittest.TestCase):
             with self.subTest(key=key,value=value),self.assertRaises(ValueError):
                 n.validate(data,self.lesson,self.report)
 
+    def test_shorthand_cannot_undercount_the_rehearsal_budget(self):
+        bad = ('Use 100/90 for 1.11× overall.', 'Use 100 milliseconds.',
+               'Use 1e3 samples.', 'A 20% share.', 'Use ½ the time.',
+               'Use ١٠ milliseconds.', 'Use １０ milliseconds.',
+               'Use x² operations.', 'Use x+y.', 'Use x=y.',
+               'Use x÷y.', 'Use π here.', 'Pause… now.',
+               'Curly apostrophe isn’t supported.', 'Read\tthis.',
+               'Read\u200bthis.', 'Read\x00this.', '...')
+        for speech in bad:
+            data = copy.deepcopy(self.data);data['cues'][0]['speech'] = speech
+            with self.subTest(speech=speech),self.assertRaises(ValueError):
+                n.validate(data,self.lesson,self.report)
+
+    def test_spelled_copy_and_existing_word_accounting(self):
+        self.assertEqual(n.spoken_words("The model's real-time limit: one point two five."),
+                         ['The',"model's",'real','time','limit','one','point','two','five'])
+        rows = n.validate(self.data,self.lesson,self.report)
+        self.assertEqual(sum(r['words'] for r in rows),154)
+        self.assertAlmostEqual(max(r['rate'] for r in rows),146.66666666666666)
+        # Captions keep their symbols; only speech is restricted.
+        self.assertIn('2×',rows[0]['caption'])
+
     def test_generated_sheet_and_scope(self):
         text = n.document(self.data,self.lesson,self.report)
         self.assertEqual(n.OUTPUT.read_text(),text)

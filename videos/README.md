@@ -102,6 +102,10 @@ this exact review copy, including its source-code ending. It is unrecorded,
 unadopted and not speech-aligned captions. The older v7 rehearsal remains
 separate; neither is a soundtrack decision. Actual consented recording,
 listening, retiming and new caption/candidate review are still required.
+The source-only checker now requires spelled-out English speech: numeric
+shorthand or unsupported symbols fail before the word budget is calculated.
+This guards against silent undercounting, not incorrect mathematics or
+actual speech duration; the reading captions keep their numeric notation.
 
 The [retained production studies](PRODUCTION_STUDIES.md) preserve the earlier
 comparisons, teasers, packaging and later curves work. They are provenance,
