@@ -1,0 +1,28 @@
+{
+  "status": "unrecorded source-only rehearsal option",
+  "publication_approved": false,
+  "audio_recorded": false,
+  "source_commit": "72cf87f82dcb3a7879d62ec335ec7d3eb89df621",
+  "movie_sha256": "790584a85d73529c882106a0202a26fbdd512018433441d8088f5ad069dbeb5e",
+  "cues": [
+    {"start":0,"end":4,"speech":"Suppose Fourier computation runs twice as fast.","pause_seconds":0},
+    {"start":4,"end":8,"speech":"Does the whole job? Make your prediction.","pause_seconds":1},
+    {"start":8,"end":13,"speech":"Imagine sequential work taking one hundred milliseconds.","pause_seconds":0},
+    {"start":13,"end":18,"speech":"Twenty milliseconds for Fourier computation; eighty for everything else.","pause_seconds":0},
+    {"start":18,"end":22,"speech":"Halve Fourier time: twenty milliseconds becomes ten.","pause_seconds":0},
+    {"start":22,"end":26,"speech":"Eighty stays fixed; assume unchanged accuracy, no added overhead.","pause_seconds":0},
+    {"start":26,"end":30,"speech":"Ten plus eighty: ninety milliseconds. Ten milliseconds saved.","pause_seconds":0},
+    {"start":30,"end":35,"speech":"Overall speedup divides old elapsed time by new elapsed time.","pause_seconds":0},
+    {"start":35,"end":40,"speech":"One hundred over ninety: about one point one one, not two.","pause_seconds":0},
+    {"start":40,"end":44.5,"speech":"Even instantaneous Fourier work leaves eighty milliseconds elsewhere.","pause_seconds":0},
+    {"start":44.5,"end":49,"speech":"The model's limiting speedup is one point two five.","pause_seconds":0},
+    {"start":49,"end":52,"speech":"Arithmetic complexity: how operation counts grow.","pause_seconds":0},
+    {"start":52,"end":55,"speech":"Numerical stability: how computation errors behave.","pause_seconds":0},
+    {"start":55,"end":58,"speech":"Latency: elapsed time for the whole job.","pause_seconds":0},
+    {"start":58,"end":61,"speech":"Readiness: validated behavior within system deadlines.","pause_seconds":0},
+    {"start":61,"end":65.5,"speech":"Check accuracy, data movement, and worst case deadlines.","pause_seconds":0},
+    {"start":65.5,"end":70,"speech":"Synthetic arithmetic proves no new FFT or real-time grid readiness.","pause_seconds":0},
+    {"start":70,"end":75,"speech":"Inspect the synthetic notebook source linked in the description.","pause_seconds":0},
+    {"start":75,"end":80,"speech":"No live lesson or real-grid benchmark is claimed.","pause_seconds":1}
+  ]
+}

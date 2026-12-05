@@ -1,0 +1,130 @@
+{
+  "source_commit": "86b1abd069ee89cd43b0365cb67bfa649a4a7c9b",
+  "movie_sha256": "790584a85d73529c882106a0202a26fbdd512018433441d8088f5ad069dbeb5e",
+  "movie_bytes": 732406,
+  "render_source_commit": "0a083c1274f3792f0385c526e01d3488285ccd22",
+  "render_report_sha256": "2456b23798529acc23853d5bdb5ac521b0ef5d3fdf08160bc51e7ee122a5e13a",
+  "sample_source_sha256": "8fad507f81be9daca0f9e551636890c5c93c2be1fd83113f56d167acc9e1051c",
+  "source_files_checked": 12,
+  "media": {
+    "codec": "h264",
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "frames": 1920,
+    "duration": 80.0,
+    "audio_streams": 0,
+    "timestamps_verified": true
+  },
+  "full_decode_completed": true,
+  "tools": {
+    "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 7.1.5-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers"
+  },
+  "pillow": "12.3.0",
+  "font_sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+  "landmarks": [
+    {
+      "name": "halve_settles",
+      "seconds": "21",
+      "crop": [
+        64,
+        370,
+        1220,
+        565
+      ],
+      "frames": [
+        503,
+        504
+      ]
+    },
+    {
+      "name": "ceiling_settles",
+      "seconds": "43",
+      "crop": [
+        64,
+        240,
+        1220,
+        530
+      ],
+      "frames": [
+        1031,
+        1032
+      ]
+    },
+    {
+      "name": "ceiling_quotient",
+      "seconds": "89/2",
+      "crop": [
+        64,
+        240,
+        1220,
+        530
+      ],
+      "frames": [
+        1067,
+        1068
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "frame": 503,
+      "seconds": "503/24",
+      "file": "frames/01.png",
+      "sha256": "bf3dbea7dcaac92ca30d7e75cd47194ee7fc37cd7be9ed8d25bd9d1a3b41550c"
+    },
+    {
+      "frame": 504,
+      "seconds": "21",
+      "file": "frames/02.png",
+      "sha256": "b22b309c6323cec5080c10fd57e7d34e72d56d117ec8f125ce0a4c1c338f6f1b"
+    },
+    {
+      "frame": 1031,
+      "seconds": "1031/24",
+      "file": "frames/03.png",
+      "sha256": "05c19145bc808b6f145d186d8f0725328da3d483c5ee5971a0047221d5c41f66"
+    },
+    {
+      "frame": 1032,
+      "seconds": "43",
+      "file": "frames/04.png",
+      "sha256": "b1ac2a86c57175ab66106b58c31f1ebd23b05a99aaf905670999ebbcb506ee1b"
+    },
+    {
+      "frame": 1067,
+      "seconds": "1067/24",
+      "file": "frames/05.png",
+      "sha256": "359890888d04c442d278a957da698034145f79e90bd5ac959f68b4dafaa6463b"
+    },
+    {
+      "frame": 1068,
+      "seconds": "89/2",
+      "file": "frames/06.png",
+      "sha256": "65e2fdbfc927606651bf315eae1c49442a4ae99dad7b70f469a4a315d1ad8c1c"
+    }
+  ],
+  "sheet": {
+    "file": "motion-landmarks.png",
+    "width": 1156,
+    "height": 1742,
+    "sha256": "ee6f5466a9bb86f6bfc0146d9f7aff3a9b3d012b5d64cc11864f3c1e70ec9521",
+    "unscaled_crops": true
+  },
+  "decoder_command": [
+    "ffmpeg",
+    "-v",
+    "error",
+    "-n",
+    "-i",
+    "pipe:0",
+    "-vf",
+    "select=eq(n\\,503)+eq(n\\,504)+eq(n\\,1031)+eq(n\\,1032)+eq(n\\,1067)+eq(n\\,1068)",
+    "-fps_mode",
+    "vfr",
+    "<new-output>/frames/%02d.png"
+  ],
+  "publication_approved": false,
+  "limitations": "Six static decoded samples at three landmarks, unscaled crops. No automated text recognition, source-template similarity score, unseen-frame motion/pacing claim, full human/device playback, speech sync, accessibility or approval."
+}
