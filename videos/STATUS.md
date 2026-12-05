@@ -4,6 +4,53 @@ Current review: [the complete source-only draft](fft-latency/SOURCE_PLAYBACK_REV
 It remains unadopted and unapproved. [History through 28 November 2026](STATUS_ARCHIVE.md)
 preserves earlier copies, tests and decisions; it is not the current review request.
 
+## 6 December 2026 · source-only writing companion, unpublished
+
+Source: live PR #4 head 33f92adeb9f50327ae09b83425e366e4e71167ed;
+fresh clone/exact-head codex/video-* branch, continuing draft PR #4 /
+codex/video-teaser-pacing. Read main/project/video README, #1 AGENTS/
+ROADMAP/source registry/FFT notebook, status, current source-only description,
+historical v7 article, Amdahl source note and package tests. Root/video
+AGENTS/ROADMAP absent on video head; #1–4 open/unmerged, #4 feedback empty.
+No research conclusions changed.
+
+Bounded writing increment: v7's companion asks for a hosted interactive
+lesson, whereas the current review focus offers source code. Add a separate
+SOURCE_COMPANION_DRAFT.md with original short reader copy, the exact same
+synthetic arithmetic/assumptions, four distinctions, concept links, source-only
+CTA and current source credits. It retains an unresolved approved-video
+destination placeholder and explicit publication gates. Add only a pointer
+to the historical SUBSTACK_DRAFT.md, preserving that article's copy/gates.
+Neither route/article is adopted. No post created, uploaded or published.
+
+Files: fft-latency/SOURCE_COMPANION_DRAFT.md, test_source_companion.py,
+fft-latency/SUBSTACK_DRAFT.md pointer, README.md and this log. The current
+reference movie/hash is identified without granting access or claiming a
+fresh local movie check. The marked reader copy is separate from editorial
+notes. No illustration, new voice, private/operator data or research claim.
+Original Amdahl scan, FFTW author accuracy notes and creator Fourier lesson
+checked 6 December 2026; notebook source inspected at immutable #1 head.
+Roles remain historical context, error context, inspiration and synthetic
+code, not operational evidence or rights to reuse third-party assets.
+
+Validation from videos/: uv sync --locked; uv run --locked python -m unittest
+test_source_companion test_package -v. All 12 focused tests pass in 0.063s:
+pinned current-source identity, exact model block, public source links,
+source-only CTA/limitations, and existing v7 package regressions. Checks are
+literal drift guards, not semantic/editorial approval or Substack/device
+display tests. Whitespace clean; no full-suite claim. Python 3.12.16 and
+locked Pillow 12.3.0; no dependency/lock or renderer/tool selection change.
+
+Movie, captions, lesson/model, renderer, speech and prior media evidence
+unchanged. No render, frame/clipping/equation/decode/audio-sync or full-device
+playback check for unchanged media. Next: review this copy alongside the
+exact source-only film and choose the release route. Human math/editorial/
+rights, intended-device/accessibility and illustration review, audio choice,
+approved public video destination, parent/candidate/package reconciliation
+and explicit separate video/post publication approvals remain open. No
+technical render blocker. No merge/deployment, paid service, account/sharing/
+settings change, Open Notebook deployment assumption or new automation.
+
 ## 5 December 2026 · evening, primary-source attribution for the bottleneck formula
 
 Source: live PR #4 head 82dd51bf3523a4a76a18b87f2ec8dba4ebfddf9b;

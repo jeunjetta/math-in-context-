@@ -96,6 +96,12 @@ The CLI checks structure/identity, not visual equivalence or accessibility.
 
 ## Retained studies and supporting drafts
 
+The [source-only companion article](fft-latency/SOURCE_COMPANION_DRAFT.md)
+is a separate unpublished writing option for the current review copy, with
+a source-code CTA and no promise of a hosted lesson. It preserves the
+older v7 article, requires an approved video destination before posting,
+and does not adopt a route or authorize publication.
+
 The [Amdahl source note](fft-latency/AMDAHL_SOURCE_NOTE.md) supplies the
 historical citation behind the film's existing “Amdahl-style” label, derives
 the synthetic formula, and distinguishes elapsed-time share from instruction
