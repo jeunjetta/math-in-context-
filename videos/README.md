@@ -96,6 +96,12 @@ The CLI checks structure/identity, not visual equivalence or accessibility.
 
 ## Retained studies and supporting drafts
 
+The [Amdahl source note](fft-latency/AMDAHL_SOURCE_NOTE.md) supplies the
+historical citation behind the film's existing “Amdahl-style” label, derives
+the synthetic formula, and distinguishes elapsed-time share from instruction
+counts and processor counts. Only the unpublished description gains a source
+link; no film/caption/source-card change or release approval is implied.
+
 If human narration is chosen, the [source-only recording sheet](fft-latency/SOURCE_NARRATION.md)
 now pairs original optional speech with all 19 reading-caption windows for
 this exact review copy, including its source-code ending. It is unrecorded,

@@ -4,6 +4,53 @@ Current review: [the complete source-only draft](fft-latency/SOURCE_PLAYBACK_REV
 It remains unadopted and unapproved. [History through 28 November 2026](STATUS_ARCHIVE.md)
 preserves earlier copies, tests and decisions; it is not the current review request.
 
+## 5 December 2026 · evening, primary-source attribution for the bottleneck formula
+
+Source: live PR #4 head 82dd51bf3523a4a76a18b87f2ec8dba4ebfddf9b;
+fresh clone/exact-head codex/video-* branch, continuing
+codex/video-teaser-pacing / draft PR #4. Read current main/project/video
+README, #1 AGENTS/ROADMAP/source registry/FFT notebook, status, storyboard,
+current formula/model and source-only description. Root/video AGENTS/ROADMAP
+absent on video head; open PRs #1–4 unmerged, #4 combined feedback empty.
+No research conclusions changed.
+
+The film already says “Amdahl-style accounting” at 30–40 s, but its source-only
+description lacked the historical citation. Add fft-latency/AMDAHL_SOURCE_NOTE.md
+with original additive-time derivation, exact pilot mapping, ceiling and
+boundary qualifications; add the primary citation to the matching UNPUBLISHED
+description in SOURCE_ONLY_REVIEW.md and a README pointer. Distinguish improved
+elapsed-time share f from unchanged share 1-f, instruction-count fractions
+and processor counts. The original 1967 hardware discussion is context,
+not evidence for our synthetic timings, current hardware or grid readiness.
+
+Read the original scan at https://www.cs.cmu.edu/~18742/papers/Amdahl1967.pdf
+and the indexed ACM publisher record (DOI 10.1145/1465482.1465560), checked
+5 December 2026. Direct DOI/ACM opens failed in the retrieval route; the scan
+was readable. Link/citation only: no paper scan/figure/passage or historical
+benchmark data copied into the repository/movie. ACM permission conditions
+do not imply blanket commercial republication rights. No new renderer/tool,
+asset, font, voice, binary, dependency or lock change; existing licensing
+caveats remain. Open Notebook deployment is not assumed.
+
+Validation: added test_amdahl_accounting.py; from videos/, uv sync --locked;
+uv run --locked python -m unittest test_amdahl_accounting test_package -v.
+All 11 focused tests pass in 0.085s, including 108 exact-rational interior
+parameter mappings, unit rescaling, pilot 10/9 and 5/4 factors, and unchanged
+renderer rejection of boundary cases. Python 3.12.16, locked Pillow 12.3.0;
+whitespace check clean. Finite checks supplement the displayed derivation,
+not historical/hardware validation or a full publishing-package audit.
+Files: the source note, test, SOURCE_ONLY_REVIEW.md, README.md and this log.
+
+Movie/captions/lesson/model/renderers/speech/source-end cards and prior media
+evidence unchanged. No render, frame/clipping/equation/decode/device-playback
+or audio-sync check performed for unchanged pixels; no finished-video claim.
+Next: human mathematical/editorial attribution review alongside the existing
+exact-copy review. Audio/route choice, intended-device/accessibility and
+rights review, parent reconciliation and explicit exact-version publication
+approval remain open; no technical render blocker. No upload/post, merge,
+deployment, paid service, account/sharing/settings change, private/operator
+data or additional automation.
+
 ## 5 December 2026 · prevent numeric shorthand from understating rehearsal load
 
 Source: live PR #4 head 0274acac7560b699c23d1adb355462573e590b87;

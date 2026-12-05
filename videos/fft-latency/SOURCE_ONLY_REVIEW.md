@@ -64,6 +64,7 @@ Draft copy for THIS review identity only; not posted or approved:
 
 - [Inspect the public Python/Marimo notebook source](https://github.com/jeunjetta/math-in-context-/blob/7905dc2b30ad9c05436f4db4a03d9cfe34224ffc/apps/fft_and_latency.py). Source code only; not a hosted interactive lesson. Local execution needs a suitable Python/Marimo environment.
 - [FFTW authors' numerical-accuracy context](https://fftw.org/accuracy/comments.html), not evidence for a new FFT or these hypothetical timings.
+- [Amdahl (1967), historical unchanged-work context](https://doi.org/10.1145/1465482.1465560). Our synthetic component-speedup formula is derived in the [source note](AMDAHL_SOURCE_NOTE.md); the paper is not evidence for these timings or grid readiness.
 - Educational inspiration: [3Blue1Brown's Fourier lesson](https://www.3blue1brown.com/lessons/fourier-transforms/). All visuals here are original; no clips or distinctive assets reused.
 
 Notebook source fetched fresh on 19 November at the immutable commit above;
