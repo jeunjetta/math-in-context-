@@ -33,6 +33,11 @@ grant media access or imply a public video destination.
    fix, or cannot assess. A review recommendation does not authorize publication.
 
 Prioritize 49–61 s (the four distinctions) and 70–80 s (the source-only ending).
+For editing/retiming reference, the [frame-exact source edit map](fft-latency/SOURCE_EDIT_MAP.md)
+and [JSON](fft-latency/source-edit-map.json) list the current eight scenes,
+19 caption ranges, four active panels and three motion/equation landmarks.
+Ranges are start-inclusive/end-exclusive; this is source timing, not a fresh
+encoded-media check or speech synchronization, and it does not alter the cut.
 Choose the release design before reconciling candidate, captions and package;
 do not substitute the older worksheet's ending prompts. Full intended-device
 playback, human math/editorial/rights, text-equivalence/assistive-tech review,

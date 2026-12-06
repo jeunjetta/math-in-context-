@@ -4,6 +4,41 @@ Current review: [the complete source-only draft](fft-latency/SOURCE_PLAYBACK_REV
 It remains unadopted and unapproved. [History through 28 November 2026](STATUS_ARCHIVE.md)
 preserves earlier copies, tests and decisions; it is not the current review request.
 
+## 6 December 2026 · evening, frame-exact source edit map
+
+Source: live PR #4 head 862acc7babd48cf695c19a63d2f8111098185f7e;
+fresh clone, codex/video-source-shotlist-20261206, continuing draft PR #4 /
+codex/video-teaser-pacing. Read current README, #1 AGENTS/ROADMAP/source
+registry/FFT notebook, open PRs #1–4, video status and pinned source-only
+lesson/render/caption evidence. #1–4 remain open/unmerged; #4 feedback empty.
+Root/video AGENTS/ROADMAP absent on video head. Research untouched.
+
+Add source_edit_map.py, test_source_edit_map.py, fft-latency/source-edit-map.json
+and fft-latency/SOURCE_EDIT_MAP.md; add README/storyboard pointers and this log.
+The generated map separates eight scenes, 19 caption ranges, four active
+panels and three motion/equation landmarks. Exact rational boundaries reject
+off-grid times instead of rounding; ranges are zero-based [start, end).
+The current source-only ending is [1680, 1920), not the historical v7 ending.
+Transition-end frames 504/1032 are distinct from equation entry at 1068.
+
+Validation: uv sync --locked; uv run --locked python source_edit_map.py --write
+then --check; uv run --locked python -m unittest test_source_edit_map
+test_descriptive_transcript test_package -v. All 21 focused tests pass in
+0.153s, including complete frame coverage, pin/freshness checks, invalid-input
+rejection and check-only nonmutation. git diff --check clean. Python 3.12.16;
+no dependency/lockfile change. Official Python Fraction docs/license checked
+6 December; no new rendering tool, asset or licensing selection.
+
+No movie read/decoded/rendered; its hash is referenced, not freshly verified.
+Movie, VTT, renderer, lesson and optional unrecorded narration unchanged.
+No new clipping/equation/device-playback or speech-sync evidence or approval.
+Next: use the exact-copy playback worksheet and this edit map for human review.
+Open blockers: source-only route/audio choice, intended-device/accessibility,
+human math/editorial/rights review, parent/package reconciliation, approved
+public destination and explicit exact-version publication approval. No technical
+render blocker. No upload/post/merge, paid service, private/operator data,
+account change, Open Notebook deployment assumption or new automation.
+
 ## 6 December 2026 · source-only writing companion, unpublished
 
 Source: live PR #4 head 33f92adeb9f50327ae09b83425e366e4e71167ed;
