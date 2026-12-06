@@ -4,6 +4,59 @@ Current review: [the complete source-only draft](fft-latency/SOURCE_PLAYBACK_REV
 It remains unadopted and unapproved. [History through 28 November 2026](STATUS_ARCHIVE.md)
 preserves earlier copies, tests and decisions; it is not the current review request.
 
+## 7 December 2026 · original source-only companion illustration
+
+Source: live PR #4 head de897b0902ffdc9385ddd5ed788040d14a8b2b62;
+fresh clone on codex/video-source-timeline-check-20261207, continuing
+draft PR #4 / codex/video-teaser-pacing. Read current main/#1/video README,
+#1 AGENTS/ROADMAP/source registry/FFT notebook, current status, source-only
+article/lesson, existing thumbnail/provenance/model helpers and open PRs.
+#1–4 remain open/unmerged; #4 combined feedback empty. Root/video AGENTS
+and ROADMAP absent on video head. No notebook/research conclusions changed.
+
+Bounded increment: original static before/after artwork for the previously
+unillustrated current source-only companion, not another video cut. Same
+10 px/ms scale, Fourier widths 200->100 px, other work 800->800 px,
+total widths 1000->900 px. Distinguish 10% less elapsed time from the
+100/90≈1.11× ratio; explicit sequential/same-accuracy/no-added-overhead/
+unchanged-other-work assumptions and synthetic/non-benchmark qualifier.
+Copy and generated alt text are separate from rendering. Image appears
+after the article's prediction and numerical answer, not before the reveal.
+
+Files: companion_figure.py, test_companion_figure.py,
+fft-latency/companion-figure.json, fft-latency/COMPANION_FIGURE.md,
+fft-latency/companion-figure/{figure-1280.png,figure-640.png,alt.txt,report.json},
+SOURCE_COMPANION_DRAFT.md image/editorial note, README.md and this log.
+Report records source/copy/font/output hashes, pinned model identity,
+exact bar geometry and actual glyph bounds. All work stays under videos/.
+
+Validation: uv sync --locked; uv run --locked python companion_figure.py
+--out fft-latency/companion-figure; uv run --locked python -m unittest
+test_companion_figure test_source_companion test_package -v. All 17 focused
+tests pass in 0.301s: geometry/pixels, numeric/alt scope, article placement,
+overflow/off-grid rejection, exact same-environment output reproduction and
+no-overwrite, plus companion/package regressions. git diff --check clean.
+Initial 10 ms label failed fit; horizontal inset corrected, without changing
+type size or proportions, before successful render. Python 3.12.16,
+locked Pillow 12.3.0; no dependency/lockfile change. Official Pillow docs/
+MIT-CMU and DejaVu terms checked 7 December; system font rasterized only,
+no font/binary bundled or blanket commercial-rights clearance.
+
+Inspected both full 1280×720 and 640×360 PNGs: totals, component labels,
+approximation/percent and assumptions visible, no clipping observed in
+these samples. Minimum 24 px source/12 px half-size footnotes still need
+intended-device judgement. Static-image inspection is not a Substack preview,
+accessibility certification, encoded-frame, movie playback or speech-sync
+check. Existing movie/captions/renderer/model/optional speech unchanged.
+
+Next: review image/alt text with the companion on the intended publishing
+surface. Open blockers remain human math/editorial/rights, actual-device/
+accessibility review, audio/source-only route choice, parent/package
+reconciliation, approved video destination and separate exact-version video/
+post publication approval. No technical render blocker. No upload/post/merge,
+paid service, private/operator data, account change, assumed Open Notebook
+deployment or additional automation.
+
 ## 6 December 2026 · evening, frame-exact source edit map
 
 Source: live PR #4 head 862acc7babd48cf695c19a63d2f8111098185f7e;

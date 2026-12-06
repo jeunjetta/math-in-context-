@@ -106,6 +106,10 @@ is a separate unpublished writing option for the current review copy, with
 a source-code CTA and no promise of a hosted lesson. It preserves the
 older v7 article, requires an approved video destination before posting,
 and does not adopt a route or authorize publication.
+Its [original before/after illustration](fft-latency/COMPANION_FIGURE.md)
+now has full/half-size draft PNGs, model-derived alt text, editable copy,
+exact-width tests and source/font/output provenance. It is supporting article
+artwork, not a new movie cut or approved publishing asset.
 
 The [Amdahl source note](fft-latency/AMDAHL_SOURCE_NOTE.md) supplies the
 historical citation behind the film's existing “Amdahl-style” label, derives

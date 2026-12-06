@@ -1,0 +1,13 @@
+{
+  "brand": "MATH IN CONTEXT · DRAFT",
+  "title": "Half the Fourier time. Not half the job.",
+  "legend_fourier": "Fourier computation",
+  "legend_other": "Other work",
+  "before": "BEFORE · {baseline} ms total",
+  "after": "AFTER · {new_total} ms total",
+  "saved": "{saved} ms saved · {saved_percent}% less elapsed time",
+  "gain": "Overall speedup: {gain_equation}, not {kernel_gain}×",
+  "assumptions": "Sequential work · same accuracy · no added overhead",
+  "qualifier": "Other work unchanged · synthetic, not a grid benchmark",
+  "alt": "Two bars use the same time scale. Before: {fourier} ms Fourier computation plus {other} ms other work equals {baseline} ms. After: {new_fourier} ms Fourier computation plus the same {other} ms equals {new_total} ms. Halving Fourier time saves {saved} ms, or {saved_percent}% of the original elapsed time. Overall speedup is {gain_equation}, not {kernel_gain}×. Synthetic sequential work assumes the same accuracy, unchanged other work and no added overhead; it establishes no grid readiness."
+}

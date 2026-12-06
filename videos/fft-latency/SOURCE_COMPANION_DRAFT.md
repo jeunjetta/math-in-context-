@@ -33,6 +33,8 @@ Even zero Fourier time leaves **80 ms** of other work: the ideal ceiling
 is **100 / 80 = 1.25×** in this model.
 <!-- END MODEL CHECKED EXAMPLE -->
 
+![Two bars use the same time scale. Before: 20 ms Fourier computation plus 80 ms other work equals 100 ms. After: 10 ms Fourier computation plus the same 80 ms equals 90 ms. Halving Fourier time saves 10 ms, or 10% of the original elapsed time. Overall speedup is 100 / 90 ≈ 1.11×, not 2×. Synthetic sequential work assumes the same accuracy, unchanged other work and no added overhead; it establishes no grid readiness.](companion-figure/figure-1280.png)
+
 The unchanged work sets the ceiling. For an improved step's fraction `f`
 of baseline elapsed time and step speedup `k`, total speedup is
 `1 / ((1-f) + f/k)`. Here `f = 0.20` and `k = 2`; `k` is not a measured
@@ -80,9 +82,10 @@ and `lesson_model.metrics` by `test_source_companion.py`. Those checks cover
 literal content/identity drift, not mathematical/editorial approval, reader
 understanding or actual display in Substack. No render, decoded-frame,
 clipping, equation-display, audio-sync or intended-device review was performed
-for unchanged media. No illustration has been selected or created for this
-article; any illustration needs original provenance, appropriate alt text
-and its own review. No creator screenshot or paper figure is supplied.
+for unchanged media. On 7 December an original optional illustration and
+model-derived alt text were added; see [provenance, reproduction and image
+inspection limits](COMPANION_FIGURE.md). They remain unadopted and need their
+own human/device/rights review. No creator screenshot or paper figure is supplied.
 
 Source links checked 6 December 2026: immutable notebook source via current
 PR #1, original Amdahl scan/context via [AMDAHL_SOURCE_NOTE.md](AMDAHL_SOURCE_NOTE.md),
