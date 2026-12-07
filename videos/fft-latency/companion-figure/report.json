@@ -1,7 +1,7 @@
 {
   "status": "unadopted companion illustration",
   "publication_approved": false,
-  "source_baseline": "de897b0902ffdc9385ddd5ed788040d14a8b2b62",
+  "source_baseline": "7e53d578bf89b27664418099236d5b8ed56a1cff",
   "reference_movie_sha256": "790584a85d73529c882106a0202a26fbdd512018433441d8088f5ad069dbeb5e",
   "resolved_lesson_sha256": "b7bbd15d8b8eb88bd4325b8f9f010988f49c8ba56d706c7f837de35babed46d5",
   "pillow": "12.3.0",
@@ -167,7 +167,7 @@
     "DejaVuSans-Bold.ttf": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890"
   },
   "source_sha256": {
-    "companion_figure.py": "49464d75188219baf38a6e79237578de0466aa1bfa8abc69eefe1d682ac5bbd1",
+    "companion_figure.py": "89717cc7a47eaf24704ac05b80c8d0d8244af8678cb0a23fe9e27e2bd5cfbf2f",
     "fft-latency/companion-figure.json": "00f485632c1f453ec9c5ab16650ed52f640ff016f77766b37649f45ea0aab64f",
     "lesson_model.py": "bb1dc4939db2806b136986f5f287f9d5ecea4f2b9d93336434c96ecde852bc5c",
     "render.py": "186ca20d2a95d9cb10b728edecf786ddc5c47a7ac70ede9f0ae76df70b17b1f1",

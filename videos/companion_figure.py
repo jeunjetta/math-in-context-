@@ -12,11 +12,19 @@ from lesson_model import metrics, context, compact, quotient
 from render import BG, FG, MUTED, CYAN, AMBER, font
 
 COPY = ROOT/'fft-latency/companion-figure.json'
-BASELINE = 'de897b0902ffdc9385ddd5ed788040d14a8b2b62'
+BASELINE = '7e53d578bf89b27664418099236d5b8ed56a1cff'
+
+
+def halving_metrics(lesson):
+    """The fixed heading and alt text describe halving, not arbitrary gains."""
+    m=metrics(lesson)
+    if m['kernel_gain']!=2:
+        raise ValueError('Halving illustration requires kernel_speedup=2; review copy/design before changing gain')
+    return m
 
 
 def geometry(lesson):
-    m=metrics(lesson)
+    m=halving_metrics(lesson)
     def width(key):
         value=1000*m[key]/m['baseline']
         if value.denominator!=1:
@@ -27,7 +35,7 @@ def geometry(lesson):
 
 
 def resolve(lesson,copy):
-    m=metrics(lesson)
+    m=halving_metrics(lesson)
     values=context(lesson)
     values.update(saved_percent=compact(100*m['saved']/m['baseline']),
                   gain_equation=quotient(m['baseline'],m['new_total']))

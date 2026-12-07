@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 from PIL import ImageColor
 
 import companion_figure as f
@@ -34,10 +35,28 @@ class CompanionFigureTests(unittest.TestCase):
             self.assertIn(phrase,words['alt'])
 
     def test_refuses_nonintegral_geometry_and_overflow(self):
-        lesson=copy.deepcopy(self.lesson);lesson['kernel_speedup']=3
-        with self.assertRaises(ValueError):f.geometry(lesson)
+        lesson=copy.deepcopy(self.lesson);lesson['baseline_ms']=300
+        with self.assertRaisesRegex(ValueError,'integer-pixel'):f.geometry(lesson)
         self.copy['title']='overflow '*100
         with self.assertRaises(ValueError):f.render(self.lesson,self.copy)
+
+    def test_nonhalving_scenarios_rejected_before_copy_or_pixels(self):
+        for gain in (1.25,1.6,4):
+            lesson=copy.deepcopy(self.lesson);lesson['kernel_speedup']=gain
+            with self.subTest(gain=gain),patch.object(f.Image,'new') as allocate:
+                for action in (lambda:f.geometry(lesson),
+                               lambda:f.resolve(lesson,self.copy),
+                               lambda:f.render(lesson,self.copy)):
+                    with self.assertRaisesRegex(ValueError,'kernel_speedup=2'):action()
+                allocate.assert_not_called()
+
+    def test_nonhalving_export_does_not_create_destination(self):
+        lesson=copy.deepcopy(self.lesson);lesson['kernel_speedup']=1.25
+        with tempfile.TemporaryDirectory() as folder:
+            out=Path(folder)/'parent'/'new'
+            with patch.object(f,'load',return_value=(None,lesson,self.report,None)):
+                with self.assertRaisesRegex(ValueError,'kernel_speedup=2'):f.export(out)
+            self.assertFalse(out.parent.exists())
 
     def test_article_uses_generated_alt_after_prediction_and_answer(self):
         article=(f.ROOT/'fft-latency/SOURCE_COMPANION_DRAFT.md').read_text()

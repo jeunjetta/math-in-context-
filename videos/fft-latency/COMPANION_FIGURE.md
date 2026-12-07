@@ -42,6 +42,24 @@ model identity, exact geometry and actual glyph bounds. The current report
 is reproducible on this font/Pillow environment; cross-machine byte identity
 is not asserted. Output tests compare both PNGs, alt text and report exactly.
 
+8 December guard update (baseline `7e53d578bf89b27664418099236d5b8ed56a1cff`):
+this design's heading and alt text explicitly describe HALVING. The lower-level
+geometry, copy resolver and renderer now reject any `kernel_speedup` other
+than 2, before resolving copy, allocating pixels or creating export folders.
+A 1.25× in-memory fixture previously drew 20→16 ms Fourier work and a
+96 ms total under the false “Half the Fourier time” heading. The current
+pinned 2× example was never affected. New regressions cover 1.25×, 1.6×
+and 4× rejection and no-output behavior. This is a narrow design contract,
+not a restriction on the wider Amdahl model. To teach another gain, review
+the heading, alt text and design together before deliberately extending it.
+
+Both committed PNGs and `alt.txt` remain byte-for-byte unchanged. Only the
+report's source baseline and renderer-source digest were refreshed to record
+the guarded generator; output hashes, layout, font evidence and model remain
+the same. Fresh output was written to a new ignored test folder, compared
+exactly with the existing artwork, and did not replace a reviewed image.
+No new visual inspection, publishing-surface test or approval is implied.
+
 Inspected the full 1280×720 and 640×360 PNGs on 7 December: both totals,
 component labels, approximation sign, percent wording and assumptions are
 visible without clipping in these samples. The narrow after-label originally

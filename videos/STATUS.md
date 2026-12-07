@@ -6,6 +6,49 @@ It remains unadopted and unapproved. History is retained in the
 [archive through 28 November](STATUS_ARCHIVE.md). Those dated records are
 not the current review request.
 
+## 8 December 2026 · reject contradictory companion scenarios
+
+Source: live PR #4 head 7e53d578bf89b27664418099236d5b8ed56a1cff;
+fresh clone on codex/video-companion-fit-20261208, continuing draft PR #4 /
+codex/video-teaser-pacing. Read main/#1/video README, #1 AGENTS/ROADMAP,
+source registry/full FFT notebook, current log, open PRs and figure code/data.
+#1–4 open/unmerged; #4 combined feedback empty. Root/video AGENTS/ROADMAP
+absent on video head. No notebook/research conclusions changed.
+
+Reproduced a reuse bug with an in-memory 1.25× component-gain fixture:
+20->16 ms Fourier work, 96 ms total, but heading/alt text still said halving.
+The pinned 2× pilot was NOT affected. Add a shared halving-only guard to
+geometry and copy resolution, which rendering/export invoke before pixels
+or output folders. Other gains require an explicit copy/design review,
+not a silent broadening of this illustration's narrow teaching contract.
+
+Files: companion_figure.py, test_companion_figure.py,
+fft-latency/COMPANION_FIGURE.md, fft-latency/companion-figure/report.json,
+and this log. New 1.25/1.6/4× rejection and no-output tests fail on old code
+and pass with the guard. Preserve the independent off-pixel/overflow tests.
+Refresh only the report's source baseline/renderer hash; current PNGs and
+alt text regenerate byte-identically into a NEW ignored folder. No image,
+copy JSON, lesson/model, font, video, captions or optional speech changes.
+
+Validation: uv sync --locked; baseline suite launched before this edit:
+uv run --locked python -m unittest discover -v, 238 tests pass in 135.347s.
+Final changed-source focused run: uv run --locked python -m unittest
+test_companion_figure test_source_companion test_package -v, 19 tests pass
+in 0.370s. Exact output comparisons and report cmp pass; whitespace clean.
+No final changed-source full-suite claim. Python 3.12.16 / locked Pillow
+12.3.0; no dependency/lock change. Official unittest.mock, Pillow drawing
+docs/license checked 8 December; no new rendering-tool or asset choice,
+bundled font/binary, paid service or blanket rights clearance.
+
+No new image inspection, encoded-media/equation/clipping/playback or speech
+sync evidence. Next: human review of the exact source-only film and its
+article/image/alt text. Open blockers: intended-device/accessibility,
+human math/editorial/rights review, audio/route choice, parent/package
+reconciliation, approved public destination and explicit separate exact-version
+video/post publication approval. No technical render blocker; no upload,
+post, merge, account change, private/operator data, assumed Open Notebook
+deployment or additional automation.
+
 ## 7 December 2026 · evening, keep the production handoff short
 
 Source: live PR #4 head 1491ab9a1a1b27825a70adf8fa1c9cfba40bb1e3;
