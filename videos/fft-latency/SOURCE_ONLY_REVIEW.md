@@ -117,3 +117,58 @@ stay intact. Human math/editorial/rights, accessible full playback, audio choice
 and retiming if needed, parent reconciliation, authorized review route and exact-
 version publication approval remain open. Nothing uploaded to YouTube, posted,
 merged, deployed or newly automated. No research conclusions changed.
+
+## 9 December 2026 · bounded arithmetic and source-text review
+
+Assistant review against live PR #4 source commit
+`07ca30a378f92b8c9c7ea8a280359528b7607a25`. This is not independent human
+mathematical/editorial approval. Scope: all eight resolved scenes, 19 reading
+cues, assumptions and matching unpublished description above. The pinned
+manifest, its rendering-source hashes, resolved lesson and VTT hashes pass
+`descriptive_transcript.load()` checks. Reference movie SHA-256 remains
+`790584a85d73529c882106a0202a26fbdd512018433441d8088f5ad069dbeb5e`;
+the movie itself was not accessed, decoded or re-rendered in this review.
+
+| Window | Reproduced check | Scope and limitation |
+|---|---|---|
+| 8–18 s | 20 + 80 = 100 ms. Fourier share is 20/100 = 1/5. | Invented elapsed times for one sequential workload, not instruction shares or telemetry. |
+| 18–30 s | 20/2 = 10 ms; 10 + 80 = 90 ms; 100 − 90 = 10 ms saved. | Other work unchanged, same accuracy and no added overhead are assumptions. Accuracy preservation is not proved by faster arithmetic. |
+| 30–40 s | Old/new = 100/90 = 10/9 ≈ 1.11×. | “About” correctly marks rounding. The 10% latency reduction is not a 2× whole-workload gain. |
+| 40–49 s | Zero Fourier time leaves 80 ms; 100/80 = 5/4 = 1.25×. | Ideal model ceiling, not an achieved benchmark; any positive Fourier time stays below it. |
+| 49–61 s | Complexity: operation-count growth. Stability: numerical-error behavior. Latency: elapsed whole-workload time. Readiness: separate system/deadline validation. | These are distinct questions. The arithmetic supplies neither an error analysis nor a deadline bound; card readability is not approved here. |
+| 61–70 s | Accuracy, data movement and worst-case deadlines are explicitly further checks. | No operational recommendation, new FFT, real-time EMT or grid capability follows. |
+| 70–80 s | CTA offers the immutable Python/Marimo source, not a deployed lesson. | PR #1 is still unmerged; no running app or Open Notebook deployment was verified. |
+
+The concept connection is Fourier methods → component cost → whole-workload
+latency. Grid readiness is a separate validation question, not the next
+automatic implication. The source notebook at
+`7905dc2b30ad9c05436f4db4a03d9cfe34224ffc` uses the same sequential formula
+and assumptions; no notebook or research conclusions were changed.
+
+Primary-source context rechecked 9 December:
+[Amdahl's original 1967 paper, CMU scan](https://www.cs.cmu.edu/~18742/papers/Amdahl1967.pdf)
+discusses sequential overhead and problem irregularities; it is historical
+context, not the origin of our synthetic times or a grid-readiness result.
+[FFTW's introduction](https://www.fftw.org/fftw3_doc/Introduction.html)
+distinguishes planning from execution, including one-time planning costs;
+[the authors' accuracy comments](https://fftw.org/accuracy/comments.html)
+discuss implementation-dependent floating-point errors. These support keeping
+the questions separate, not an assertion that a faster implementation keeps
+accuracy or avoids overhead. No source figure, clip or quotation was reused;
+read access is not asset/codec/commercial-use clearance. See the existing
+[Amdahl source note](AMDAHL_SOURCE_NOTE.md) for the additive derivation.
+
+Validation: `uv sync --locked`; exact `Fraction` calculation from the pinned
+lesson independently reproduces 90 ms, 10 ms saved, 1/10 latency reduction,
+10/9 gain and 5/4 ceiling. `uv run --locked python -m unittest
+test_amdahl_accounting test_source_companion test_source_only_review
+test_package -v`: 20 focused tests pass in 0.347 s. These include selected
+component-pixel tests, not encoded-film inspection. No arithmetic or
+source-text contradiction found in this inspected scope; no full-suite,
+clipping, playback, accessibility or audio-synchronization claim.
+
+Next remains human review of this exact full copy and its companion text/image,
+especially reading density and the 70 s transition. Intended-device/accessibility
+and human math/editorial/rights review, audio/route choice, parent/package
+reconciliation, authorized public destination and explicit exact-version
+publication approval remain open. This check clears none of those gates.

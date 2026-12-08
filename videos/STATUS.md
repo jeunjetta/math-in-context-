@@ -6,6 +6,44 @@ It remains unadopted and unapproved. History is retained in the
 [archive through 28 November](STATUS_ARCHIVE.md). Those dated records are
 not the current review request.
 
+## 9 December 2026 · morning, review the source-only arithmetic and claims
+
+Source: live PR #4 head 07ca30a378f92b8c9c7ea8a280359528b7607a25;
+fresh clone on codex/video-source-claim-review-20261209, continuing draft
+PR #4 / codex/video-teaser-pacing. Read current main/#1/video README,
+#1 AGENTS/ROADMAP/source registry/FFT notebook, active log, source-only
+review/content and open PRs. #1–4 open/unmerged; #4 feedback empty.
+Root/video AGENTS/ROADMAP absent on video head. Research untouched.
+
+Bounded increment: append an assistant arithmetic/source-text review to
+fft-latency/SOURCE_ONLY_REVIEW.md, covering all eight scenes/19 cues and
+the matching description. Reproduce 20/2+80=90 ms, 10 ms saved, 10/9 total
+gain and ideal 5/4 ceiling; distinguish assumptions, rounding, source-only
+CTA and four separate complexity/stability/latency/readiness questions.
+No contradiction found in inspected source scope; not independent human
+math/editorial approval. Primary Amdahl paper scan and FFTW introduction/
+accuracy comments rechecked; sources are context, not synthetic timing,
+accuracy-preservation or operational evidence.
+
+Files: that existing review document and this log only. No new helper,
+tool/dependency/lock choice, lesson, caption, image, movie, speech or research
+change. Validation: uv sync --locked; pinned manifest/rendering-source/
+resolved-lesson/VTT hashes checked through descriptive_transcript.load();
+independent Fraction diagnostic returns 90, 10, 1/10, 10/9 and 5/4.
+uv run --locked python -m unittest test_amdahl_accounting
+test_source_companion test_source_only_review test_package -v:
+20 focused tests pass in 0.347s; post-document rerun passes in 0.349s.
+git diff --check clean. Python 3.12.16 / locked Pillow 12.3.0.
+No full-suite or encoded-media check; selected component-pixel tests do
+not establish clipping, equation legibility or playback acceptance.
+
+Next: human review of the exact full source-only film and companion text/image.
+Exact blockers remain intended-device/accessibility and human math/editorial/
+rights review, audio/route choice, parent/package reconciliation, authorized
+public destination and explicit separate exact-version publication approvals.
+No technical render blocker. No upload/post/merge, account change, private/
+operator data, assumed deployment, paid service or additional automation.
+
 ## 8 December 2026 · evening, cross-check the edit and reading timelines
 
 Source: live PR #4 head 01cd76c32ba38450b1feb8543d92c3ce73d3295a;
