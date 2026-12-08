@@ -38,6 +38,9 @@ and [JSON](fft-latency/source-edit-map.json) list the current eight scenes,
 19 caption ranges, four active panels and three motion/equation landmarks.
 Ranges are start-inclusive/end-exclusive; this is source timing, not a fresh
 encoded-media check or speech synchronization, and it does not alter the cut.
+The edit-map regressions compare all 19 texts/ranges with both VTT and SRT,
+and all optional rehearsal allocations with that map. These are exact source
+consistency checks, not measured speech timing or encoded-frame acceptance.
 Choose the release design before reconciling candidate, captions and package;
 do not substitute the older worksheet's ending prompts. Full intended-device
 playback, human math/editorial/rights, text-equivalence/assistive-tech review,

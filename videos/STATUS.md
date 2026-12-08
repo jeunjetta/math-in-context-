@@ -6,6 +6,48 @@ It remains unadopted and unapproved. History is retained in the
 [archive through 28 November](STATUS_ARCHIVE.md). Those dated records are
 not the current review request.
 
+## 8 December 2026 · evening, cross-check the edit and reading timelines
+
+Source: live PR #4 head 01cd76c32ba38450b1feb8543d92c3ce73d3295a;
+fresh clone on codex/video-timing-audit-20261208, continuing draft PR #4 /
+codex/video-teaser-pacing. Read current main/#1/video README, #1 AGENTS/
+ROADMAP/source registry/FFT notebook, active status, open PRs and current
+map/sidecar/rehearsal data and validators. #1–4 open/unmerged; #4 combined
+feedback empty. Root/video AGENTS/ROADMAP absent. Research untouched.
+
+Bounded regression increment: compare every committed edit-map cue with
+BOTH plain-text VTT and SRT, including exact text and start/end frames.
+Independent integer-millisecond conversion checks frame-grid divisibility
+before division; no rounding or reuse of the map's frame_at helper. Also
+compare all optional rehearsal allocation windows/caption associations with
+the map using exact Fraction conversion. Explicitly retain unrecorded,
+unapproved/silent flags and the distinction between speech and reading copy.
+Reuses the existing narrow sidecar test parser; no general-format claim.
+
+Files: test_source_edit_map.py, README.md pointer and this log. No new
+runtime/helper, renderer/tool selection, dependency/lock, source JSON,
+generated map/sheet, VTT/SRT, image, movie, speech or math changes.
+
+Validation: uv sync --locked; source_edit_map.py --check and
+source_narration.py --check; uv run --locked python -m unittest
+test_source_edit_map test_source_srt test_source_narration
+test_descriptive_transcript -v. All 25 focused tests pass in 0.282s,
+including the existing FFmpeg subtitle-only round-trip (no skip).
+Three additional in-memory start-frame/end-frame/text mutations are each
+detected by the new comparison; no fixtures written. git diff --check clean.
+Python 3.12.16 / locked Pillow 12.3.0. Official Python Fraction docs checked
+8 December; no new asset, font, binary, paid service or rights clearance.
+
+These checks establish source consistency, NOT recorded speech alignment,
+encoded caption/pixel acceptance, clipping/equation/device playback or
+accessibility approval. No movie opened/rendered/decoded. Next: actual
+human review of the exact source-only film and supporting article/image.
+Open blockers remain intended-device/accessibility and math/editorial/rights
+review, audio/route choice, parent/package reconciliation, approved public
+destination and explicit separate exact-version video/post publication
+approval. No technical render blocker. No upload/post/merge, account change,
+private/operator data, assumed Open Notebook deployment or new automation.
+
 ## 8 December 2026 · reject contradictory companion scenarios
 
 Source: live PR #4 head 7e53d578bf89b27664418099236d5b8ed56a1cff;
