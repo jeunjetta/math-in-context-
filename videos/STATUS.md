@@ -6,6 +6,51 @@ It remains unadopted and unapproved. History is retained in the
 [archive through 28 November](STATUS_ARCHIVE.md). Those dated records are
 not the current review request.
 
+## 10 December 2026 · morning, recheck caption QA on the exact movie
+
+Source: live PR #4 head b385a3ec7f77d6424ff25e274a102c419d865707;
+fresh clone on codex/video-caption-qa-recheck-20261210, continuing draft
+PR #4 / codex/video-teaser-pacing. Read current main/#1/video README,
+#1 AGENTS/ROADMAP/source registry/FFT notebook, status, open PRs and audit
+code/evidence. #1–4 open/unmerged; #4 issue/review feedback empty.
+Root/video AGENTS/ROADMAP absent on video head. Research untouched.
+
+Bounded increment: validate yesterday's pixel-read maintenance against the
+ACTUAL existing movie, rather than only source-derived fixtures. Recovered
+the 732,406-byte exact review copy; hash matches 790584a8...dbeb5e before
+the same in-memory bytes feed the decoder. All four complete sample records
+(1212,1284,1356,1428) match archived encoded-caption-report.json exactly:
+RGB hashes, captions/times, both core counts, extrema and unrounded ratios.
+FFmpeg is now 7.1.6-0+deb13u1, versus archived 7.1.5; the initial comparison
+stopped on that version-string difference, then a scoped comparison recorded
+it explicitly. No cross-build or all-frame reproducibility generalization.
+
+Files: fft-latency/ENCODED_CAPTION_AUDIT.md and this log. Original receipt,
+renderer/helper code, pins/lock, source/captions/images/movie unchanged.
+New report and five extracted PNGs remain ignored under out/. The dated audit
+records actual execution head/current helper/report hashes separately from
+the helper's retained historical source_commit field; no old receipt relabelled.
+
+Validation: uv sync --locked; actual encoded_caption_audit.py extraction
+with -W error::DeprecationWarning succeeds. Same warning-strict unittest
+run of test_encoded_caption_audit test_contrast_audit test_source_only_review
+test_package: 25 tests pass in 0.259s. No full-suite or whole-film verifier
+claim. Existing loader checks twelve archived rendering sources and resolved
+lesson/VTT identity. Python 3.12.16 / Pillow 12.3.0; same font hash.
+git diff --check clean. Official FFmpeg select/Pillow deprecation docs
+rechecked; no new tool choice, license clearance, paid service or dependency.
+
+Inspected newly decoded 640-wide four-frame sheet and full-size 53.5s
+stability frame: no clipping/wrong active category observed there. Footer
+small; reading load still needs actual-device playback. No new encode,
+equation/cue-cut/full playback or audio-sync evidence, no accessibility pass.
+Next: human review of the exact full source-only film and companion text/image.
+Exact blockers remain intended-device/accessibility and human math/editorial/
+rights review, audio/route choice, parent/package reconciliation, authorized
+public destination and explicit exact-version publication approvals. No
+technical render blocker; no upload/post/merge, account change, private/
+operator data, assumed Open Notebook deployment or additional automation.
+
 ## 9 December 2026 · evening, keep caption-core QA warning-clean
 
 Source: live PR #4 head 74ff02930db19e3545da1dd503b3748ab9342c9c;
