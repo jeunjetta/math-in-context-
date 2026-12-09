@@ -6,6 +6,56 @@ It remains unadopted and unapproved. History is retained in the
 [archive through 28 November](STATUS_ARCHIVE.md). Those dated records are
 not the current review request.
 
+## 9 December 2026 · evening, keep caption-core QA warning-clean
+
+Source: live PR #4 head 74ff02930db19e3545da1dd503b3748ab9342c9c;
+fresh clone on codex/video-source-review-20261209-evening, continuing
+draft PR #4 / codex/video-teaser-pacing. Read current main/#1/video README,
+#1 AGENTS/ROADMAP/source registry/FFT notebook, current status/content and
+all open PR bodies. #1–4 remain open/unmerged; #4 issue/review feedback
+empty. Root/video AGENTS/ROADMAP absent on video head. Research untouched.
+
+Bounded maintenance increment discovered during full regression: the encoded
+caption-core diagnostic used Pillow's deprecated Image.getdata in three
+pixel reads. All four existing tests run, but three error with deprecation
+warnings promoted to errors. Replace those reads with get_flattened_data,
+supported by the unchanged pinned Pillow 12.3.0. Add a regression that blocks
+getdata and treats deprecation warnings as errors. It fails before the fix
+and passes after; no warning suppression added to production code.
+
+Files: encoded_caption_audit.py, test_encoded_caption_audit.py and this log.
+The mask erosion, pixel selection, luminance/extrema/ratio formula and
+diagnostic limitations are unchanged. Four source-derived RGB fixtures give
+exactly identical measurement dictionaries and eight mask byte sequences
+against the previous implementation. These are NOT movie-decode samples.
+Archived audit receipts/previews retain their original script identities;
+none was regenerated or relabelled as new encoded evidence.
+
+Validation: uv sync --locked; BEFORE edits the full workshop suite passes
+242 tests in 164.550s. AFTER the fix, uv run --locked python
+-W error::DeprecationWarning -m unittest test_encoded_caption_audit
+test_contrast_audit test_source_only_review test_package -v passes all
+25 focused tests in 0.557s. No final changed-source full-suite claim.
+source_edit_map.py, source_narration.py, transcript_reading_view.py,
+descriptive_transcript.py and fft_review_player.py --check pass without
+writing; Node review-player logic check passes. Python 3.12.16 / locked
+Pillow 12.3.0. git diff --check clean.
+
+Official [Pillow deprecation guidance](https://pillow.readthedocs.io/en/stable/deprecations.html#image-getdata)
+and [pixel-read API](https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.Image.get_flattened_data)
+checked 9 December: replacement returns the same flattened pixel values
+as a tuple. No renderer/tool selection, dependency/lock upgrade, new asset,
+font/binary, paid service or blanket commercial-use clearance.
+
+No film/caption/lesson/image changes, new encode/decode/visual inspection,
+speech synchronization or device/readability/accessibility approval. Next:
+human review of the exact full source-only copy and its companion text/image.
+Exact blockers remain intended-device/accessibility and human math/editorial/
+rights review, audio/route choice, parent/package reconciliation, authorized
+public destination and explicit exact-version publication approvals. No
+technical render blocker; no upload/post/merge, account change, private/
+operator data, assumed Open Notebook deployment or additional automation.
+
 ## 9 December 2026 · morning, review the source-only arithmetic and claims
 
 Source: live PR #4 head 07ca30a378f92b8c9c7ea8a280359528b7607a25;

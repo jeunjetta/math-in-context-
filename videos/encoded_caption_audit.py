@@ -26,7 +26,7 @@ def light(rgb):
 def core_mask(image, rgb):
     """Only exact source colors with a same-color 3x3 neighbourhood."""
     mask = Image.new('L', image.size)
-    mask.putdata([255 if p == rgb else 0 for p in image.getdata()])
+    mask.putdata([255 if p == rgb else 0 for p in image.get_flattened_data()])
     return mask.filter(ImageFilter.MinFilter(3))
 
 
@@ -36,7 +36,8 @@ def measure(reference, decoded):
     values = []
     for rgb in ((244, 247, 252), (10, 17, 28)):
         mask = core_mask(reference, rgb)
-        samples = [light(pixel) for pixel, selected in zip(decoded.getdata(), mask.getdata()) if selected]
+        samples = [light(pixel) for pixel, selected in
+                   zip(decoded.get_flattened_data(), mask.get_flattened_data()) if selected]
         if not samples:
             raise ValueError('No solid source core; do not extrapolate to thin glyphs')
         values.append(samples)
