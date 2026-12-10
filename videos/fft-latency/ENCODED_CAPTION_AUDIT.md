@@ -147,3 +147,32 @@ Official FFmpeg select and Pillow deprecation documentation rechecked
 No new renderer, dependency, source asset or commercial/codec clearance.
 Next remains actual human/device review of the exact full copy. All existing
 math/editorial/rights, audio/route, parent/package and publication gates stay open.
+
+## 10 December 2026 · distinguish reference and execution provenance
+
+Source baseline: `03397b5ac5bfba26bc4679e34486a62864b9641c`.
+New helper reports rename the old hard-coded `source_commit` key to
+`reference_source_commit`. Its unchanged value identifies the original
+`053c1cacd2a9a0de25626ce41d7543fef59c35ef` audit reference, NOT the
+current execution head. `script_sha256` continues to hash the helper bytes
+actually used. Record the independently checked execution commit in the
+accompanying production log; this helper does not inspect Git, verify a clean
+worktree or supply a commit attestation. No new CLI argument is needed.
+
+This is a report-field migration only: new consumers should use
+`reference_source_commit`; historical receipts retain `source_commit` with
+the historical meaning documented above. Do not rewrite old receipts or
+infer that their commit field is the current head. Movie/source checks,
+decoder command, pixel selection, measurement math, output files and
+false-publication-approval flag are otherwise unchanged.
+
+The new report-assembly regression uses explicitly SYNTHETIC movie bytes,
+a mock decoder and a synthetic RGB image. It exercises the JSON receipt,
+reference key, current script hash, false approval and existing-directory
+no-overwrite guard. It does not validate any real MP4, new encoded samples
+or actual playback. The first test attempt compared a Python tuple to its
+JSON array directly; normalizing the returned report through JSON fixed
+that test assertion before reproducing the old missing-key failure.
+The corrected regression fails on the old report and passes with the rename.
+The earlier real-movie recheck remains historical evidence for its own
+named helper hash. No archived report, preview or movie is regenerated here.

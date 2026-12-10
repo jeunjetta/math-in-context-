@@ -78,7 +78,8 @@ def audit(movie, out):
         image.save(out/f'frame-{n}.png')
         sheet.paste(image.resize((640,360), Image.Resampling.LANCZOS), (0,i*360))
     sheet.save(out/'samples-640.png')
-    report = dict(source_commit='053c1cacd2a9a0de25626ce41d7543fef59c35ef',
+    # Historical audit reference, NOT an automatically verified execution head.
+    report = dict(reference_source_commit='053c1cacd2a9a0de25626ce41d7543fef59c35ef',
                   movie_sha256=digest(data), movie_bytes=len(data),
                   script_sha256=colors.sha(__file__), pillow=pillow_version,
                   font_sha256=colors.sha(source.render.font(34).path),

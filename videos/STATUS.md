@@ -6,6 +6,42 @@ It remains unadopted and unapproved. History is retained in the
 [archive through 28 November](STATUS_ARCHIVE.md). Those dated records are
 not the current review request.
 
+## 10 December 2026 · evening, label caption-QA provenance accurately
+
+Source: live PR #4 head 03397b5ac5bfba26bc4679e34486a62864b9641c;
+fresh clone on codex/video-caption-provenance-20261210, continuing draft
+PR #4 / codex/video-teaser-pacing. Read current main/#1/video README,
+#1 AGENTS/ROADMAP/source registry/FFT notebook, current log/audit and open
+PRs. #1–4 open/unmerged; #4 feedback empty. Root/video AGENTS/ROADMAP
+absent. No research/notebook changes; Open Notebook deployment not assumed.
+
+Bounded fix: new encoded-caption reports use reference_source_commit for
+the hard-coded original audit baseline, not the misleading source_commit.
+The actual helper bytes remain identified by script_sha256; execution head
+is recorded separately here. No automatic Git/worktree attestation, new
+CLI option or helper. Historical receipts keep their original keys/bytes.
+Files: encoded_caption_audit.py, test_encoded_caption_audit.py,
+fft-latency/ENCODED_CAPTION_AUDIT.md and this log. One synthetic mocked-
+decoder report-assembly regression fails on the old key and passes after
+the rename; also checks JSON round-trip, script hash, false approval and
+existing-directory rejection before a second decoder call. Initial test
+tuple-versus-JSON-array assertion corrected before reproducing the key bug.
+
+Validation: uv sync --locked; uv run --locked python
+-W error::DeprecationWarning -m unittest test_encoded_caption_audit
+test_contrast_audit test_source_only_review test_package -v:
+26 focused tests pass in 0.711s; git diff --check clean. Python 3.12.16 /
+Pillow 12.3.0 retained; official Python JSON docs checked 10 December.
+No full-suite/new real decode, render, visual/audio-sync or device review.
+No movie/caption/math/measurement/asset/dependency/lock/archived receipt change.
+
+Next: human review of the exact full source-only copy and companion text/image.
+Blockers remain intended-device/accessibility and independent math/editorial/
+rights review, audio/route choice, parent/package reconciliation, authorized
+public destination and explicit exact-version publication approvals. No
+technical render blocker. No upload/post/merge, account change, private/
+operator data, paid service, new license clearance or additional automation.
+
 ## 10 December 2026 · morning, recheck caption QA on the exact movie
 
 Source: live PR #4 head b385a3ec7f77d6424ff25e274a102c419d865707;
