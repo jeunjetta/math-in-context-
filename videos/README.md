@@ -102,6 +102,21 @@ with `python3 transcript_reading_view.py --write`. No dependency/lock change.
 Run `python3 -m unittest test_transcript_reading_view test_descriptive_transcript -v`.
 The CLI checks structure/identity, not visual equivalence or accessibility.
 
+Keyboard handoff (11 December): the visible first skip link now targets an
+explicitly focusable main region (`tabindex="-1"`), with a focus outline.
+Negative tabindex avoids adding an ordinary sequential Tab stop in the
+source design; actual browser/user preferences still matter. No JavaScript
+or positive tabindex ordering is added. This is a source improvement, not a
+claim that the previous file failed in every browser or that this one passes.
+Based on [W3C's skip-link technique](https://www.w3.org/WAI/WCAG22/Techniques/general/G1)
+and the [HTML focus standard](https://html.spec.whatwg.org/multipage/interaction.html#attr-tabindex),
+checked 11 December 2026. In a permitted existing browser, test the local file:
+Tab to the first link, activate it with Enter, confirm focus/visible outline
+at “Assumptions and persistent labels”, then Tab forward to a source link
+and Shift-Tab back. Also check enlargement/reflow and screen-reader reading
+position separately. Record the browser/device and actual result; none of
+these interaction checks has been performed by the markup regression test.
+
 ## Retained studies and supporting drafts
 
 The [source-only companion article](fft-latency/SOURCE_COMPANION_DRAFT.md)

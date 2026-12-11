@@ -7,6 +7,47 @@ It remains unadopted and unapproved. History is retained in the
 [archive through 28 November](STATUS_ARCHIVE.md). Those dated records are
 not the current review request.
 
+## 11 December 2026 · evening, explicit keyboard target for the reading view
+
+Source: live PR #4 head 9d5d26272e1fc27d3c34ee700e9dcec5cb211b27;
+fresh clone on dedicated codex/video-teaser-pacing, continuing draft PR #4.
+Read main README, #1 README/AGENTS/ROADMAP/source registry/FFT notebook,
+video README/current status and open PRs. Root/video AGENTS/ROADMAP absent;
+#1–4 remain open/unmerged, #4 discussion/review feedback empty. No research
+or notebook conclusions changed; Open Notebook deployment not assumed.
+
+Bounded increment: give the existing offline HTML companion's main region
+tabindex=-1 and a focus outline, keeping the visible first skip link and
+all lesson words/times intact. No extra ordinary Tab stop or positive
+tabindex ordering is designed in. This makes the target explicitly focusable;
+it is NOT evidence that every browser failed before, or passes afterward.
+README includes an exact keyboard check for a permitted existing browser.
+Files: transcript_reading_view.py, test_transcript_reading_view.py,
+fft-latency/DESCRIPTIVE_TRANSCRIPT.html, README.md and this log (all videos/).
+No new helper, runtime/dependency/lock, renderer, scene, caption, equation,
+movie, audio, asset or archived receipt change. No new tool/license selection;
+Python license and primary W3C G1/WHATWG tabindex guidance checked today.
+Links and manual procedure are in the video README; no blanket clearance.
+
+Validation: uv sync --locked (Python 3.12.16 / Pillow 12.3.0 retained).
+New markup regression fails against old generator (missing tabindex), then
+passes after the change. Regenerated HTML differs only in the target attribute
+and outline rule. Warning-strict unittest run of test_transcript_reading_view,
+test_descriptive_transcript, test_source_edit_map, test_source_only_review,
+test_package: 37 focused tests pass in 0.403s. Generated --check and
+git diff --check pass. This is parsed-source evidence, NOT real focus
+movement, next-Tab order, screen-reader/reflow/device or conformance evidence.
+No full-suite, new render/decode/frame inspection/full playback or audio-sync
+claim. The existing movie remains silent and unapproved.
+
+Next: permitted browser keyboard/reading-view review alongside intended-device
+playback of the exact full source-only copy. No technical render blocker.
+Remaining gates: human math/editorial/rights and text-equivalence/accessibility
+review, audio/route choice, parent/package reconciliation, authorized public
+destination and explicit exact-version publication approval. Prior browser
+permission blocker not retried or bypassed; no browser pass asserted. No
+upload/post/merge, account change, private/operator data, purchase or new automation.
+
 ## 11 December 2026 · morning, shorten the current production handoff
 
 Source: live PR #4 head 75c07752045d555fa6733089fb18f107c5564713;

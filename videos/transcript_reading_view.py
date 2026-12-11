@@ -30,6 +30,7 @@ def document(spec, lesson, report, ending):
         'h1{font-size:1.65rem;line-height:1.25}h2{font-size:1.3rem;line-height:1.35}',
         'section{border-top:1px solid #52677b;margin-top:2rem;padding-top:1rem}',
         'a{color:#0645ad;text-underline-offset:.15em}a:focus-visible{outline:3px solid #152334}',
+        'main:focus{outline:3px solid #152334;outline-offset:.25rem}',
         'li{margin-block:.75rem}ul,ol{padding-inline-start:1.5rem}',
         '@media print{body{max-width:none}nav{display:none}section{break-inside:auto}}',
         '</style></head><body>', '<a href="#main">Skip to reading text</a>',
@@ -46,7 +47,7 @@ def document(spec, lesson, report, ending):
     for n, scene in enumerate(lesson['scenes'], 1):
         label=f"{scene['start']:g}–{scene['end']:g} seconds · {scene['heading']}"
         lines.append(f'<li><a href="#scene-{n}">{escape(label)}</a></li>')
-    lines += ['</ol></nav>', '<main id="main">', '<h2>Assumptions and persistent labels</h2>',
+    lines += ['</ol></nav>', '<main id="main" tabindex="-1">', '<h2>Assumptions and persistent labels</h2>',
         p('; '.join(lesson['assumptions'])+'. All times are synthetic milliseconds, not grid telemetry. '
           'The early scenes carry a VISUAL DRAFT marker and a synthetic/no-telemetry footer. '
           'An advancing bottom line indicates elapsed video progress, not measured workload latency. '

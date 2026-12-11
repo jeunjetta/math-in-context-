@@ -137,6 +137,21 @@ class ReadingViewTests(unittest.TestCase):
         for bad in ('position:fixed', 'white-space:nowrap', 'overflow:hidden'):
             self.assertNotIn(bad,self.html)
 
+    def test_skip_target_explicitly_focusable_without_extra_tab_stop(self):
+        # Source contract only: actual fragment-focus and next-Tab behavior
+        # still require browser/keyboard testing, not this HTML parser.
+        links=[a for tag,a in self.parsed.tags if tag=='a']
+        self.assertEqual(links[0]['href'],'#main')
+        targets=[a for tag,a in self.parsed.tags if a.get('id')=='main']
+        self.assertEqual(len(targets),1)
+        self.assertEqual(targets[0].get('tabindex'),'-1')
+        self.assertIn('main:focus{outline:3px solid #152334;outline-offset:.25rem}',self.html)
+        # Negative tabindex does not insert the long reading area into the
+        # ordinary sequential Tab order; no positive reordering anywhere.
+        for _,attrs in self.parsed.tags:
+            if 'tabindex' in attrs:
+                self.assertLessEqual(int(attrs['tabindex']),0)
+
     def test_no_active_or_automatic_external_resources(self):
         for tag,attrs in self.parsed.tags:
             self.assertNotIn(tag,('script','img','video','audio','iframe','object','form','link'))
