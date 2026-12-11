@@ -7,6 +7,44 @@ It remains unadopted and unapproved. History is retained in the
 [archive through 28 November](STATUS_ARCHIVE.md). Those dated records are
 not the current review request.
 
+## 12 December 2026 · morning, full production regression baseline
+
+Source: live PR #4 head 689da49be78732002861e544747fa2bda3bdad08,
+tree 6321797e9b46e69c386b7a84b85d7dfb166338f1; fresh clone on dedicated
+codex/video-teaser-pacing. Read current main/video README, #1 README/AGENTS/
+ROADMAP/source registry/FFT notebook and current status/open PRs. Root/video
+AGENTS/ROADMAP absent; #1–4 still open/unmerged; #4 feedback empty.
+
+Bounded increment: close the accumulated focused-only validation gap with
+a warning-strict run of the ENTIRE existing video workshop suite, including
+retained studies, before changing another candidate. From videos/:
+`uv sync --locked`, then `uv run --locked python -W error::DeprecationWarning
+-m unittest discover -p 'test_*.py'`: **245 tests pass in 144.048s**, zero
+failures/errors/skips. Expected argparse messages exercise overwrite guards.
+Includes existing source-frame/layout, arithmetic, caption/sidecar, frozen
+identity, QA-fixture and generated-companion tests; not a fresh review of the
+actual MP4. Test codecs/subtitle round-trip use fixtures, not owner review media.
+
+Also pass: `node test_review_player_logic.cjs`, and generated --check for
+transcript_reading_view.py, source_edit_map.py, fft_review_player.py.
+Node uses DOM shims, not browser/native-media/keyboard evidence. Worktree is
+clean after all checks. Python 3.12.16, Pillow 12.3.0, uv 0.13.13,
+Node v24.24.0, FFmpeg/FFprobe 7.1.6-0+deb13u1. Pins/lock unchanged.
+Official Pillow deprecation/license pages rechecked; stable docs now describe
+13.0.0, while this run deliberately tests the locked 12.3.0. No tool migration,
+new dependency, paid service, bundled font/codec or blanket rights clearance.
+
+File changed: this log only. No new production code/helper/scene/caption,
+movie/audio, source/asset, archived receipt, notebook or research change.
+No new candidate encode/decode/sample inspection, continuous playback,
+speech-sync, browser/device/accessibility or independent math/rights approval.
+No technical render blocker. Next: permitted browser keyboard/reading-view
+review and complete intended-device playback of the exact full source-only
+copy. Human math/editorial/rights and text-equivalence/accessibility review,
+audio/route choice, parent/package reconciliation, authorized public destination
+and exact-version publication approval remain open. No upload/post/merge,
+account change, private/operator data, assumed deployment or new automation.
+
 ## 11 December 2026 · evening, explicit keyboard target for the reading view
 
 Source: live PR #4 head 9d5d26272e1fc27d3c34ee700e9dcec5cb211b27;
