@@ -7,6 +7,49 @@ It remains unadopted and unapproved. History is retained in the
 [archive through 28 November](STATUS_ARCHIVE.md). Those dated records are
 not the current review request.
 
+## 12 December 2026 · evening, clarify layout-check provenance
+
+Source: live PR #4 head d7f55bf88475d4421ca9cbba6b31f09d94d647fd;
+fresh clone on codex/video-teaser-pacing. Read main/video README, #1 README/
+AGENTS/ROADMAP/source registry/FFT notebook and current log/open PRs. Root/video
+AGENTS/ROADMAP absent; #1–4 still open/unmerged; #4 feedback empty.
+
+Bounded fix: new source_container_layout.py reports use reference_source_commit
+for the hard-coded historical baseline, not the ambiguous source_commit.
+Actual helper bytes retain their layout_source_sha256; neither field attests
+the execution checkout. README explains recording the execution head separately.
+The archived 4 December receipt remains byte-identical (SHA256
+86abae7f30678dd23984fcdb0d14740a3de49bc9513c3f03e137dd784660db36).
+Its historical helper hash 8d762909...568f1c matches the helper in commit
+72cf87f82dcb3a7879d62ec335ec7d3eb89df621, not a claim that today's code
+ran in December's original audit. The historical reference baseline predates
+the helper, so it is not an appropriate locator for that helper's source.
+Archive test now pins the immutable receipt/historical identity, while the new
+report test checks the current helper hash and explicit reference field.
+
+Validation: new synthetic-header/mocked-identity regression fails on the old
+missing reference key, then passes after the one-field rename; JSON round-trip,
+two identity-gate calls, false decode/approval flags and current helper hash
+checked. Existing no-overwrite test rejects an occupied receipt before media
+access. uv sync --locked; Python 3.12.16 / Pillow 12.3.0 unchanged.
+Warning-strict test_source_container_layout test_encoded_caption_audit
+test_source_only_review test_package: 25 focused tests pass in 0.690s;
+git diff --check clean. Morning's 245-test full-suite result is historical,
+not a new full-suite run after this patch. No actual MP4 layout rerun,
+encode/decode/frame inspection, playback, speech-sync or browser/device review.
+
+Files: source_container_layout.py, test_source_container_layout.py, README.md,
+this log (all videos/). No helper addition, renderer/lesson/caption/movie/audio,
+archived receipt, dependency/lock, notebook/research or asset change. Official
+Python JSON/license docs checked today; no tool/license selection, blanket
+rights clearance or paid service. Next: permitted browser keyboard/reading-view
+review and full intended-device playback of the exact source-only movie.
+Human math/editorial/rights and text-equivalence/accessibility review, audio/
+route choice, parent/package reconciliation, authorized destination and exact-
+version publication approval remain open; no technical render blocker. No
+upload/post/merge, account change, private/operator data, assumed deployment
+or new automation.
+
 ## 12 December 2026 · morning, full production regression baseline
 
 Source: live PR #4 head 689da49be78732002861e544747fa2bda3bdad08,

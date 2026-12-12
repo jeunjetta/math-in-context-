@@ -62,6 +62,12 @@ HTTP/progressive-loading or device-playback evidence. It does not clear a gate.
 Reproduce from `videos/` with `uv run --locked python source_container_layout.py
 /absolute/path/fft-source-only-review.mp4 --out out/layout-check-new.json`
 (parent directory must exist; the receipt must not). No media is changed.
+New layout reports label the fixed historical baseline as
+`reference_source_commit`, not the checkout used to run the helper.
+`layout_source_sha256` identifies the actual helper bytes; it does not attest
+the Git/worktree state. Record the execution head separately, as in the
+dated status log. The 4 December receipt keeps its original `source_commit`
+key and historical helper hash; it is not relabelled as a current-code run.
 See [FFmpeg's MOV/MP4 guidance](https://ffmpeg.org/ffmpeg-formats.html) on
 front-loaded metadata; actual loading still depends on the delivery/player.
 The [contrast audit](fft-latency/CONTRAST_AUDIT.md) checks intended source

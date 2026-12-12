@@ -57,7 +57,7 @@ def audit(movie):
     if not layout['moov_before_first_mdat'] or layout['top_level_moof_present']:
         raise ValueError('Unexpected review layout; investigate without automatic remuxing')
     verify_inputs(movie,captions,load_report())
-    return dict(source_commit=BASELINE,movie_sha256=digest,movie_bytes=len(data),
+    return dict(reference_source_commit=BASELINE,movie_sha256=digest,movie_bytes=len(data),
                 layout_source_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
                 render_report_sha256=MANIFEST_SHA,source_files_checked=len(report['source_hashes']),
                 **layout,full_decode_performed=False,publication_approved=False,
