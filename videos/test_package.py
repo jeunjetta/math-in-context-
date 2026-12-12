@@ -42,6 +42,31 @@ class PackageTests(unittest.TestCase):
         self.assertTrue(copy["question"].endswith("?"))
         self.assertIn("Synthetic", copy["qualifier"])
 
+    def test_full_review_file_is_identified_without_private_access_links(self):
+        copy = json.loads((ROOT / "fft-latency/review-file.json").read_text())
+        self.assertEqual(copy["video_sha256"], self.identity["video_sha256"])
+        self.assertEqual(copy["duration_seconds"], self.identity["duration_seconds"])
+        self.assertNotIn("url", copy)
+        self.assertEqual(copy["file_name"], "fft-latency-draft.mp4")
+        for marker in ("chatgpt.com/library", "libfile_"):
+            self.assertNotIn(marker, json.dumps(copy))
+            self.assertNotIn(marker, self.review)
+        self.assertEqual(copy["observed_version"], "5")
+        self.assertEqual(copy["size_bytes"], 669380)
+        self.assertEqual(copy["frames_decoded"], copy["duration_seconds"] * 24)
+        self.assertEqual(copy["audio_streams"], 0)
+        self.assertIs(copy["full_decode_passed"], True)
+        self.assertRegex(copy["verified_on_utc"], r"^\d{4}-\d{2}-\d{2}$")
+        self.assertIn("recheck video_sha256", copy["limits"])
+        for document in (self.review, (ROOT / "README.md").read_text()):
+            self.assertIn("80-second", document)
+            self.assertIn("Private review links", document)
+        self.assertIn(copy["file_name"], self.review)
+        self.assertIn("does not grant access", self.review)
+        self.assertNotIn("from the accompanying ChatGPT message", self.review)
+        # Offline guard only: no claim to authenticate a viewer, verify live access,
+        # or replace the recorded byte/probe/decode audit.
+
     def test_description_article_and_source_card_credit_same_sources(self):
         readme = (ROOT / "README.md").read_text()
         self.assertEqual(len(self.identity["sources"]), 3)
@@ -66,6 +91,54 @@ class PackageTests(unittest.TestCase):
             self.assertNotIn("- [x]", document)
         self.assertIn("ADD_APPROVED_VIDEO_URL_BEFORE_PUBLICATION", self.article)
         self.assertIn("not evidence for the invented timing numbers", self.review)
+
+    def test_source_playback_separates_access_identity_and_observation(self):
+        sheet = (ROOT / "fft-latency/SOURCE_PLAYBACK_REVIEW.md").read_text()
+        identity = json.loads((ROOT / "fft-latency/source-only-review/render-report.json").read_text())
+        self.assertIn(identity['sha256'], sheet)
+        for phrase in ('reference hash', 'not checked', 'file unavailable',
+                       'copy mismatch', 'No timestamp is needed for an access problem',
+                       'Entire 0–80 s watched at normal speed: yes/no',
+                       'Recommendations do not authorize publication'):
+            self.assertIn(phrase, sheet)
+        self.assertNotIn('> Exact filename/hash:', sheet)
+        for private_marker in ('chatgpt.com/library', 'libfile_', 'file://'):
+            self.assertNotIn(private_marker, sheet)
+        # Text contract only: not live access, hash acceptance, playback or approval.
+
+    def test_pr_entry_links_one_explicit_snapshot_and_preserves_access_limits(self):
+        entry = (ROOT / "fft-latency/PR_HANDOFF.md").read_text()
+        baseline = re.search(r'Summary source baseline: `([0-9a-f]{40})`', entry).group(1)
+        refs = re.findall(r'https://github.com/jeunjetta/math-in-context-/blob/([0-9a-f]{40})/', entry)
+        self.assertGreaterEqual(len(refs), 6)
+        self.assertEqual(set(refs), {baseline})
+        self.assertIn(f'/blob/{baseline}/videos/fft-latency/SOURCE_PLAYBACK_REVIEW.md', entry)
+        for phrase in ('not checked', 'file unavailable', 'copy mismatch',
+                       'not a local verification result', 'not approved for publication'):
+            # Markdown line wrapping must not change the response choices.
+            self.assertIn(phrase, ' '.join(entry.split()))
+        for private_marker in ('chatgpt.com/library', 'libfile_', 'file://'):
+            self.assertNotIn(private_marker, entry)
+        # Static consistency, not a live-PR/body, link-access or playback test.
+
+    def test_public_documents_do_not_embed_owner_only_review_links(self):
+        private = re.compile(r'https?://chatgpt\.com/library\b|oai-library://|\blibfile[_-][A-Za-z0-9_-]+')
+        checked = 0
+        for path in ROOT.rglob('*'):
+            relative = path.relative_to(ROOT)
+            if (path.suffix not in {'.md', '.json', '.html'}
+                    or set(relative.parts) & {'out', '.venv', '__pycache__', 'node_modules', '.git'}):
+                continue
+            with self.subTest(path=str(relative)):
+                self.assertFalse(bool(private.search(path.read_text())),
+                                 'Owner-only review reference found; inspect locally')
+            checked += 1
+        self.assertGreater(checked, 0)
+        excerpt = (ROOT / 'fft-latency/SOURCE_ENDCARD_EXCERPT.md').read_text()
+        report = json.loads((ROOT / 'fft-latency/source-ending-excerpt/render-report.json').read_text())
+        self.assertIn(report['sha256'], excerpt)
+        self.assertIn('no download', excerpt)
+        # Narrow literal scan only: no secrets certification or live-access check.
 
 
 if __name__ == "__main__":

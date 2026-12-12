@@ -1,5 +1,10 @@
 # FFT/latency companion · DRAFT FOR KARIN'S REVIEW
 
+Current-review pointer (6 December 2026): this draft is retained for v7.
+The unadopted source-only review has a separate
+[source-code companion option](SOURCE_COMPANION_DRAFT.md). Neither article
+or release route is approved; the v7 wording and gates below remain intact.
+
 **NOT APPROVED FOR PUBLICATION.** Article prepared 1 November 2026;
 handoff reconciled 4 November 2026 to **v7 focus-first candidate**, renderer
 source `b902ecec4099e84aca458715665aeb88d55e0611`, with the same synthetic

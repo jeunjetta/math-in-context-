@@ -1,0 +1,235 @@
+{
+  "status": "unadopted source-timeline edit map",
+  "publication_approved": false,
+  "source_baseline": "862acc7babd48cf695c19a63d2f8111098185f7e",
+  "reference_filename": "fft-source-only-review.mp4",
+  "reference_movie_sha256": "790584a85d73529c882106a0202a26fbdd512018433441d8088f5ad069dbeb5e",
+  "render_manifest_sha256": "2456b23798529acc23853d5bdb5ac521b0ef5d3fdf08160bc51e7ee122a5e13a",
+  "resolved_lesson_sha256": "b7bbd15d8b8eb88bd4325b8f9f010988f49c8ba56d706c7f837de35babed46d5",
+  "media_read_here": false,
+  "encoded_frames_verified_here": false,
+  "fps": 24,
+  "total_frames": 1920,
+  "range_convention": "start inclusive, end exclusive",
+  "scenes": [
+    {
+      "id": "hook",
+      "heading": "A faster FFT. A faster system?",
+      "start_frame": 0,
+      "end_frame_exclusive": 192
+    },
+    {
+      "id": "baseline",
+      "heading": "First, measure the whole journey.",
+      "start_frame": 192,
+      "end_frame_exclusive": 432
+    },
+    {
+      "id": "halve",
+      "heading": "Only the Fourier block shrinks.",
+      "start_frame": 432,
+      "end_frame_exclusive": 720
+    },
+    {
+      "id": "formula",
+      "heading": "Kernel speed is not system speed.",
+      "start_frame": 720,
+      "end_frame_exclusive": 960
+    },
+    {
+      "id": "ceiling",
+      "heading": "Even an instant FFT has a ceiling.",
+      "start_frame": 960,
+      "end_frame_exclusive": 1176
+    },
+    {
+      "id": "distinctions",
+      "heading": "Four questions. Four different tests.",
+      "start_frame": 1176,
+      "end_frame_exclusive": 1464
+    },
+    {
+      "id": "readiness",
+      "heading": "Faster is useful. Readiness is more.",
+      "start_frame": 1464,
+      "end_frame_exclusive": 1680
+    },
+    {
+      "id": "end",
+      "heading": "Measure the whole job.",
+      "start_frame": 1680,
+      "end_frame_exclusive": 1920
+    }
+  ],
+  "cues": [
+    {
+      "cue": 1,
+      "scene_id": "hook",
+      "start_frame": 0,
+      "end_frame_exclusive": 96,
+      "caption": "Suppose Fourier computation becomes 2× as fast.",
+      "active_panel": null
+    },
+    {
+      "cue": 2,
+      "scene_id": "hook",
+      "start_frame": 96,
+      "end_frame_exclusive": 192,
+      "caption": "Does the whole system become 2× as fast? Pause and predict.",
+      "active_panel": null
+    },
+    {
+      "cue": 3,
+      "scene_id": "baseline",
+      "start_frame": 192,
+      "end_frame_exclusive": 312,
+      "caption": "Imagine sequential work taking 100 milliseconds.",
+      "active_panel": null
+    },
+    {
+      "cue": 4,
+      "scene_id": "baseline",
+      "start_frame": 312,
+      "end_frame_exclusive": 432,
+      "caption": "Fourier work takes 20 ms. Everything else takes 80 ms.",
+      "active_panel": null
+    },
+    {
+      "cue": 5,
+      "scene_id": "halve",
+      "start_frame": 432,
+      "end_frame_exclusive": 528,
+      "caption": "Divide Fourier time by 2: 20 ms becomes 10 ms.",
+      "active_panel": null
+    },
+    {
+      "cue": 6,
+      "scene_id": "halve",
+      "start_frame": 528,
+      "end_frame_exclusive": 624,
+      "caption": "The other 80 milliseconds stays unchanged.",
+      "active_panel": null
+    },
+    {
+      "cue": 7,
+      "scene_id": "halve",
+      "start_frame": 624,
+      "end_frame_exclusive": 720,
+      "caption": "10 + 80 = 90 ms. We saved 10 milliseconds.",
+      "active_panel": null
+    },
+    {
+      "cue": 8,
+      "scene_id": "formula",
+      "start_frame": 720,
+      "end_frame_exclusive": 840,
+      "caption": "Overall speedup is old time divided by new time.",
+      "active_panel": null
+    },
+    {
+      "cue": 9,
+      "scene_id": "formula",
+      "start_frame": 840,
+      "end_frame_exclusive": 960,
+      "caption": "100 divided by 90 is about 1.11×, not 2×.",
+      "active_panel": null
+    },
+    {
+      "cue": 10,
+      "scene_id": "ceiling",
+      "start_frame": 960,
+      "end_frame_exclusive": 1068,
+      "caption": "Even zero Fourier time leaves 80 milliseconds.",
+      "active_panel": null
+    },
+    {
+      "cue": 11,
+      "scene_id": "ceiling",
+      "start_frame": 1068,
+      "end_frame_exclusive": 1176,
+      "caption": "In this model, the speedup limit is about 1.25×.",
+      "active_panel": null
+    },
+    {
+      "cue": 12,
+      "scene_id": "distinctions",
+      "start_frame": 1176,
+      "end_frame_exclusive": 1248,
+      "caption": "Arithmetic complexity asks how operation counts grow.",
+      "active_panel": "Complexity"
+    },
+    {
+      "cue": 13,
+      "scene_id": "distinctions",
+      "start_frame": 1248,
+      "end_frame_exclusive": 1320,
+      "caption": "Numerical stability asks how computation errors behave.",
+      "active_panel": "Stability"
+    },
+    {
+      "cue": 14,
+      "scene_id": "distinctions",
+      "start_frame": 1320,
+      "end_frame_exclusive": 1392,
+      "caption": "Latency measures elapsed time for the whole workload.",
+      "active_panel": "Latency"
+    },
+    {
+      "cue": 15,
+      "scene_id": "distinctions",
+      "start_frame": 1392,
+      "end_frame_exclusive": 1464,
+      "caption": "Readiness needs validation against system deadlines.",
+      "active_panel": "Readiness"
+    },
+    {
+      "cue": 16,
+      "scene_id": "readiness",
+      "start_frame": 1464,
+      "end_frame_exclusive": 1572,
+      "caption": "Check accuracy, data movement, and worst-case deadlines.",
+      "active_panel": null
+    },
+    {
+      "cue": 17,
+      "scene_id": "readiness",
+      "start_frame": 1572,
+      "end_frame_exclusive": 1680,
+      "caption": "This toy arithmetic proves no new FFT or real-time grid capability.",
+      "active_panel": null
+    },
+    {
+      "cue": 18,
+      "scene_id": "end",
+      "start_frame": 1680,
+      "end_frame_exclusive": 1800,
+      "caption": "Inspect the synthetic notebook source, linked in the description.",
+      "active_panel": null
+    },
+    {
+      "cue": 19,
+      "scene_id": "end",
+      "start_frame": 1800,
+      "end_frame_exclusive": 1920,
+      "caption": "No live lesson or real-grid benchmark is claimed.",
+      "active_panel": null
+    }
+  ],
+  "source_markers": [
+    {
+      "scene_id": "halve",
+      "event": "bar transition ends",
+      "frame": 504
+    },
+    {
+      "scene_id": "ceiling",
+      "event": "bar transition ends",
+      "frame": 1032
+    },
+    {
+      "scene_id": "ceiling",
+      "event": "ceiling equation appears",
+      "frame": 1068
+    }
+  ]
+}
