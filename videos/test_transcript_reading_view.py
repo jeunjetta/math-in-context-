@@ -1,4 +1,5 @@
 import copy
+import hashlib
 from fractions import Fraction
 from html import escape
 from html.parser import HTMLParser
@@ -48,6 +49,18 @@ class ReadingViewTests(unittest.TestCase):
 
     def test_generated_freshness(self):
         self.assertEqual(view.OUTPUT.read_text(encoding='utf-8'), self.html)
+
+    def test_keyboard_worksheet_is_bound_to_exact_file_not_browser_pass(self):
+        doc=(view.source.FOLDER/'READING_KEYBOARD_REVIEW.md').read_text(encoding='utf-8')
+        data=view.OUTPUT.read_bytes()
+        self.assertIn(f'SHA-256: `{hashlib.sha256(data).hexdigest()}`',doc)
+        self.assertIn(f'{len(data):,} UTF-8 bytes',doc)
+        self.assertIn('Cannot assess — browser URL policy',doc)
+        self.assertIn('not checked / matched / mismatch',doc)
+        self.assertIn('A recommendation is not publication',doc)
+        self.assertNotIn('- [x]',doc)
+        self.assertIn('READING_KEYBOARD_REVIEW.md',
+                      (view.source.FOLDER.parent/'README.md').read_text(encoding='utf-8'))
 
     def assert_timeline_matches(self, html):
         # Narrow archive HTML profile, not a general DOM/HTML validator.

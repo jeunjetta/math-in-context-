@@ -7,6 +7,49 @@ It remains unadopted and unapproved. History is retained in the
 [archive through 28 November](STATUS_ARCHIVE.md). Those dated records are
 not the current review request.
 
+## 13 December 2026 · morning, exact-file keyboard-review handoff
+
+Source: live PR #4 head 88ea47e4824b46413e0f1b08295d15e4259d8bd4;
+fresh clone on codex/video-teaser-pacing. Read current main/video README,
+#1 README/AGENTS/ROADMAP/source registry/FFT notebook, log and open PRs.
+Root/video AGENTS/ROADMAP absent; #1–4 open/unmerged; #4 feedback empty.
+
+Selected pending keyboard check using the available sanctioned browser,
+without retrying the old local Chromium process/socket failure. Its documented
+shared directory received an exact copy of DESCRIPTIVE_TRANSCRIPT.html:
+11,489 bytes, SHA256 71395f86588094219fef37458882a47c562c63373826ba3b2712d6c5e7351855.
+Browser selection succeeded; local-file navigation was denied by URL policy
+before acquiring a document/tab: only HTTP/HTTPS are permitted. Stopped there;
+no alternate scheme/server, security setting or permission workaround. No DOM,
+focus, screenshot, reflow, keyboard, screen-reader or browser pass obtained.
+This is not an observed HTML defect or a technical movie-render blocker.
+
+Concrete partial increment: READING_KEYBOARD_REVIEW.md binds a short manual
+sequence and unanswered result template to that exact HTML; separates a local
+hash check from its printed reference, explains the long next-Tab jump to the
+first source link, and records the blocked attempt without clearing a gate.
+README links it. One new regression checks its exact hash/byte count and review
+limits. No production helper or renderer change. W3C G1 primary guidance checked
+today; source markup alone does not establish real focus movement.
+
+Validation: uv sync --locked (Python 3.12.16/Pillow 12.3.0 retained).
+Before additions, 25 focused tests pass in 0.194s. After additions,
+DeprecationWarning-as-error test_transcript_reading_view,
+test_descriptive_transcript, test_package: 26 tests pass in 0.167s;
+transcript_reading_view.py --check and git diff --check pass. No full-suite,
+new MP4 encode/decode/frame/equation inspection, playback or speech-sync claim.
+Files: fft-latency/READING_KEYBOARD_REVIEW.md, README.md,
+test_transcript_reading_view.py and this log (all videos/). HTML/lesson/captions,
+movie/audio, archived receipts, dependencies/lock, notebooks/research unchanged.
+
+Next: complete the worksheet in a permitted existing browser and full intended-
+device playback of the exact source-only movie. Browser URL policy is the exact
+blocker for THIS keyboard attempt; overall production is not fully blocked.
+Human math/editorial/rights, text-equivalence/accessibility review, audio/route
+choice, parent/package reconciliation, authorized destination and exact-version
+publication approval remain open. No upload/post/merge, account/hosting/security
+change, private/operator data, purchase, assumed deployment or new automation.
+
 ## 12 December 2026 · evening, clarify layout-check provenance
 
 Source: live PR #4 head d7f55bf88475d4421ca9cbba6b31f09d94d647fd;

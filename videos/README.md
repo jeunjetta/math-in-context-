@@ -122,6 +122,9 @@ at “Assumptions and persistent labels”, then Tab forward to a source link
 and Shift-Tab back. Also check enlargement/reflow and screen-reader reading
 position separately. Record the browser/device and actual result; none of
 these interaction checks has been performed by the markup regression test.
+The [exact-file keyboard worksheet](fft-latency/READING_KEYBOARD_REVIEW.md)
+records the 13 December blocked browser attempt and a short permitted-browser
+sequence. That attempt obtained no document/focus state and clears no gate.
 
 ## Retained studies and supporting drafts
 
