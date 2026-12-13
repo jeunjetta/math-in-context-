@@ -1,5 +1,66 @@
 # Source-only review · fresh-environment rebuild
 
+## 14 December 2026 · same movie, changed external tool metadata
+
+Execution checkout: `729e130e4a5c410ccc8aa711b28ab1891a79fef4`, fresh
+clone on `codex/video-teaser-pacing`. The existing `uv sync --locked` and
+`source_only_review.py --out out/rebuild-20261214` commands rebuilt the
+SAME unadopted 80-second copy, not a replacement candidate. Python 3.12.16
+and Pillow 12.3.0 loaded from this checkout's new local environment;
+external FFmpeg/FFprobe now report 7.1.6-0+deb13u1, versus the archived
+7.1.5 build. This is not a clean-host or cold-cache experiment.
+
+| Checked output | Result against archived review evidence |
+|---|---|
+| MP4 | Same SHA-256 `790584a85d73529c882106a0202a26fbdd512018433441d8088f5ad069dbeb5e`, 732,406 bytes |
+| Resolved lesson and VTT | Each byte-identical |
+| Twelve render-source hashes and two font hashes | Match |
+| New render report | Only `tools.ffmpeg` and `tools.ffprobe` differ |
+
+New render-report SHA-256:
+`f64a7e6fbc3073bff41dc06a8e44ceae5dcda40c989ebb381039d9605a05058a`.
+The historical report is NOT overwritten or relabelled. Its `source_commit`
+remains the original renderer baseline, not this execution checkout.
+The [fresh exact-copy verification receipt](source-only-review/copy-check-20261214.json)
+records the actual current tool versions, all 1,920 frame timestamps,
+80.000 seconds / 24 fps / 1280×720 / H.264 / no audio, and full decode.
+The verifier's “No new render” limitation describes that verifier alone;
+the separate assembly command above did render a new local reproduction.
+
+Assistant inspected six fresh full-size decoded samples: frames 840,
+1176, 1248, 1320, 1392 and 1919 (35, 49, 52, 55, 58 and 79.9583 seconds).
+The equation reads `100 / 90 ≈ 1.11×`; the four question cards retain
+complexity, stability, latency and readiness as distinct focuses; the
+ending retains the source-only/no-live-lesson disclosure. No clipping or
+caption/focus mismatch was seen in those samples. This does not test
+three-second reading pace, continuous motion, smaller devices, human
+comprehension, text equivalence, accessibility or speech synchronization.
+The movie is silent; speech synchronization is not applicable, not passed.
+
+Interpret the commands below carefully on a changed toolchain: `cmp` of
+the render reports is an exact archival comparison and DOES differ here.
+Inspect every differing field; do not suppress a failure by discarding all
+metadata, replacing the archive, or accepting different movie bytes. This
+run found tool strings only, while the exact movie verifier still passed.
+It does not establish binary reproducibility across other versions/hosts.
+
+Official [Pillow license](https://pillow.readthedocs.io/en/stable/about.html),
+[FFmpeg command documentation](https://ffmpeg.org/ffmpeg.html) and
+[legal guidance](https://ffmpeg.org/legal.html) checked 14 December.
+The stable Pillow page now describes version 13; installed/pinned Pillow
+remains 12.3.0. The version-specific 12.3.0 page could not be retrieved;
+no licensing change or blanket commercial clearance is inferred. FFmpeg's
+actual system build enables GPL/libx264; binaries/fonts are not bundled.
+No dependency/lock change, new renderer selection, purchase, voice or service.
+
+Next remains a complete intended-device review of the existing exact copy,
+not another cut. All adoption, human maths/editorial/rights, accessible
+playback/text equivalence, audio choice, parent reconciliation, authorized
+review destination and exact-version publication gates remain open.
+Browser-policy blocker was not retried or bypassed. No publishing or merge.
+
+## Historical 21 November 2026 rebuild
+
 21 November 2026, evening. Source commit
 `17a066de120ddced5400229dcafab07cb6d9c128`, PR #4.
 **Same content, reproduced on the same host—not a new candidate.**
