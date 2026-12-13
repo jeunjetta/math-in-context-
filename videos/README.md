@@ -144,6 +144,11 @@ the synthetic formula, and distinguishes elapsed-time share from instruction
 counts and processor counts. Only the unpublished description gains a source
 link; no film/caption/source-card change or release approval is implied.
 
+The optional [one-time setup exercise](fft-latency/SETUP_COST_CHECK.md)
+distinguishes a 92 ms four-workload mean from a 98 ms first workload using
+synthetic costs. It complements the recurring-overhead exercise, not the
+film's script: no timing claim, plan-reuse guarantee or release adoption.
+
 If human narration is chosen, the [source-only recording sheet](fft-latency/SOURCE_NARRATION.md)
 now pairs original optional speech with all 19 reading-caption windows for
 this exact review copy, including its source-code ending. It is unrecorded,

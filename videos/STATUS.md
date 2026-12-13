@@ -7,6 +7,51 @@ It remains unadopted and unapproved. History is retained in the
 [archive through 28 November](STATUS_ARCHIVE.md). Those dated records are
 not the current review request.
 
+## 13 December 2026 · evening, one-time setup versus first-workload time
+
+Source: live PR #4 head 91d5524c16b1cb3b4f8e38bb48eb9d372f78cb06;
+fresh clone on codex/video-teaser-pacing. Read main/video README, #1 README/
+AGENTS/ROADMAP/source registry/FFT notebook, log and open PRs. Root/video
+AGENTS/ROADMAP absent; #1–4 open/unmerged; #4 feedback empty. Research untouched.
+
+Bounded content increment: optional unpublished SETUP_COST_CHECK.md + editable
+setup-cost-check.json. Same synthetic pilot: 90 ms reuse cost, 8 ms new setup
+paid once INSIDE the timed batch. Four workloads take 98,90,90,90 ms: 368 ms
+total / 92 ms mean, but the first remains 98 ms. Contrast recurring 8 ms:
+392 ms for four workloads. Original derivation, prediction/feedback, exact table,
+typed concept edges and explicit unchanged-accuracy/sequential/compatible-reuse
+assumptions. This is a separate after-video exercise, not another movie, a
+change to the crowded four-question scene, plan-reuse guarantee or adoption.
+
+Primary FFTW manual introduction and license page checked today. Planning /
+execution motivates the timing-region question, not the invented values or
+speedup. No vendor code, figure, benchmark, quote or binary copied; FFTW is
+not installed/linked/redistributed. Its GPL/alternative-commercial terms are
+linked, not assumed unrestricted. Existing renderer/font/codec caveats retained;
+no new tool choice, dependency/lock change, purchase, service or voice.
+
+Validation: four new exact-rational regressions bind the unapproved reference
+identity, table, per-workload list, one-time/recurring distinction and scope.
+Also 60 synthetic setup/count cases and a slower-first/faster-mean counterexample;
+finite checks support the displayed algebra, not hardware or learner evidence.
+Initial prose guard failed on a Markdown line break, corrected to normalize
+whitespace; no arithmetic discrepancy. uv sync --locked; Python 3.12.16 /
+Pillow 12.3.0 retained. DeprecationWarning-as-error test_setup_cost_check,
+test_overhead_check, test_amdahl_accounting, test_package: 24 tests pass in
+0.187s; git diff --check clean. No full-suite, new movie read/render/decode,
+frame/equation/clipping inspection, playback, audio-sync or browser/device claim.
+
+Files: fft-latency/SETUP_COST_CHECK.md, fft-latency/setup-cost-check.json,
+test_setup_cost_check.py, README.md and this log (all videos/). Frozen lesson,
+models/renderers/captions/movie, publication package and research unchanged.
+Next: human editorial review of this optional exercise alongside the exact full
+source-only movie, not expansion of the pilot without a decision. Intended-
+device/accessibility/text-equivalence, human math/editorial/rights, audio/route
+choice, parent/package reconciliation, authorized destination and exact-version
+publication approval remain open. Browser-policy blocker unchanged/not retried;
+no technical render blocker. No upload/post/merge, account/hosting change,
+private/operator data, assumed Open Notebook deployment or new automation.
+
 ## 13 December 2026 · morning, exact-file keyboard-review handoff
 
 Source: live PR #4 head 88ea47e4824b46413e0f1b08295d15e4259d8bd4;
