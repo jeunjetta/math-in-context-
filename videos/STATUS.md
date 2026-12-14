@@ -8,6 +8,43 @@ It remains unadopted and unapproved. History is retained in the
 [archive through 28 November](STATUS_ARCHIVE.md). Those dated records are
 not the current review request.
 
+## 15 December 2026 · morning, track the pending editorial decisions
+
+Source: live PR #4 head 6759397adfa719b5472cc55fae55e46a91819af0;
+read the current repository through the configured GitHub connection, not a
+stale checkout. Read main/video README, #1 README/AGENTS/ROADMAP/source
+registry/FFT notebook, current status, playback sheet and resolved lesson/
+render evidence. Root/video AGENTS/ROADMAP absent. #1–4 remain open/unmerged;
+#4 comments/reviews empty. All issues, open and closed, checked for duplication.
+
+Bounded coordination increment: [issue #5](https://github.com/jeunjetta/math-in-context-/issues/5)
+tracks one complete intended-device pass, source-only ending/route decision
+and silent-versus-human-audio direction. It links the EXISTING exact-copy
+worksheet/text alternative/rebuild evidence at this source snapshot. No new
+checklist document, variant, helper or film adoption. File-unavailable and
+hash-not-checked responses remain valid; repository links do not supply media.
+No assignee, deadline, labels or authorization inferred. Checkboxes are not
+publication approval. Next: record those decisions, then implement one observed
+fix or reconcile candidate/captions/package after an explicit route decision.
+
+Validation: connected issue readback equals submitted body; source links exist
+at the pinned tree. Reference movie hash/size/80s/no-audio/false-approval match
+the archived render manifest and playback sheet; resolved synthetic arithmetic
+still gives 80+20/2=90 ms. Historical 251-test/rebuild evidence remains dated,
+not a new run. Local clone failed TLS certificate verification; no verification
+setting or credential workaround was used. Continued via the existing GitHub
+connection. No local regression, render/decode/frame/playback/audio-sync or
+browser/device result is claimed. Status entry preserves prior log content.
+
+Repository file change: videos/STATUS.md only, on codex/video-teaser-pacing /
+PR #4; issue #5 is the separate tracked handoff. No movie/lesson/caption,
+renderer, dependency/lock, notebook/research or license/tool selection change.
+Human math/editorial/rights, accessible playback/text equivalence, audio/route,
+parent reconciliation, authorized destination and exact-version publication
+approval remain open. Browser-policy blocker unchanged/not retried; no known
+technical movie-render blocker. Nothing uploaded/posted/merged/purchased,
+no account/hosting or automation change, no assumed Open Notebook deployment.
+
 ## 14 December 2026 · evening, keep the working handoff short
 
 Source: live PR #4 head a1682a927a05b933de449547045bd92b8ddb3e67;
