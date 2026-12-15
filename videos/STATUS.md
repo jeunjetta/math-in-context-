@@ -8,6 +8,48 @@ It remains unadopted and unapproved. History is retained in the
 [archive through 28 November](STATUS_ARCHIVE.md). Those dated records are
 not the current review request.
 
+## 16 December 2026 · morning, pause at the editorial decision gate
+
+Source: current PR #4 head 3519270cb664d2f04257371147079577997114ab,
+read through the configured GitHub connection. Read main/video README,
+current status and exact-copy manifest/resolved lesson; retained #1 contributor
+instructions/roadmap at unchanged 7905dc2b. Root/video instruction files absent.
+#1–4 remain open/unmerged. #4 comments/reviews and issue #5 comments empty;
+all three issue decisions remain unchecked. No approval inferred.
+
+The first milestone is NOT finished: complete intended-device feedback,
+source-only ending/route adoption and silent-versus-human-audio direction
+require Karin's decisions in [issue #5](https://github.com/jeunjetta/math-in-context-/issues/5).
+Further unreviewed variants, helper documents or cosmetic maintenance would
+not resolve those gates. Unattended video runs are now paused at this human
+decision dependency; existing prompt/schedule retained for later resumption.
+Only the video task was paused, not Navier–Stokes or other project tasks.
+No new automation, issue, draft, tool selection or external publication.
+
+Resumption: record actionable playback feedback/route/audio direction in
+issue #5, or an explicit scope decision, then ask to resume video work.
+A comment will NOT automatically restart the paused task. If the movie is
+unavailable, record that access gap; links in the issue do not supply media.
+On resumption, inspect fresh issue/PR state and implement ONE observed fix
+or controlled candidate/caption/package reconciliation. No auto-adoption.
+
+Validation: issue/PR feedback fetched live; paused task identity matched its
+video title/prompt/schedule and disabled state was read back. Prompt/schedule
+unchanged. Manifest remains false-approval, same 80s/silent 732,406-byte copy
+and reference hash 790584a85d73529c882106a0202a26fbdd512018433441d8088f5ad069dbeb5e;
+resolved synthetic inputs remain 100/20/2, giving 90 ms. These are source/
+state checks, NOT a new movie read, test-suite, encode/decode/frame inspection,
+playback, speech-sync or browser/device review. Historic tests remain dated.
+Local TLS/browser-policy blockers were not retried/bypassed; no known technical
+movie-render blocker is claimed as the reason for this editorial pause.
+
+Repository change: videos/STATUS.md only on codex/video-teaser-pacing / PR #4;
+prior history preserved. Movie/captions/lesson/renderer/package, pins/lock,
+notebooks/research and archived receipts unchanged. Human math/editorial/rights,
+accessibility/text equivalence, parent reconciliation, authorized destination
+and exact-version publication approval remain open. No merge, upload/post,
+purchase, hosting/account change, private data or assumed deployment.
+
 ## 15 December 2026 · evening, make the review entry point consistent
 
 Source: live PR #4 head 552d18da53b38bea658f6f362bcbd691c228e4a7;
