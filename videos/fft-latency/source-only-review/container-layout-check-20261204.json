@@ -1,0 +1,45 @@
+{
+  "source_commit": "d4a3360254baea9a2d9a7693af5a7e3e98ad00e3",
+  "movie_sha256": "790584a85d73529c882106a0202a26fbdd512018433441d8088f5ad069dbeb5e",
+  "movie_bytes": 732406,
+  "layout_source_sha256": "8d76290946a5afc994bdff9a80319df82154fb123735cd4f31ae00368b568f1c",
+  "render_report_sha256": "2456b23798529acc23853d5bdb5ac521b0ef5d3fdf08160bc51e7ee122a5e13a",
+  "source_files_checked": 12,
+  "boxes": [
+    {
+      "type": "ftyp",
+      "offset": 0,
+      "size": 32,
+      "base_header_bytes": 8,
+      "size_to_eof": false
+    },
+    {
+      "type": "moov",
+      "offset": 32,
+      "size": 23814,
+      "base_header_bytes": 8,
+      "size_to_eof": false
+    },
+    {
+      "type": "free",
+      "offset": 23846,
+      "size": 8,
+      "base_header_bytes": 8,
+      "size_to_eof": false
+    },
+    {
+      "type": "mdat",
+      "offset": 23854,
+      "size": 708552,
+      "base_header_bytes": 8,
+      "size_to_eof": false
+    }
+  ],
+  "moov_before_first_mdat": true,
+  "top_level_moof_present": false,
+  "first_payload_byte": 23862,
+  "top_level_bytes_accounted": 732406,
+  "full_decode_performed": false,
+  "publication_approved": false,
+  "limitations": "Top-level box-size/placement inspection of pinned bytes only. No nested box/sample-table validation, codec decode, HTTP/range or progressive loading test, native/browser/tablet playback, accessibility, pacing, speech sync or publication approval. No media bytes changed."
+}

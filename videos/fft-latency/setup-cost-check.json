@@ -1,0 +1,18 @@
+{
+  "status": "optional unpublished after-video exercise",
+  "publication_approved": false,
+  "reference_source_commit": "91d5524c16b1cb3b4f8e38bb48eb9d372f78cb06",
+  "reference_movie_sha256": "790584a85d73529c882106a0202a26fbdd512018433441d8088f5ad069dbeb5e",
+  "setup_ms": 8,
+  "setup_charge": "once before the first workload, inside the batch timing region",
+  "cases": [
+    {"workloads": 1, "first_ms": 98, "later_ms": 90, "batch_ms": 98, "mean_ms": 98},
+    {"workloads": 4, "first_ms": 98, "later_ms": 90, "batch_ms": 368, "mean_ms": 92},
+    {"workloads": 8, "first_ms": 98, "later_ms": 90, "batch_ms": 728, "mean_ms": 91}
+  ],
+  "concept_edges": [
+    {"from": "compatible reuse", "relation": "amortizes", "to": "setup cost per workload"},
+    {"from": "batch mean", "relation": "does not determine", "to": "first-workload latency"}
+  ],
+  "primary_source": "https://www.fftw.org/fftw3_doc/Introduction.html"
+}

@@ -1,1459 +1,295 @@
 # Video status log
 
-## 11 November 2026 · first complete silent FFT teaser encode
-
-Fresh remote PR #3 head `61f11c05c8c47011eb93645bd074075272b9da32`,
-isolated worktree at that exact commit. Read current main README (template),
-confirmed AGENTS/ROADMAP absent on main, then read unmerged #1 instructions/
-roadmap and lesson at unchanged `7905dc2b30ad9c05436f4db4a03d9cfe34224ffc`.
-Read video README/status/layout/teaser sources, open PR inventory #1–3,
-their metadata and #3 discussion; no newer human feedback identified.
-Main c9fdf987 and parent FFT #2 97c8aea3 unchanged/unmerged. Changes target
-existing codex/video-curves-storyboard / draft PR #3; only videos/ touched.
-
-Completed previous next step: fft_teaser_media.py encodes the unchanged
-six-scene source frames and performs complete decoded QA. Separate wrapper
-because study_media.py is landscape-only; no old helper or frozen source
-asset modified. Added test_fft_teaser_media.py, TEASER_RENDER.md,
-teaser-render/candidate.json, render-report.json, matching silent VTT and
-two decoded 360-wide PNGs; README/TEASER/layout pages link current status.
-Historical source JSON/provisional VTT preserved, not silently relabelled.
-
-Actual output: H.264, 1080×1920, 24 fps, 672 frames, 28.000 s, no audio,
-383383 bytes. Complete stream decode and every-frame timestamp, dimensions,
-count/rates, duration and one-video/no-audio-stream checks pass. SHA256
-1ad0c7ed5ed0de7f14b0723ef3af37ab4e22b5c7616391a744c8a6fd136b4f50.
-Owner review copy saved separately, not a public upload or Git binary.
-Report records starting commit, exact modified code/data and font hashes,
-Pillow and external FFmpeg/FFprobe versions; captions are source metadata,
-not OCR or a claim of automatic semantic/pixel source identification.
-
-Twenty-nine decoded samples exported. Inspected 18 at 360 width around
-scene/focus cuts and end (IDs listed in TEASER_RENDER.md), plus result 288
-and ending 671 at full size. No clipping or caption/cut mismatch found in
-inspected samples; original synthetic 20+80→10+80=90, labels, assumptions
-and scope/source roles retained. Synthetic/source notes remain small at
-360; closing 1.5-second focuses need full human/tablet pace judgement.
-No continuous human playback, accessibility/comprehension or audio-sync
-approval. VTT explicitly describes a silent reading track, not speech.
-
-Final validation: **85 tests pass in 54.092 s**. Four new tests cover
-VTT/cut coverage, vertical media facts and bad timestamp rejection,
-no-overwrite/input guards, candidate/source/report/caption identity.
-Focused four pass in 0.017 s; existing teaser/package --check and whitespace
-checks pass. Earlier 81 source-frame/content regressions retained. No
-notebook changed; Marimo check/export not rerun. Both full movie candidates,
-full lessons/VTTs, research, old render/model helpers and dependencies/
-uv.lock untouched. FFT v7 remains the first 60–90-second release milestone.
-
-Official FFmpeg/FFprobe docs and legal page rechecked 11 November; tested
-7.1.5-0+deb13u1 with GPL/libx264 enabled, external not bundled. Pillow
-license page, installed pinned 12.3.0 notice and system DejaVu notice read;
-FFTW accuracy notes and #1 source rechecked. No blanket commercial/codec
-rights clearance, paid service, copied assets, quotes, private/operator data
-or fabricated voice. Open Notebook deployment is not assumed.
-
-Next bounded step: feedback first; otherwise assess closing reading load
-and prepare one slower comparison, retaining this frozen candidate. Reading
-rates alone cannot prove comprehension. No encode blocker. Full human/
-tablet, independent editorial/math and rights review, audio/destination
-choices, parent reconciliation and explicit exact-version publication
-approval remain gates. Nothing published/merged; no account change or new
-automation. Previous status/QA below remains dated historical evidence.
-
-## 10 November 2026 · complete FFT teaser source-frame layouts
-
-Fresh source PR #3 `c4cbdd55621cc26d7bcc6637393b5d32be882fd0`,
-fetched into an isolated worktree matching the live commit. Read live main
-README (template), confirmed AGENTS/ROADMAP absent there, then read #1's
-instructions/roadmap and relevant source/concept registries at unchanged
-`7905dc2b30ad9c05436f4db4a03d9cfe34224ffc`. Read current video status,
-README, FFT/teaser/keyframe data and sources, open PR inventory #1–3,
-metadata and #3 discussion. No newer human review feedback identified.
-Main remains c9fdf987; parent FFT #2 remains 97c8aea3, both unmerged.
-Changes target existing codex/video-curves-storyboard / draft PR #3;
-no unrelated work, research, notebook, root docs or account changes.
-
-Completed prior next task: four missing question/component/assumptions/
-scope layouts plus full six-scene source-frame dispatch. Added
-fft_teaser_layouts.py, test_fft_teaser_layouts.py,
-fft-latency/teaser-layouts.json and TEASER_LAYOUTS.md, eleven PNG previews
-and report.json under fft-latency/teaser-layouts/; README and TEASER link
-the handoff. Previous baseline/result renderer and preview hashes untouched.
-Question does not reveal 90 ms; component shows only 20→10 and unchanged
-80 ms. Four assumptions explicit. Closing retains four category titles,
-one active description per 1.5-second phase and model/accuracy source roles.
-Full frozen pilot, curves movie, lessons/VTTs, old model/render helpers,
-dependencies and uv.lock unchanged. FFT v7 remains the first milestone.
-
-Actual final validation: **81 tests pass in 54.577 s** after refreshing
-previews and rerunning the clean process. Four new tests include all 672
-1080×1920 source frames / 28 s at 24 fps, five scene cuts, four scope-phase
-starts, caption identity, no early answer, four assumptions/source presence,
-glyph fit, range/overflow/draft/no-overwrite and source/image/report guards.
-Focused final four pass in 7.749 s; existing teaser/package --check and
-git diff --check pass. No notebook changed; Marimo export not rerun.
-
-Initial checks caught a clipped closing caption. Enlarged/lifted its band
-without reducing 46-pixel caption type; moved credits higher after small-
-screen inspection. Final four new full-size layouts and seven 360-wide
-samples inspected, including every closing phase. No clipping found there.
-Secondary source notes and synthetic disclosure remain small at 360;
-the 1.5-second focuses need actual playback and device feedback. Source
-report pins images/fonts/code/data and intended cues; these are not encoded
-frames, measured reading/comprehension results or accessibility approval.
-
-Rechecked official Pillow textbbox/docs and MIT-CMU license, installed
-Pillow 12.3.0 license and DejaVu notice 10 November. Current stable docs
-show 13.0.0; retained pinned APIs tested locally. FFTW authors' accuracy
-notes rechecked as context, not timing evidence. Original graphics, no
-copied assets, clips, voices, quotes, operator data or paid tools/services.
-
-No teaser MP4/audio exists; no encoder/decode/audio-sync claim. Next bounded
-step: encode first full teaser test, generate a matching silent-draft VTT,
-fully decode and inspect encoded cut/focus/caption/end samples. There is
-no technical source-frame blocker. Human/editorial/device and rights review,
-audio choice, verified destinations, parent reconciliation and exact-version
-publication approval remain gates. No publishing, merging, extra automation
-or assumed Open Notebook deployment. Earlier QA below stays historical.
-
-## 10 November 2026 · FFT vertical baseline/result still prototypes
-
-Fresh clone of PR #3 head `99a70b7cdbbaecc94086b932fc385a532d3c12a7`,
-not a stale local checkout. Live main README remains the template; AGENTS.md
-and ROADMAP.md are absent on main. Read #1's contributor instructions and
-roadmap at `7905dc2b30ad9c05436f4db4a03d9cfe34224ffc`, relevant video
-README/status, full FFT and teaser data/model/review sources, open PRs #1–3
-and #3 discussion. No newer human editorial feedback identified there.
-Main `c9fdf98729379dd404afce99daad1a6aa042156e` and parent FFT #2
-`97c8aea386535f8eca8ffd00478f36b56adc364e` remain unmerged/unchanged.
-Remote #3 head rechecked before handoff. Work remains under videos/ on
-codex/video-curves-storyboard / draft PR #3; no unrelated local work touched.
-
-Completed previous bounded next task: original 1080×1920 baseline/result
-still layouts for the proposed 28-second FFT teaser. Added
-fft_vertical_keyframes.py, fft-latency/vertical-keyframes.json,
-test_fft_vertical_keyframes.py, fft-latency/VERTICAL_KEYFRAMES.md,
-six PNGs plus report.json under fft-latency/vertical-keyframes/; README and
-TEASER now link that handoff. Numeric values and captions resolve from
-unchanged lesson/model/teaser sources. One common scale: Fourier 156→78 px,
-other work stays 624 px; exact 20+80=100 and 10+80=90 ms totals. Synthetic
-label, large external component labels and lower caption band. Safe-region
-margin is a design choice, not a certified platform-overlay template.
-
-Actual validation: **77 tests pass in 48.561 s**, including four new tests
-for true glyph bounds/safe region, source/caption/report and image identity,
-common-scale geometry/color pixels, overflow refusal, draft-only guard and
-output no-overwrite. Focused four pass in 0.399 s. Teaser --check, existing
-curves package --check and git diff --check pass. Previous full candidates,
-lesson/VTTs, existing renderers/model helpers, dependencies/uv.lock, notebooks
-and research unchanged. Marimo check/export not rerun: no notebook changed.
-
-Generated and inspected both stills at 1080, 540 and 360 widths. No clipping
-found; labels/equations/captions fit and component widths compare correctly.
-Synthetic disclosure remains small at 360; actual-device judgement pending.
-Report records Pillow 12.3.0, all image/source/font hashes, text ink bounds,
-bar coordinates and proposed cue slots. Still exports are NOT encoded frames,
-full playback, caption timing, comprehension or audio-sync certification.
-No teaser movie/audio exists, and the other four teaser layouts are unrendered.
-FFT v7 stays the first 60–90-second release milestone, unchanged/unapproved.
-
-Rechecked official Pillow ImageDraw/textbbox docs and MIT-CMU license page
-10 November; stable docs show 13.0.0, retained pinned 12.3.0 APIs exercised
-in tests and installed license read. DejaVu system font license read; no
-font/library/encoder binaries bundled. FFTW authors' accuracy notes rechecked
-for claim separation, not timing evidence. Original code graphics only;
-no copied creator assets, narration, quotations or transcript offsets.
-
-Next bounded step: implement remaining question/component/assumption/scope
-layouts, then exercise every source frame and cue boundary before a full
-teaser test render. No technical still-render blocker. Full human/tablet and
-independent editorial review, four-assumption and source-card preservation,
-audio choice, verified public destinations, rights, parent reconciliation and
-explicit exact-version publishing approval remain gates. No upload, publishing,
-merge, paid service, account change, private/operator data, new automation or
-assumed Open Notebook deployment. Earlier media QA below stays historical.
-
-## 9 November 2026 · FFT-first teaser preproduction
-
-Fresh PR #3 source `a1ae076e794ebc5ccc3c45b65132694e3a8c0af0`;
-main `c9fdf98729379dd404afce99daad1a6aa042156e`, open #1
-`7905dc2b30ad9c05436f4db4a03d9cfe34224ffc`, draft parent #2
-`97c8aea386535f8eca8ffd00478f36b56adc364e` unchanged. Read live main
-README, #1 AGENTS/ROADMAP (absent on main), video README/status, FFT lesson,
-model/storyboard/review/identity and the known open PRs/discussions. No new
-human feedback. Search again returned no rows despite confirmed open PRs;
-do not treat it as an exhaustive inventory. Isolated copy matched seven
-relevant current remote Git blob hashes. No unrelated changes overwritten.
-Work stays under videos/ on codex/video-curves-storyboard/PR #3; the parent
-FFT PR #2 and both frozen full candidates are not edited or replaced.
-
-Completed prior next task: fft-latency/TEASER.md is one 28-second proposed
-vertical storyboard for the original synthetic 100→90 ms lesson. Added
-teaser.json (separate templates/timing/provenance), fft_teaser.py (stdlib
-offline resolver/checker using unchanged lesson_model.py), provisional
-teaser.vtt, test_fft_teaser.py and a video README link. Proposed 1080×1920,
-24 fps / 672 frames IF rendered. Not a crop or timecoded excerpt. Question,
-20+80 baseline, Fourier-only 20→10 change, settled 90 ms, four assumptions,
-and a claim-limit/source closing card; no guessed public CTA. Sixty-two
-whitespace caption words; max 2.75 words/s, provisional not measured reading
-or comprehension evidence. Main 80-second v7 remains the first milestone.
-
-Actual validation: **73 tests pass in 81.537 s**. Three new tests cover
-exact 100/20/80→10/90 arithmetic and 10/9 quotient, provisional VTT equality,
-source hashes, timeline/source-scene mapping, reading-budget and unrendered/
-silent/draft/destination guards, storyboard/script consistency and required
-assumptions/scope. Focused three tests pass (0.008 s); teaser --check,
-existing curves package --check and whitespace check pass. These are script/
-data regressions, NOT layout/clipping, pacing, encoded-video or audio QA.
-
-Bound to source FFT v7 movie SHA256
-1d3050b3094f1a090954cb9c2e6ed10e90d438169e86bd2cfbc2a7f13ed74036
-and exact lesson hash recorded in teaser.json. No teaser movie/audio exists;
-no new full-video render, frame inspection, decode, playback or synchronization
-claim. Full lesson/VTT/renderer, model helper, FFT and curves movies, thumbnail,
-companion/package copy, dependencies/lockfiles, notebooks and research untouched.
-Old media/visual QA below is historical. Source app at inspected unmerged #1
-and FFTW authors' accuracy notes rechecked 9 November; accuracy notes are
-not evidence for invented timing numbers. No clip/quote/transcript offsets.
-
-Next bounded task: incorporate feedback if any; otherwise prototype two
-original vertical keyframes (baseline and settled result) with explicit
-labels, synthetic flag and actual text-fit/small-view inspection. Recheck
-official renderer docs/licensing before implementing that render path.
-No new renderer/service/dependency selected or purchased here. No technical
-storyboard blocker; rendering is not claimed unavailable. Editorial and
-human/tablet review, layout/render QA, audio decision, verified destinations,
-rights, parent reconciliation and explicit exact-version publication approval
-remain gates. No uploads, publishing, merge, paid service, account changes,
-operator/private data, extra automation or assumed Open Notebook deployment.
-
-## 9 November 2026 · unpublished curves companion writing
-
-Fresh PR #3 source `1358a273285983ae7a610f2b45b22839591a380e`;
-main `c9fdf98729379dd404afce99daad1a6aa042156e`, open #1
-`7905dc2b30ad9c05436f4db4a03d9cfe34224ffc` and draft parent #2
-`97c8aea386535f8eca8ffd00478f36b56adc364e` unchanged. Read live main
-README, #1 AGENTS/ROADMAP (absent on main), current video README/status,
-episode/storyboard/review/identity/package sources and known open PR metadata/
-discussions. No new human feedback. Issue-search again returned no rows
-despite the directly confirmed PRs; no claim of exhaustive PR inventory.
-Isolated copy matched ten relevant current remote Git blob hashes before
-edits. No unrelated work overwritten; all five changed paths are under videos/.
-
-Completed the previous next task: same-looking-curves/SUBSTACK_DRAFT.md has
-598 whitespace-delimited words of proposed public copy, separated by explicit
-markers from internal editorial notes. One worked z=1+i → w=2i example,
-contour-versus-field-line prediction/answer, regular-contour/zero-field caveat,
-model choice, camera-depth distinction, concept links and engineering plot-
-reading context. No RH/NS or shared-physics inference. Public sources and
-inspiration credits are separate in role; no source assets or quotes reused.
-NIST DLMF §1.9, MIT EM §4.1 and NASA CCMC Dipole.pdf rechecked 9 November.
-Added companion.json for frozen candidate/lesson identity and absent public
-destinations, test_curves_companion.py, and a video README link.
-
-Actual validation: **70 tests pass in 75.948 s**. Three new tests check
-candidate/lesson hashes and draft destinations, source/scope/public-copy guards,
-and exact rational map/gradient identities. Focused three pass (0.002 s);
-existing curves_package.py --check and whitespace check pass. These are narrow
-regressions, not prose approval, model validation, reading-time evidence,
-independent mathematical audit or Substack rendering certification.
-
-Media remains legibility-v3 SHA256
-f252ab6d34b79c8011c9a4bd71cb8547ceb42bd3797aa675e07e13325d65bc10.
-No MP4, caption/VTT, lesson JSON, thumbnail/PNG, renderer/model helper,
-package copy, dependency/lockfile, FFT, notebook or research change. No new
-render, encoded-frame inspection, playback or audio-sync claim. Existing
-media/thumbnail findings below remain historical. No image/embed or guessed
-video/lesson URL is inserted into public copy; no Substack account accessed.
-
-Next bounded task: address human feedback first. Otherwise return to the
-first-release FFT pilot and prepare one short teaser storyboard derived from
-its frozen synthetic 100→90 ms lesson, with explicit assumptions; do not
-claim a rendered short without rendering and checking it. FFT v7 remains
-the first release milestone, not replaced by this supporting later draft.
-No technical writing blocker. Human/tablet full video review, independent
-mathematical/editorial and rights review, actual Substack/mobile preview,
-cover/audio choices, verified public destinations, parent reconciliation and
-explicit exact-version publishing approval remain open. No publishing,
-upload, merge, paid service, account change, private data, new automation or
-assumed Open Notebook deployment.
-
-## 8 November 2026 · one original curves thumbnail option
-
-Fresh PR #3 source `63996c504f0ad17092a618954a5b00dfc12320f6`;
-main `c9fdf98729379dd404afce99daad1a6aa042156e`, open pilot #1
-`7905dc2b30ad9c05436f4db4a03d9cfe34224ffc`, draft parent #2
-`97c8aea386535f8eca8ffd00478f36b56adc364e` unchanged. Read live main
-README, #1 AGENTS/ROADMAP (absent on main), current video README/status,
-storyboard/episode/review/copy sources, known open PR metadata and #2/#3
-discussions. No new human feedback. Issue-search returned no rows despite
-these directly confirmed open PRs; no inference that other PRs cannot exist.
-An isolated working copy matched 13 relevant fresh remote Git blob hashes
-before edits. Prior work preserved; only videos/ on codex/video-curves-storyboard.
-
-Completed prior next task: one code-drawn cover option, “Same shape? Check
-the object.” Added curves_thumbnail.py, test_curves_thumbnail.py,
-same-looking-curves/thumbnail.json, THUMBNAIL.md and thumbnail-previews-v2/
-(1280/640/320 PNGs + hash/source/font report), with a link from video README.
-Copy is separate from rendering; reuses unchanged geometry/text helpers.
-Three separately labelled panels represent point images, V=1 contour and
-projected source-excluded ideal dipole lines. Different plot scales,
-orthographic view and conservative source-disc occlusion are documented.
-No new mathematical/research claim or inference from visual resemblance.
-
-Actual validation: **67 tests pass in 48.999 s**, including four new tests
-for copy/identity/overflow, plot bounds, algebraic curve meaning/source
-exclusion, export decode/dimensions/hashes/no-overwrite and committed-preview
-provenance. Focused four tests pass (0.102 s); frozen publication package
---check and whitespace checks pass. Initial full suite had 66 passing tests
-before the fourth provenance test; final result above supersedes it.
-Inspected first full-size/320 and final full/640/320 PNGs. Corrected first
-footer from categorical “not shared physics” to “definitions first” before
-final previews. No clipping or panel escape found in inspected final images;
-hook/panel labels readable there. Brand/footer remain small at 320; raster
-inspection is not human-device/accessibility review or an audience test.
-
-Final full-size thumbnail SHA256:
-fcd38708f47bdff8d5f00a1dc3f4eb76fcc257b62b5ebfb7bd05ae1c56434388.
-Bound to legibility-v3 media SHA256
-f252ab6d34b79c8011c9a4bd71cb8547ceb42bd3797aa675e07e13325d65bc10.
-Movie/caption timing, lesson JSON/VTT, render helpers, package copy, FFT,
-research, dependencies and uv.lock unchanged. No new MP4 render, encoded-frame
-audit, playback or audio-sync claim. No audio exists. Existing media QA below
-remains historical, not rerun by thumbnail tests.
-
-Retained pinned Pillow 12.3.0; official current ImageDraw/textbbox docs and
-MIT-CMU license rechecked. System DejaVu Sans Bold hash in preview report;
-no font/binary distribution or new license purchase. Original mathematical
-plots, no creator assets, stock footage, logo, model API or operator data.
-No Open Notebook deployment assumed. No upload, publishing, merge, paid
-service, account change or automation.
-
-Next bounded task: incorporate timestamped human feedback first; otherwise
-prepare a short companion writing draft for this frozen episode, retaining
-the explicit object definitions and no guessed public video/lesson link.
-FFT v7 remains the first release milestone. No technical render blocker;
-actual-device full playback, independent mathematical/editorial and rights
-review, audio choice, thumbnail selection, parent reconciliation, verified
-destinations and explicit exact-version publication approval remain gates.
-
-## 7 November 2026 · frozen-candidate publication-copy draft
-
-Fresh PR #3 source `29a2a1256105d38f809b1f6475e5266dee7b5a4e`;
-main `c9fdf98729379dd404afce99daad1a6aa042156e`, open #1
-`7905dc2b30ad9c05436f4db4a03d9cfe34224ffc` and draft parent #2
-`97c8aea386535f8eca8ffd00478f36b56adc364e` unchanged. Read live root
-README, #1 AGENTS/ROADMAP (absent on main), current video README/status,
-storyboard/episode/review sources and open PR metadata/discussions. No new
-human feedback on #3. Isolated copy verified against 12 fresh remote Git blob
-hashes before edits; existing work preserved. All changes under videos/ on
-codex/video-curves-storyboard; no root, research, notebook or FFT changes.
-
-Completed the prior next task: same-looking-curves/package.json separates
-editable copy from rendering, and generated PACKAGE.md supplies proposed
-title/description, primary-source links, explicitly separate inspiration
-credits, concept/application links, timestamped review prompts and unchecked
-release gates. Added stdlib-only curves_package.py (offline --check/--stdout),
-test_curves_package.py, and links from video README and REVIEW.md. No guessed
-public movie/interactive-lesson links, platform chapters or private review
-locators appear in the public-copy block. NIST DLMF §1.9, MIT EM §4.1 and
-NASA CCMC Dipole.pdf rechecked; roles and equation/page pointers recorded.
-Sources support specified definitions/models, not visual equivalence or RH.
-
-Validation: **63 tests pass in 81.902 s**, including three new package tests
-for generated-copy equality, frozen media/lesson identity and rejection of
-changed hashes/timing/title/audio/approval/destinations/source roles. Focused
-three tests also pass; --check and py_compile pass. Checks are narrow drift
-guards, not independent mathematical/editorial review or rights clearance.
-Local current MP4 hash rechecked as
-f252ab6d34b79c8011c9a4bd71cb8547ceb42bd3797aa675e07e13325d65bc10.
-No media, lesson JSON, cue/VTT, renderer, dependency or lockfile changed;
-no new render, encoded-frame inspection, full-playback or audio-sync claim.
-The prior legibility-v3 render/sample findings below remain historical.
-
-Next bounded task: incorporate timestamped human feedback if available;
-otherwise prepare one original thumbnail option for this same frozen later
-candidate, with full/small-size legibility checks and source provenance.
-No technical blocker. Actual-device full playback, independent mathematical/
-editorial review, audio choice, rights, parent reconciliation, verified public
-destinations and exact-version publication approval remain gates. FFT v7
-is still the first release milestone. No publishing, merge, paid service,
-account changes, extra automation, operator data or assumed Open Notebook deployment.
-
-## 7 November 2026 · legibility v3 and exact-version review handoff
-
-Fresh source PR #3 `e30ea2a1c6e640c9de87aae2e833d4e47542b557`;
-main `c9fdf98729379dd404afce99daad1a6aa042156e`, #1
-`7905dc2b30ad9c05436f4db4a03d9cfe34224ffc` and parent #2
-`97c8aea386535f8eca8ffd00478f36b56adc364e` remain unchanged/open.
-Read live root README, #1 AGENTS/ROADMAP (still missing on main), video
-README/status/storyboard/episode sources and open PRs/discussions. No new
-human feedback on #2/#3. Isolated snapshot: 29 relevant code/data/test/doc
-files checked against current remote Git blob hashes. Prior work retained.
-
-Chronological 640×360 baseline sample review: frames 0,216,408,624,816,
-1008,1224,1416,1608,1752,1944. Verified baseline movie hash against its
-known report. Identified undersized orientation key as the bounded visual
-issue: enlarged arrows 55→90 px, axis labels 25→30 px, model labels
-26→30 px; separated legend/source-exclusion and projection-note lines.
-All field geometry, equations, caption text, cue times, sweep/turn intervals
-and 86-second duration unchanged (cue/motion equality checked against
-fresh baseline JSON). No FFT/study source, research, notebook, dependency,
-lockfile or root-document changes. Only videos/ on codex/video-curves-storyboard.
-
-Changed curves_episode.py, test_curves_episode.py and episode.json; added
-REVIEW.md, review-candidate.json, episode-v2-render.json and three small
-before/after PNGs. Updated current episode-render.json and video README,
-EPISODE.md/status. Historical v2 QA points to its retained report; current
-review identity is explicit and approval boxes remain unchecked.
-
-Actual final validation: **60 tests pass in 46.527 s**, including two new
-tests for orientation-label bounds/depth dot and review/report/source-hash
-identity. All 2,064 episode source frames fit. One initial single-label
-text-box height failure was corrected before render. 86.000 s/720p24/
-2,064-frame H.264/yuv420p silent render fully decodes; shape/timing checks
-pass. Final SHA256:
-f252ab6d34b79c8011c9a4bd71cb8547ceb42bd3797aa675e07e13325d65bc10.
-63 encoded samples exported; inspected final 0,408,816,1008,1224,1416,
-1608,1824 at 640×360. No clipping/caption mismatch found there. Larger key
-and model labels are visible in these samples; still no actual-device or
-full-playback approval. Long projection formula and small secondary map
-labels remain review issues. No audio/listening or audio-sync claim.
-No-overwrite and whitespace checks pass. Existing owner review MP4 updated
-with prior version retained; no public MP4 in Git or video-platform upload.
-
-Retained pinned Pillow 12.3.0 and external GPL-enabled FFmpeg 6.1.1/libx264;
-official ImageDraw/docs and tool licenses rechecked. No dependency purchase,
-binary/font distribution, borrowed creator assets or blanket commercial-use
-claim. Concept links, model assumptions, sources and limits remain in
-EPISODE.md; REVIEW.md supplies timestamped feedback prompts and exact-media
-checklist without marking human/editorial rights or publication approved.
-
-Next bounded task: prepare a candidate-specific publication-package draft
-(title, description, source links and review questions), checking it against
-this frozen lesson; incorporate timestamped human feedback if any arrives.
-No technical blocker. Human/tablet full playback, independent mathematical/
-editorial review, audio choice, parent reconciliation and exact-version
-publication approval remain gates. FFT v7 remains the first milestone with
-unchanged gates. No YouTube/Substack/social publishing, merge, paid service,
-account changes, new automation, operator data or assumed Open Notebook deployment.
-
-## 7 November 2026 · integrated 86-second silent rough cut
-
-Fresh PR #3 baseline `f4c40f736d1a5c8f9990a77cdf147ef1d25eccb7`;
-main `c9fdf98729379dd404afce99daad1a6aa042156e`, #1
-`7905dc2b30ad9c05436f4db4a03d9cfe34224ffc` and parent #2
-`97c8aea386535f8eca8ffd00478f36b56adc364e` unchanged/open.
-Read live root README, #1 AGENTS/ROADMAP (still absent on main), current
-video README/status/storyboard, source/study data and open PRs/discussions.
-No new human feedback on #2/#3. In an isolated copy, 27 relevant code/data/
-test/doc files were checked against current remote Git blob hashes before
-work; earlier workspaces preserved. No Open Notebook deployment assumed.
-
-Added curves_episode.py, test_curves_episode.py, episode.json/.vtt,
-EPISODE.md, episode-render.json and four encoded smaller previews.
-Updated video README/storyboard/status only. All paths under videos/ on
-codex/video-curves-storyboard, continuing draft #3 stacked on #2.
-No FFT pilot, earlier study source/MP4, research, notebook, lockfile,
-dependency or root-document edits. Original 82-second spoken proposal
-remains historical/unrecorded; new episode.json is this silent cut's script.
-
-One coherent 86-second rough cut: definitions, matched map points, labelled
-return to a chosen potential, 3D dipole orientation, labelled camera cut,
-camera-only turn, then one recap question and answer/source card. Reuses
-immutable geometry and original drawing primitives, not concatenated
-study end cards. Orthographic camera rows are tested orthonormal; beta=0
-recovers the earlier camera. Model assumptions/source exclusion preserved.
-
-Actual final validation: **58 tests pass in 56.807 s** (five new tests),
-including all 2,064 episode source frames fitting, geometry bounds,
-cue/motion/VTT consistency, projection checks and no study-data mutation.
-86.000 s/2,064 frames/720p24 H.264/yuv420p silent encode fully decodes;
-ffprobe shape/timing checks pass. Final MP4 SHA256:
-7a8358fc3fec937d482d4d5c5614d599698f76b4629a57f6c91baa4d35075236.
-63 encoded samples exported. Inspected final 0,408,528,1008,1151,1152,
-1416,1536,1823,1824,2063 at 640×360: no clipping/caption mismatch found
-there. Source QA fixed panel escape/axis-label overlap; first encoded QA
-fixed misleading y-only depth-loss wording during camera turn, then
-rerendered/retested. Small secondary plot labels and orientation key still
-need actual-tablet review. Sampled review is not full playback, pacing,
-independent mathematical/editorial or accessibility approval. No audio.
-Existing-output refusal and whitespace checks pass. MP4 supplied separately
-for owner review, not in public Git; encoded previews/report are tracked.
-
-Primary NIST/MIT/NASA equations and official Pillow/FFmpeg docs/licenses
-rechecked. Kept Pillow 12.3.0 and external GPL-enabled FFmpeg 6.1.1/libx264;
-no binaries/fonts redistributed, no new tool/purchase or blanket commercial
-clearance claim. EPISODE.md records exact timeline, equations, sources,
-rights, reproduction, render identity and remaining limits.
-
-Next bounded task: chronological smaller-view review of this integrated
-cut, improve the most consequential pacing/readability issue, and prepare
-an exact-version editorial checklist. No technical render blocker.
-Human/tablet playback, independent math/editorial review, audio choice,
-parent reconciliation and exact-version publication approval remain gates.
-FFT v7 remains the first milestone and its gates are unchanged. Nothing
-uploaded to YouTube, posted to Substack/socials, merged, paid for, or changed
-in account settings; no automation or private/operator data introduced.
-
-## 6 November 2026 · rendered silent map/potential excerpt
-
-Fresh source PR #3 `fe359523a6c6c65c40c6f070bd7f4e1042816293`;
-main `c9fdf98729379dd404afce99daad1a6aa042156e`, pilot #1
-`7905dc2b30ad9c05436f4db4a03d9cfe34224ffc` and parent #2
-`97c8aea386535f8eca8ffd00478f36b56adc364e` remain unchanged/open.
-Read live main README, #1 AGENTS/ROADMAP, #3 video README/status,
-storyboard, camera study, current sources/code and open PR state/discussions.
-Main still lacks AGENTS/ROADMAP; no new human feedback on #2/#3.
-Rechecked #3 head before publication; isolated snapshot, earlier work retained.
-
-Added map_study.py, study_media.py, test_map_study.py, map-study.json/.vtt,
-MAP_STUDY.md, render report and four encoded small previews. Updated only
-video README/storyboard/status. All files under videos/ on existing
-codex/video-curves-storyboard, continuing draft #3. FFT v7, camera study,
-research conclusions, dependencies/lockfile, notebooks and root docs unchanged.
-
-One original 32-second silent excerpt stages matching points from x=1 under
-w=z², then a labelled cut returns to domain x,y for a chosen V=x²−y²
-potential. Separate dashed contours and directed field lines; critical
-zero-field origin marked. Different plot scales and parameter-not-time
-motion disclosed. No morph equates an output grid with a force field.
-
-Actual validation: nine-module suite **53 tests pass in 77.674 s**, including
-all 768 new source frames fitting. Exact map/bounds, contour, direction,
-cue/VTT and invalid-input checks; existing-output guard and whitespace pass.
-720p24 H.264/yuv420p render: 32.000 s, 768 frames, silent; full decode and
-media-shape checks pass. SHA256:
-5dae3c75451ab655ae6996a376fe13a846e09ab95162f7af7ddde612f96286bb.
-25 encoded samples exported; inspected 143,144,240,335,336,527,528,647,648,767
-at 640×360, covering both sides of every caption cut. No clipping/cut mismatch
-found there. Source still review caught an overlapping zero-field label,
-fixed before final render. Small secondary labels still need device review;
-samples do not certify full playback, unseen motion or editorial approval.
-No audio exists, so no audio-sync claim. Owner review MP4 supplied separately;
-public repo contains only source, report and small previews.
-
-NIST DLMF §1.9, MIT EM §4.1 and current official tool docs/licenses rechecked.
-Retained Pillow 12.3.0 and external GPL-enabled FFmpeg 6.1.1/libx264; original
-graphics, external DejaVu font, no copied clips or redistributed binaries.
-MAP_STUDY.md records equations, modelling assumptions, source links,
-reproduction commands, source-baseline semantics and limits.
-
-Next: retime an integrated 60–90-second cut from the two tested studies,
-including 3D orientation, a single closing question/source card and larger
-secondary labels. Do not blindly concatenate duplicate end cards. The old
-82-second spoken script remains unrecorded; full episode not rendered.
-No technical render blocker. Independent mathematical/editorial and
-human/tablet review, audio decision, parent reconciliation and exact-version
-publication approval remain open. FFT first-milestone gates unchanged.
-No YouTube/Substack/social publishing, merge, paid service, account changes,
-new automation, private data or Open Notebook deployment assumption.
-
-## 6 November 2026 · rendered silent camera-study excerpt
-
-Fresh source #3 `12745869662ffd0093ef7e933d428fc4b56cc519`; main
-`c9fdf98729379dd404afce99daad1a6aa042156e`, pilot #1
-`7905dc2b30ad9c05436f4db4a03d9cfe34224ffc` and parent #2
-`97c8aea386535f8eca8ffd00478f36b56adc364e` remain unchanged/open.
-Read current main README, #1 AGENTS/ROADMAP, #3 video README/status,
-storyboard/keyframe guide/script/model and all open PR metadata; no new
-human feedback on #2/#3. Main still lacks AGENTS/ROADMAP. Fresh isolated
-snapshot materializes current production files; earlier dirty work retained.
-
-Added camera_study.py, camera_study_qa.py, test_camera_study.py,
-same-looking-curves/camera-study.json/.vtt, CAMERA_STUDY.md, render/sample
-reports and four small encoded previews. All changes under videos/ on
-codex/video-curves-storyboard, continuing draft #3. No FFT source/MP4,
-research conclusions, dependencies, lockfile, notebooks or root docs changed.
-
-One original silent 32-second excerpt: fixed dipole curves overlap in one
-view, then only the orthographic camera turns. Includes source/end card,
-prediction, persistent coordinates, preprojection source mask and labeled
-edge-on curve. It is not the full 82-second episode or a new release.
-
-Actual validation: 49 tests pass in 28.866 s (all 768 source frames fit);
-32.000 s/768 frames/720p24 silent H.264 render fully decodes. MP4 hash:
-ee67d1b210942c1665c384655b69e16eb76c80cd727ca6e2f22a7f12e74cd5e6.
-23 encoded samples exported; 11 inspected at full/smaller size, including
-caption cuts, midturn, edge-on settle and source/end card. No clipping or
-cut mismatch found in inspected frames; secondary formula/label small at
-640. No-overwrite guard and whitespace check pass. Sample review does not
-certify full playback, unseen motion, actual-device or editorial approval.
-
-Existing Pillow/FFmpeg retained. Pillow license and NASA formulas rechecked;
-FFmpeg main site timed out, so official source documentation/license and
-installed encoder help/copyright used. No tool binaries/fonts redistributed,
-no commercial-free blanket claim. CAMERA_STUDY.md records exact commands,
-source/asset provenance, typed concept link, limits and next action.
-
-Next: stage the map-versus-potential opening and retime the full storyboard;
-improve secondary label size when integrating. No technical render blocker.
-Full episode, independent mathematical/editorial review, tablet/pacing review,
-audio choice and eventual exact-version publication approval remain open.
-FFT v7 is unchanged and remains the first milestone; its lesson URL/review
-gates are unchanged. PR #3 needs parent reconciliation. No publish/upload,
-merge, account change, paid service, automation or hosting assumption.
-
-## 5 November 2026 · two original comparison keyframes
-
-Fresh source PR #3 `8ca5c5861ddd9423583f68006a13df26cc4da8fd`;
-main `c9fdf98729379dd404afce99daad1a6aa042156e`, PR #1
-`7905dc2b30ad9c05436f4db4a03d9cfe34224ffc` and parent PR #2
-`97c8aea386535f8eca8ffd00478f36b56adc364e` remain unchanged/open.
-Read current main README, pilot AGENTS/ROADMAP/source registry, video
-README/status, curves storyboard/model/script/tests and all open PR metadata
-and discussions. No human feedback on #2/#3. AGENTS/ROADMAP are still absent
-from main and were read from unmerged #1. Isolated local snapshot fetched
-the current #3 files via connector, preserving earlier dirty worktrees.
-
-Added curves_keyframes.py, test_curves_keyframes.py, keyframes.json,
-KEYFRAMES.md and four PNG previews under same-looking-curves/previews/.
-Updated video README and storyboard state; no FFT lesson/renderer/MP4,
-research, dependency/lockfile or repository-root changes. All work under videos/
-on codex/video-curves-storyboard, continuing draft PR #3's stacked scope.
-
-Result: mapping/potential/field comparison and two-camera dipole comparison.
-Persistent coordinates, scale disclaimer, solid/dashed labels, arrows and
-preprojection source-domain splitting. Conservative source-disc occlusion is
-explained. Negative-φ line becomes edge-on in camera 2, explicitly labeled.
-No equivalence morph, stereographic, RH, common-physics or operator-data claim.
-
-QA: initial text-height overflow and mapped-curve panel escape were found
-and fixed; final geometry has a bounds regression. Full and 640-wide stills
-inspected; no final clipping/overlap found. Secondary text remains small/dense
-at 640; animate/reveal sequentially, not a frozen overview teaching track.
-Full seven-module video suite: 45 tests pass in 24.979 s, including four
-new keyframe tests. Whitespace check passes. PNG export succeeds, with
-full-size and 640-wide images decoded and inspected; no new MP4 attempted.
-Pillow remains pinned 12.3.0; official current ImageDraw and MIT-CMU license
-statement rechecked, plus NASA dipole components/line equation. No new
-renderer, encoder, paid service, assets, fonts or licensing assumption.
-
-Next bounded action: short silent animatic with staged reveals and enlarged
-active explanations, then timing/transition QA and source/end card. No
-technical rendering blocker; animation/audio/captions are not yet implemented.
-Human mathematical/editorial and real-tablet review remain outstanding.
-PR #3 requires parent-branch reconciliation before eventual main integration.
-FFT v7 remains silent/unapproved and the first release milestone; existing
-lesson URL, pacing, audio and publication gates unchanged. No upload,
-publication, merge, account setting, automation or Open Notebook deployment.
-
-## 5 November 2026 · source-checked curves storyboard, separate candidate
-
-**State:** concrete unrecorded 82-second script and tested geometry helpers;
-not rendered, reviewed or approved. FFT/latency v7 remains unchanged.
-
-Fresh main `c9fdf98729379dd404afce99daad1a6aa042156e`, unmerged pilot PR #1
-`7905dc2b30ad9c05436f4db4a03d9cfe34224ffc`, video PR #2 source
-`97c8aea386535f8eca8ffd00478f36b56adc364e` inspected. Read main README,
-pilot AGENTS/ROADMAP and source/concept registries, video README/status and
-current REVIEW. No PR #2 discussion feedback. Fresh detached worktree keeps
-prior staged/unrelated work intact. Candidate branch is
-codex/video-curves-storyboard, with a draft PR targeting the existing video
-branch; the small stacked diff does not modify PR #2 or main.
-
-Added same-looking-curves/script.json (157-word unrecorded script, six timed
-scenes, labels, visual directions), same-looking-curves/STORYBOARD.md (typed
-concept links, coordinate/physics distinctions, equations, source ledger and
-production gates), curves_models.py and test_curves.py. README links it.
-All changes remain under videos/. No FFT renderer/lesson/caption/MP4,
-thumbnail, Substack, notebook, dependency/lockfile or research-note changes.
-
-The narrow lesson is to identify what a curve represents. It distinguishes
-the image of x=1 under z², contours versus field lines of a chosen local
-harmonic potential, and ideal 3D dipole lines under a depth-losing camera.
-It includes the genuine analytic-to-harmonic relation, rather than asserting
-either universal physical equivalence or no mathematical connection.
-Camera projection is explicitly orthographic, not stereographic. Critical
-origin, zero field direction and singular dipole source are excluded/labeled.
-No RH proof, private NS claim or real operational model is used.
-
-Actual validation:
-
-- Five new tests pass: exact rational quadratic/gradient checks, 30 numerical
-  dipole tangent samples (relative tolerance 1e-12; not a proof), two-camera
-  overlap/separation, source/invalid-input guards and contiguous script budget.
-- `uv run --locked python -m unittest test_video test_qa test_thumbnail
-  test_small_screen test_package test_curves -v`: 41 tests pass in 46.050 s;
-  five focused tests rerun successfully after final script edits.
-- 157 script words across 82 provisional seconds; <=3 words/s per scene is
-  only a preproduction guard, not measured speech or readable captions.
-- Primary NIST DLMF §1.9, MIT EM §4.1 and NASA CCMC dipole equations/field-line
-  module retrieved 5 November. Creator zeta/quaternion pages are inspiration,
-  not theorem validation; no unseen transcript inferred from the sparse latter
-  page. Full URLs and exact source roles are in the storyboard.
-- Whitespace check passes. No new image/video render attempted; no layout,
-  clipping, actual-device, human playback or audio/caption-sync claim.
-
-Next bounded production step: two original code-drawn keyframes (mapping vs
-potential; two-camera dipole comparison) with source mask, persistent axes and
-plain-language legends; inspect full and smaller raster views before animating.
-Remaining work is unimplemented production, not a permission/render failure.
-Recheck official docs/licensing before choosing a new rendering dependency.
-
-FFT pilot release gates remain exact-version/tablet/pacing/editorial approval,
-audio decision and retiming if recorded, verified lesson URL and matching CTA.
-Candidate also needs independent mathematical/editorial and eventual publication
-approval. No publishing, merge, paid service, account change, new automation,
-private exports/operator data or assumed Open Notebook deployment.
-
-## 4 November 2026 · v7 package identity and claim audit
-
-**State:** corrected draft handoffs and tested packaging; v7 video unchanged.
-
-Fresh main `c9fdf98729379dd404afce99daad1a6aa042156e`, unmerged pilot PR #1
-`7905dc2b30ad9c05436f4db4a03d9cfe34224ffc`, open video PR #2 source
-`b902ecec4099e84aca458715665aeb88d55e0611` inspected. Read main README,
-pilot AGENTS/ROADMAP, source/concept registries and actual FFT lesson; video
-README/status, REVIEW, Substack/thumbnail handoffs, model/render/tests.
-No PR #2 discussion feedback. Fresh detached worktree preserves unrelated work.
-
-Found and corrected concrete drift: Substack editorial notes referenced v5's
-old hash; REVIEW's final instruction said v6; THUMBNAIL's final v5 note was
-not clearly historical. All now identify the current v7 pairing. Article body
-and thumbnail pixels are unchanged. Candidate title now explicitly scopes
-the gain: “2× faster FFT—but only 10 ms saved?” No engagement claim.
-
-Added fft-latency/review-version.json (identity, title template, three credited
-URLs and false approval snapshot), PACKAGE_AUDIT_V7.md (claim/evidence ledger,
-source/destination distinctions and limits) and test_package.py (four narrow
-guards). Updated README, REVIEW, SUBSTACK_DRAFT and THUMBNAIL handoffs.
-No renderer, lesson JSON, VTT, timing, arithmetic, dependency, lockfile,
-notebook, research, audio, MP4 or thumbnail-asset changes.
-
-Actual validation:
-
-- Current v7 MP4 rehashed; matches
-  `1d3050b3094f1a090954cb9c2e6ed10e90d438169e86bd2cfbc2a7f13ed74036`.
-  No new render or complete decode run; prior results remain in FOCUS_V7.
-- Inspected existing encoded 75 s end/source frame and committed 320×180
-  thumbnail. Credits match the three URLs in the description/article/README;
-  the end-card repo path still is not a verified live exercise destination.
-- FFTW accuracy notes and 3Blue1Brown Fourier page retrieved 4 November;
-  roles remain implementation context and inspiration, not timing evidence.
-- `uv run --locked python -m unittest test_video test_qa test_thumbnail
-  test_small_screen test_package -v`: 36 tests pass in 26.571 s, including
-  3,840 frame-fit checks, four new packaging guards and prior numerical tests.
-  Whitespace check passes. Snapshot/strings are not OCR, semantic certification,
-  URL usability tests, human review or publishing permission.
-
-Exact blockers remain tablet/full-playback/pacing and editorial approval,
-audio decision (retiming if recorded), authorized lesson deployment/verified
-URL and corresponding final CTA/description/source links. All release boxes
-remain unchecked; no video upload, Substack/social publication, merge, account
-change, purchase, new automation or assumed Open Notebook deployment.
-
-Next bounded work: respond to v7 review if available; otherwise prepare one
-source-checked comparison storyboard for the already-proposed later candidate
-“Same-looking curves, different physics,” with no private research claims.
-Do not use recurring runs to infer approval or keep cosmetically retiming v7.
-
-## 4 November 2026 · v7 focus-first visual candidate
-
-**State:** encoded silent review candidate; no publication approval.
-
-Fresh main `c9fdf98729379dd404afce99daad1a6aa042156e`, open/unmerged pilot
-PR #1 `7905dc2b30ad9c05436f4db4a03d9cfe34224ffc`, video PR #2 source
-`ad0d35aced7ff2a5e33cc08f128896b0b7604e57` inspected. Read main README,
-pilot AGENTS/ROADMAP and source/concept registries, video README/status,
-REVIEW/storyboard, renderer/model/tests. No PR #2 discussion feedback.
-Fresh detached worktree preserves prior staged/unrelated work.
-
-Addressed SMALL_SCREEN's proposed focus-first candidate: four category titles
-remain as context; only the active description appears in an enlarged panel.
-Added reusable focus_cards() to render.py, updated border-pixel tests and a
-new active-description-only/font-size/cue-edge test. Updated README, REVIEW,
-storyboard; added FOCUS_V7.md and one encoded 640-wide comparison PNG.
-No lesson JSON, VTT, arithmetic, timing, dependencies, lockfile, notebook,
-thumbnail, Substack copy or research changes. Duration stays 80 seconds.
-
-Actual validation:
-
-- `uv run --locked python -m unittest test_video test_qa test_thumbnail
-  test_small_screen -v`: 32 tests pass in 25.500 s, including 3,840 frame-fit
-  checks across both fixtures and each active description at incoming/last
-  outgoing frames. Whitespace check passes.
-- `render.py --out out/v7-focus`, then `qa.py
-  out/v7-focus/fft-latency-draft.mp4 --out out/qa-v7-focus --every-seconds 1`:
-  full decode succeeds, H.264 1280×720, 24 fps, 1,920 verified timestamps,
-  80.000 s, zero audio, 101 encoded samples.
-- Inspected encoded 49/52/55/58 s full frames, contact sheets 09–14 and
-  640-wide v6/v7 stability frames. No visible clipping in inspected samples;
-  active description nominally 12→19 px at 640, but inactive titles shrink
-  to 13 px. Larger current copy/fewer descriptions is observed, not proof
-  of better comprehension, normal-speed readability or accessibility.
-- MP4: 669,380 bytes; SHA256
-  `1d3050b3094f1a090954cb9c2e6ed10e90d438169e86bd2cfbc2a7f13ed74036`.
-  Existing private review-copy identity updated, older versions retained.
-  Full output/QA stays ignored; one preview and provenance are in FOCUS_V7.
-- Official Pillow drawing/license pages rechecked 4 November; pinned 12.3.0
-  and external FFmpeg/font licensing caveats retained. No new assets/audio.
-
-No publishing, YouTube upload, merge, account change, paid service or new
-automation. Open Notebook deployment is not assumed. No private research notes,
-chat logs, credentials or operator data added to the public branch.
-
-Next bounded step: normal-speed review of v7, especially the three-second
-category cues. Absent feedback, audit final packaging/source-card/description
-consistency against this exact render, without default retiming or narration.
-Exact release blockers remain actual-tablet/full-playback/editorial approval,
-audio decision and retiming if needed, authorized lesson deployment/verified
-URL and corresponding final CTA/description/source links.
-
-## 3 November 2026 · v6 smaller-view evidence and density findings
-
-**State:** inspectable review assets and a tested exporter; same silent v6
-video, not a new render or an approved release.
-
-Fresh main `c9fdf98729379dd404afce99daad1a6aa042156e`, unmerged pilot PR #1
-`7905dc2b30ad9c05436f4db4a03d9cfe34224ffc`, open video PR #2 source
-`7997d44991a32f20d9365d6d3f3ad9b99cc73bb0` inspected. Read current main
-README, pilot AGENTS/ROADMAP and source/concept registries, then video
-README/status/REVIEW/storyboard, renderer and QA/tests. No PR #2 discussion
-feedback. Fresh detached worktree; previous staged work remains untouched.
-
-Added `small_screen.py`, `test_small_screen.py`, `fft-latency/SMALL_SCREEN.md`
-and `fft-latency/small-screen-v6/` (six PNGs and a provenance manifest).
-README and REVIEW link the audit. No renderer, lesson, VTT, timing, dependency,
-lockfile, thumbnail, Substack, notebook or research changes.
-
-Actual validation:
-
-- Rechecked existing v6 MP4 SHA256
-  `2d3a2b0976951c88292229eaebbc6e6a92c4322c2714e09463055f82bead14c9`.
-- Fresh `qa.py PATH_TO_V6.mp4 --out out/qa-small-screen --every-seconds 1`:
-  complete decode, H.264 1280×720, 24 fps, 1,920 verified timestamps,
-  80.000 seconds, zero audio, 101 decoded samples. No new video render.
-- `small_screen.py out/qa-small-screen/report.json --out
-  fft-latency/small-screen-v6`: six LANCZOS previews from exact encoded
-  35/52/75 s samples, at 640×360 and 960×540. All six visually inspected.
-- No clipping found in those samples. Main numerical equation stays distinct;
-  640-wide card descriptions/source credits are nominally 12 px and the
-  README pointer 11 px. Competing card/caption copy is the highest-priority
-  density concern, not a measured comprehension failure. Full observations
-  and a font-scale table are in SMALL_SCREEN.md.
-- `uv run --locked python -m unittest test_video test_qa test_thumbnail
-  test_small_screen -v`: final rerun passes 31 tests in 25.986 s, including 3,840 frame-fit
-  checks and four new pack tests. Whitespace checks pass.
-- Pillow resize documentation/license rechecked; pinned 12.3.0 retained.
-  Manifest has hashes and relative image names, no local paths/private data.
-
-Raster dimensions are not CSS/device measurements; stills do not establish
-normal-speed readability, pacing, audio sync, accessibility or approval.
-No public video upload, publication, merge, paid service, account change,
-new automation or assumed Open Notebook deployment.
-
-Next bounded increment, absent feedback: prototype a focus-first four-card
-candidate with only the active description enlarged, retaining all four
-category titles and existing cue semantics; compare encoded 640-wide frames
-and timing against v6 before promoting it. Actual-tablet/full-playback and
-editorial approval remain pending. Other exact blockers: audio-format decision,
-retiming if human narration chosen, authorized lesson deployment/verified URL
-and corresponding final CTA/description/source links.
-
-## 3 November 2026 · v6 removes decorative moving totals
-
-**State:** newly rendered silent review draft, not a finished approved video.
-
-Fresh main `c9fdf98729379dd404afce99daad1a6aa042156e`, unmerged pilot PR #1
-`7905dc2b30ad9c05436f4db4a03d9cfe34224ffc`, open video PR #2 source
-`049c08ab42bc585ab0fb56b09c2ea5a89629e30c` inspected. Read main/pilot
-README, pilot AGENTS/ROADMAP and source/concept registries, then video status,
-README, REVIEW, storyboard, audit, lesson/model/renderer and relevant tests.
-No PR #2 discussion feedback. A fresh detached worktree preserves earlier
-staged work; only videos/ changes are added to the dedicated video branch.
-
-Addressed AUDIT_V5 Finding A, without changing caption cues, scene duration,
-example arithmetic, numerical assumptions, source registry or research claims.
-Both moving bars now use model-derived endpoint arrows instead of showing
-precise-looking easing totals: →90 ms during 18–21 s, →80 ms during 40–43 s.
-The first beat is explicitly labelled “TRANSITION · Fourier time ÷ 2” (the
-alternate fixture correctly uses ÷4). Exact totals are restored only once
-the bars settle. The 43 s limit hold and 44.5 s formula reveal are unchanged.
-Data owns the text/timing; bar() accepts an optional total-label override.
-Both transition durations are validated to finish within their first cue.
-
-Changed render.py, lesson_model.py, lesson.json, test_video.py, README,
-REVIEW, storyboard and a dated note on the historical AUDIT_V5, plus this log.
-No dependency, lockfile, audio, font, notebook, thumbnail or Substack changes.
-
-Actual validation on final inputs:
-
-- `uv run --locked python -m unittest test_video test_qa test_thumbnail -v`:
-  27 tests pass in 31.691 s, including all 3,840 frame text-fit checks across
-  both scenarios, new transition/endpoint text and boundary assertions,
-  invalid halve-timing guards, existing ceiling-hold/reveal pixel checks,
-  canonical VTT/transcript freshness and encoded QA fixture tests.
-- Final render: `uv run --locked python render.py --out out/v6-final`.
-- Encoded check: `uv run --locked python qa.py
-  out/v6-final/fft-latency-draft.mp4 --out out/qa-v6-final --every-seconds 1`
-  (one line). Complete decode succeeds; H.264, 1280x720, 24 fps, 1,920 frames,
-  all timestamps verified, 80.000 s, zero audio streams. 101 samples exported.
-- Inspected encoded contact sheets 04,05,09,10 covering changed beats and
-  cuts; full-size 19 s and 42 s frames inspected for arrow/transition label
-  legibility. The 90/80 ms settled labels and 44.5 s formula remain legible
-  with no clipping in these samples. This is targeted sampled QA, not full
-  playback, an actual-tablet test or comprehension/accessibility approval.
-- Final output: 668,634 bytes, SHA256
-  `2d3a2b0976951c88292229eaebbc6e6a92c4322c2714e09463055f82bead14c9`.
-  An earlier unreviewed local v6 render used a longer transition label; it
-  was superseded before delivery. Only the v6-final hash identifies this draft.
-- Existing private review-copy identity replaced, retaining previous versions;
-  no public video upload. Generated MP4/QA evidence stays ignored in git.
-- Official Pillow drawing/license and FFmpeg legal pages rechecked 3 November
-  2026. Existing pinned Pillow 12.3.0 retained (current docs are 13.0.0);
-  external encoder/font and build-dependent licensing caveats unchanged.
-
-Whitespace validation passes. This does not approve a title/thumbnail/video
-combination or clear the learner-link blocker. No publishing, merging, account
-changes, paid service, new automation or assumed Open Notebook deployment.
-
-Next bounded increment, if no editorial feedback: inspect v6 at tablet-sized
-viewports for the dense formula/four-card/source scenes and record specific
-readability findings before proposing any unrelated retiming. Actual-device
-normal-speed review still belongs to Karin; scaled stills cannot replace it.
-Remaining release gates: full/tablet/editorial review and exact-version
-approval, audio-format decision and retiming if narration chosen, authorized
-lesson deployment/verified URL and matching final CTA/description/source links.
-
-## 2 November 2026 · chronological v5 encoded-sample audit
-
-**State:** concrete timestamped audit and denser QA coverage, not full human
-playback, an updated video or release approval.
-
-Fresh main `c9fdf98729379dd404afce99daad1a6aa042156e`, open pilot PR #1
-`7905dc2b30ad9c05436f4db4a03d9cfe34224ffc`, video PR #2 source
-`2fdc751d517e79451b774634107d6366a95c0187` inspected. Read main and pilot
-README, pilot AGENTS/ROADMAP (absent on main/video), source/concept registries;
-video README/status/REVIEW/storyboard/captions/model/renderer and QA/tests.
-PR #2 discussion timeline has no feedback. Used a fresh detached worktree;
-older staged checkouts and all non-video work remain untouched.
-
-Added optional `qa.py --every-seconds N` (positive whole seconds). It retains
-the existing 39 cue/scene/edge samples and adds regular chronological frames.
-Omission preserves existing behavior. Selection is validated before creating
-an output directory; report records the interval. Updated `test_qa.py` and
-README; new `fft-latency/AUDIT_V5.md` contains timestamped findings and limits.
-No lesson, renderer, caption, thumbnail, Substack or research changes.
-
-Actual validation:
-
-- Complete decode of the matching existing silent v5 MP4 succeeds. Input
-  SHA256 `d2a0365545602c55af3ee6018944045a5804a125b0dd5af80d7585c85efe12d4`;
-  H.264, 1280x720, 24 fps, 1,920 timestamps verified, 80.000 seconds, no audio.
-- Ran `uv run --locked python qa.py PATH_TO_MATCHING_V5.mp4 --out
-  out/audit-v5 --every-seconds 1` (one line). 101 frames, 17 contact sheets;
-  inspected all sheets in chronological order and full-resolution 19 s,
-  35 s and 49 s samples. New QA source SHA256 in the generated report:
-  `45ae6c25baf9f54564c8cf4cf95ee2e8590ed988fc5e732e9cf96fc21094d9b9`.
-- `uv run --locked python -m unittest test_video test_qa test_thumbnail -v`:
-  25 tests pass in 25.144 s, including all 3,840 rendered-frame fit checks,
-  encoded fixture/report checks and the new regular-sampling test. The latter
-  checks default 39 coverage, whole seconds, preserved cuts, sorted unique
-  selection, final frame and invalid intervals. No dependency/lock change.
-- Whitespace check passes. Official FFmpeg select and license/build pages
-  rechecked 2 November 2026; existing external build/font caveats retained.
-
-Finding A (editorial clarity, not wrong endpoint math): 18–21 s and 40–43 s
-show precise-looking intermediate totals produced by easing (e.g. 97.41 ms
-at 19 s). They are not measured timing results and add unnecessary reading
-load. Recommend transition/endpoint cues during motion, exact endpoint labels
-once settled, while preserving the 43 s hold and 44.5 s ceiling-formula reveal.
-The complete timestamp table distinguishes sampled checks from human pacing
-questions. No sampled clipping/missing scene/wrong final value was found.
-No full normal-speed/tablet review, all-frame visual check, audio listening,
-comprehension or publication approval is claimed. Do not clear those gates.
-
-Render status: video unchanged; no new MP4 render or review-copy replacement.
-Generated QA evidence stays ignored under out/ and can be reproduced; no new
-public binary assets. No publishing, merging, account changes, purchases,
-automation creation or assumed Open Notebook deployment. Existing source-path
-CTA is still not a verified live learner URL; PR #1 remains unmerged.
-
-Next bounded increment: address Finding A in the two animation beats with
-targeted boundary tests, render a new draft and inspect its encoded result.
-Do not change unrelated scenes or mark release approved. Remaining blockers:
-Karin's full/tablet/editorial review and exact-version approval; audio decision
-and retiming if narration; authorized lesson deployment/verified URL and matching
-final CTA/description. This audit is not evidence those conditions are met.
-
-## 2 November 2026 · original prediction-first thumbnail candidate
-
-**State:** reviewable video packaging, not an approved thumbnail or release.
-
-Fresh remote main `c9fdf98729379dd404afce99daad1a6aa042156e`, open pilot PR #1
-`7905dc2b30ad9c05436f4db4a03d9cfe34224ffc`, and open video PR #2 source
-`88a935885bc1492c472239b4817b867a1568f9e2` inspected before this increment.
-Main/video have no AGENTS or ROADMAP; read both from current pilot PR #1,
-along with its README, source/concept registries and complete lesson notebook.
-Read video README, status, review, lesson/model/renderer and relevant tests.
-PR #2 has no comments/reviews in the retrieved discussion timeline. A fresh
-detached worktree avoids the older checkout's staged changes; those are untouched.
-All changes remain under `videos/` on the dedicated video branch/PR.
-
-Added `thumbnail.py`, `test_thumbnail.py`, `fft-latency/thumbnail.json`,
-`fft-latency/THUMBNAIL.md` and two small PNGs under
-`fft-latency/thumbnail-candidate/`; README and REVIEW link the candidate.
-The hook asks “2× faster FFT. 2× faster system?” rather than asserts a total
-gain. The canonical model drives the proportional baseline 20/80 ms bar and
-text, including alternate-scenario checks. Original code-drawn graphics only,
-with explicit synthetic/draft labels, question mark, text alongside color,
-alt text and a bottom-right overlay reserve. No answer reveal in the thumbnail.
-No screenshots, third-party visual assets, private data, audio or generated voice.
-
-Actual validation:
-
-- `uv run --locked python -m unittest test_video test_qa test_thumbnail -v`:
-  24 tests pass in 49.995 s, including all 3,840 frame text-fit checks,
-  VTT/transcript, encoded-fixture QA and four new thumbnail tests.
-- New tests check model values, proportional boundary pixels, actually drawn
-  hook/qualifier/draft text, alternate 200 ms/100 ms/4× rendering, decoded PNG
-  sizes/mode/file size and refusal to overwrite existing output folders.
-- Exported with `uv run --locked python thumbnail.py --out
-  fft-latency/thumbnail-candidate` (one line), then inspected both 1280×720
-  and 320×180 images for text clipping, question mark, labels and balance.
-  This is desktop visual inspection, not actual-tablet testing or CTR evidence.
-- Full PNG: 43,371 bytes, SHA256
-  `ea7f5e46f2d6f188ed1fb651c38d99d2e6a3d5160de9f7d93f3d5bdb929cf58d`.
-  Small preview: 24,269 bytes, SHA256
-  `3c829f164872cb3321e02c0a5c71387b57b731b5e1d3df9d7fe5965d02252578`.
-- Whitespace check passes. Official Pillow drawing/license docs and YouTube
-  thumbnail help rechecked on 2 November 2026; links and provenance in
-  THUMBNAIL.md. Locked Pillow 12.3.0 retained; current docs are 13.0.0.
-  No dependency, lockfile, font binary or renderer-tool choice change.
-
-Render status: existing 80-second silent v5 MP4 unchanged, no new video render
-or review-copy replacement. Captions, lesson arithmetic, Substack article,
-research conclusions, source registry and Marimo pilot are unchanged. No new
-automation, purchase, public video/social/blog posting, merge, account change
-or assumed Open Notebook deployment. The committed PNGs are draft PR assets,
-not a YouTube upload. Publication approval remains absent.
-
-Next bounded increment if no feedback: audit the complete silent v5 playback
-in chronological segments, record timestamped issues rather than another
-packaging draft, and fix only any specific pacing/continuity defect found.
-Remaining release blockers: Karin's full/tablet/editorial review and exact-
-revision approval; audio-format decision (and retiming if narration chosen);
-authorized lesson deployment/verified learner URL and final matching links.
-The target dates in unmerged PR #1 are not evidence that these gates passed.
-
-## 1 November 2026 · Substack companion draft for the pilot
-
-**State:** reviewable supporting copy, not a published post or video approval.
-
-Fresh remote main `c9fdf98729379dd404afce99daad1a6aa042156e`; open pilot
-PR #1 `7905dc2b30ad9c05436f4db4a03d9cfe34224ffc`; draft video PR #2
-source `d911032ab6edccde549cb07a4c5a7202d0c94594` before this increment.
-Read current README/main and pilot, AGENTS/ROADMAP, source/concept registries,
-pilot notebook and video README/status/REVIEW/model/tests. No PR #2 feedback.
-Local editable inputs matched remote Git blob hashes. Work remains under
-`videos/` on the existing dedicated branch.
-
-Added `fft-latency/SUBSTACK_DRAFT.md` with reader-facing copy separated from
-editorial notes: a prediction, worked before/after table, percent-versus-ratio
-distinction, ideal ceiling, explicit assumptions, the four claim categories,
-concept placement and sources. Video and lesson URLs remain placeholders.
-The slider prompt explicitly compares hypothetical workloads rather than
-prescribing extra computation. No operational data or research claims.
-README links the draft; two regression tests check its numerical block against
-the canonical timing model and retain draft labels/unresolved links/gates.
-
-Verification: 20 tests pass in 43.128 seconds, including all 3,840 frame checks,
-VTT/transcript, encoded-fixture QA and both new draft checks. After one wording
-clarification outside the checked block, both draft tests were rerun and pass.
-Complete Markdown was manually inspected for calculation, claim scope, links,
-table/heading structure and separation of editorial material. Whitespace check
-passes. Substack rendering and actual-tablet preview are not claimed tested.
-FFTW's primary accuracy notes and the original 3Blue1Brown Fourier lesson were
-retrieved on 1 November 2026; no quoted prose or third-party assets reused.
-
-Render status: existing silent v5 unchanged; no new render or review-copy upload.
-SHA256 rechecked:
-`d2a0365545602c55af3ee6018944045a5804a125b0dd5af80d7585c85efe12d4`.
-No renderer, lesson, notebook, dependency, lockfile, audio or source registry
-changed. Open Notebook deployment remains unassumed. No purchase, publishing,
-merge, account setting change or new automation.
-
-Next bounded video-packaging increment, absent editorial feedback: prepare an
-original code-generated thumbnail candidate based on this same synthetic
-pipeline, with a readable prediction hook and no new performance claims.
-Release still needs Karin's full video/tablet/editorial review, audio decision,
-authorized lesson deployment/verified URL, matching final links and explicit
-approval for the exact video and article revisions. Do not publish the draft.
-
-## 1 November 2026 · v5 ceiling transition clarified
-
-**State:** updated rendered review draft, not a publication-approved video.
-
-Fresh main `c9fdf98729379dd404afce99daad1a6aa042156e`; open pilot PR #1
-`7905dc2b30ad9c05436f4db4a03d9cfe34224ffc`; draft video PR #2 source
-baseline `da902ae170f1e39813b8e39c6d273d414289f3c5` before this increment.
-Read remote main/pilot README, AGENTS/ROADMAP, source/concept registries;
-video status/render/model/data, then current handoff/storyboard/README/tests.
-Editable local inputs matched remote Git blob hashes; no PR #2 feedback.
-All changes remain on `codex/video-fft-latency`, under `videos/` only.
-
-Changed renderer, lesson data/model, tests, README, storyboard, REVIEW and
-this log. No dependency, canonical caption/VTT, duration, example arithmetic,
-source registry, notebook or research conclusion changed. The ceiling scene
-now labels its 40–43 s moving bar as a transition, holds the final 80 ms value
-from 43 s, and reveals the 1.25x formula with its cue at 44.5 s. Text/timing
-configuration lives in lesson data; a guard requires the transition to end
-before the second cue. The alternate fixture likewise ends at 100 ms/2.00x.
-
-Validation actually completed:
-
-- Full locked suite: 18 tests pass in 23.417 seconds, including all 3,840
-  frame text-fit checks across both synthetic scenarios and new transition/
-  hold/reveal boundary, amber-only limit bar and invalid-timing checks.
-- After editorial documentation updates, both transcript/gate tests pass
-  again. Canonical VTT is unchanged. Staged whitespace checks pass.
-- Full original render: `uv run --locked python render.py --out out/v5`.
-- Encoded QA: `uv run --locked python qa.py out/v5/fft-latency-draft.mp4
-  --out out/qa-v5` (one line). Complete decode succeeds; H.264, 1280x720,
-  24 fps, 1,920 frames, 80.000 s, zero audio streams; all frame timestamps
-  verified. QA exported 39 samples/seven contact sheets. No alternate full
-  video is claimed; that scenario is covered by rendered-frame tests.
-- Inspected encoded contact sheet 04 (40 s cut, 44.5 s cue reveal, 49 s cut)
-  and an additional full-size frame at exactly 43 s. Labels, 80 ms hold and
-  equation are readable with no visible clipping in those samples. This is
-  sampled QA, not full human playback or an actual-tablet usability review.
-- New MP4: 701,569 bytes; SHA256
-  `d2a0365545602c55af3ee6018944045a5804a125b0dd5af80d7585c85efe12d4`.
-- Existing review-copy identity is used for replacement, preserving earlier
-  versions. No new public upload or publishing approval is implied.
-- Pillow drawing documentation and FFmpeg's official legal page were checked
-  on 1 November 2026. Existing pinned Pillow 12.3.0 remains; no upgrade to
-  the newer documentation version or renderer/license change is implied.
-  GPL-enabled system encoder stays external; no font/binary redistribution.
-
-Next bounded supporting-content increment, absent review feedback: draft a
-short Substack companion for this same pilot with one prediction, the worked
-100->90 ms calculation and a learning-link placeholder, not another topic.
-Do not post it. Human pacing/tablet review, silent-versus-human-narration
-choice, authorized lesson deployment/verified URL, final CTA and exact-version
-publication approval remain release gates. Open Notebook is not assumed
-deployed. No merges, settings changes, paid service, telemetry, private notes,
-public posts or new automation were included.
-
-## 31 October 2026 · reproducible encoded-video QA
-
-**State:** tested local QA increment; existing silent v4 MP4 unchanged.
-
-Fresh remote main `c9fdf98729379dd404afce99daad1a6aa042156e`; open pilot
-PR #1 `7905dc2b30ad9c05436f4db4a03d9cfe34224ffc`; draft video PR #2
-`e066989c54c789836a7ff377eed4725d8b21cf2f` before this increment. Read
-current main/pilot README, AGENTS/ROADMAP, source/concept registries and video
-README/status/render/model/storyboard. No PR #2 comments. Local editable
-inputs matched remote Git blob hashes. Changes remain only under `videos/`.
-
-Added `qa.py` and `test_qa.py`; updated README commands/limitations and this
-log. No lesson, renderer, caption, math conclusion, dependency or audio change.
-QA reads a local encoded file, verifies dimensions/duration/frame count/rate
-and each presentation timestamp, then fully decodes it with error-stop enabled.
-Samples both sides of caption cuts plus scene midpoints and first/last frames;
-exports full-resolution PNGs, labelled contact sheets and JSON provenance.
-The report includes file/tool/lesson hashes and encoder/prober versions, not
-private paths or arbitrary source metadata. It never grants release approval.
-Unexpected audio requires a separate sync review. Existing packs are protected
-from overwrite; incomplete packs after failure are not successful reports.
-
-Validation: complete suite `uv run --locked python -m unittest test_video
-test_qa -v` passed all 16 tests in 38.590 seconds, including all 3,840 existing
-layout frames and four new QA tests. New coverage includes cue-cut selection,
-wrong geometry/rate/count/timestamps/duration/audio rejection, a real local
-synthetic H.264 fixture, report/sample output and no-overwrite behavior.
-After adding tool-version metadata, the four QA tests were rerun successfully.
-No notebook was modified; its check/export is not newly claimed here.
-
-Actual command on the unchanged v4 MP4:
-`uv run --locked python qa.py out/v4/fft-latency-draft.mp4 --out
-out/qa-v4-20261031-final` (one line). Result: 39 samples, seven sheets;
-H.264, 1280x720, 24 fps, 1,920 frames, 80.000 s, zero audio streams;
-all presentation timestamps verified and complete decode succeeded.
-Input SHA256 remains
-`2035c73833e041e6eee7317705139660cfdc2c68c11907c435b4d14ec39abd37`.
-Outputs stay in ignored `out/`; no new MP4 render or review-copy upload.
-Inspected contact sheets 04, 06 and 07 covering formula/ceiling, question/
-readiness cuts and end-card transitions; no visible clipping in those samples.
-Full-resolution frames remain available for closer reading. This is sampled
-QA, not full human playback or actual-tablet accessibility certification.
-
-Official FFprobe/filter pages initially timed out; their official indexed
-documentation and upstream FFmpeg source documentation were retrieved for
-the frame/JSON/select options. Existing FFmpeg/Pillow license caveats remain;
-no packaged binaries, external assets, paid services or new dependencies.
-
-Next bounded editorial/code increment: clarify the ceiling transition's
-moving total versus final limit. At 40.000 s the bar still shows 90 ms while
-the 1.25x ideal-limit formula is already present; it reaches 80 ms by 43 s.
-This is a review point, not wrong final arithmetic. Consider distinct labels
-or delaying the final formula until the animation finishes, with a boundary
-regression test and encoded-frame review. Do not change the final 80 ms limit.
-The report's expected caption metadata is not OCR or proof that a supplied
-video matches a lesson; inspect pixels and verify the intended input hash.
-Release blockers remain human/tablet review, audio decision, an authorized
-lesson deployment/verified URL, final CTA and exact-version publication
-approval. Open Notebook deployment is not assumed. No merge, publishing,
-settings change, workflow rerun, private data or research claims included.
-
-## 31 October 2026 · live-lesson release-dependency audit
-
-**State:** concrete deployment blocker identified; silent v4 remains unapproved.
-
-Fresh source: main `c9fdf98729379dd404afce99daad1a6aa042156e`, open pilot
-PR #1 `7905dc2b30ad9c05436f4db4a03d9cfe34224ffc`, draft video PR #2
-`c15591adcaa07b97467afbec10e862e9bb76fc21`. Read remote main/pilot README,
-pilot AGENTS/ROADMAP, source/concept registries, notebook and deployment
-workflow; current video README/status/review, lesson data and renderer.
-No PR #2 feedback. Editable local files matched the remote Git blob hashes.
-
-Read-only public Actions history returned five runs. Pilot content tests
-succeeded at its current head (run 40734730180), but the sole Pages run
-40723050432 failed on 28 October at main's original template commit.
-Its build/export and artifact upload succeeded; deploy failed with HTTP 404.
-The failure annotation advises checking whether Pages is enabled. Public
-Pages metadata also returned 404; authenticated settings were not inspected.
-This identifies a deployment gate, not a definitive settings diagnosis or an
-FFT/render failure. No successful Pages run or actual lesson URL was found.
-The main build did not include the unmerged FFT lesson. Official GitHub Pages
-custom-workflow docs were checked; no setting, workflow or deployment changed.
-
-Added `fft-latency/LESSON_LINK.md`: dated evidence table, current end-card
-inventory, ordered approval-dependent handoff and pending verification fields.
-Linked from README and REVIEW. Added an offline regression test checking the
-actual drawn draft end-card pointer and the handoff's pending status. The
-description placeholder stays intact; no guessed Pages address or Open
-Notebook deployment is substituted. All changes remain under `videos/`.
-
-Render status: unchanged v4, no rerender or new playback approval claimed.
-Validation: all 12 locked-environment unittest tests pass in 45.828 seconds,
-including all 3,840 frame text-fit checks across both synthetic scenarios,
-canonical VTT/transcript checks and the new drawn end-card/handoff test.
-Complete handoff Markdown inspected; staged whitespace check is clean.
-SHA256 rechecked:
-`2035c73833e041e6eee7317705139660cfdc2c68c11907c435b4d14ec39abd37`.
-The existing review MP4 is unchanged; no replacement upload is needed.
-
-Next bounded code increment, absent editorial feedback: a reusable local QA
-command to extract encoded scene/caption-boundary contact sheets and media
-facts, making future human reviews reproducible without publishing anything.
-Release still needs an authorized PR #1 merge/publishing-source decision,
-successful deployment containing the lesson, actual tablet interaction check,
-matching final CTA/description, audio decision and exact-version publication
-approval. These release gates do not block continued local QA work.
-No merge, settings change, workflow rerun, paid service, public upload, private
-data or research conclusion was included. No new automation was created.
-
-## 30 October 2026 · editorial handoff for v4
-
-**State:** review materials ready; video remains the same unapproved silent v4.
-
-Fresh retrieval: main `c9fdf98729379dd404afce99daad1a6aa042156e`, open
-pilot PR #1 `7905dc2b30ad9c05436f4db4a03d9cfe34224ffc`, video PR #2
-`448987cc64d01e6162614eedfc831b9c3172e981`. Read current main/pilot README,
-AGENTS, ROADMAP, source/concept registries; current video README/status,
-lesson data, storyboard and VTT. No new video PR comments. Relevant local
-handoff inputs matched the freshly inspected remote source before edits.
-
-Added `fft-latency/REVIEW.md`: tablet-readable exact caption transcript,
-eight-shot review table, assumptions and arithmetic, draft title/description,
-source/credit links, feedback template and deliberately unchecked release gates.
-Linked it from `videos/README.md`. Added two regression tests to `test_video.py`
-for transcript/timing freshness and draft/gate preservation. No renderer,
-lesson, numerical model, dependency or audio was changed.
-
-Validation: 11 tests pass in 55.787 seconds, including all 3,840 frame checks
-across the two existing scenarios. After removing Markdown hard-break trailing
-spaces, the two handoff-specific tests were rerun and pass. Manually inspected
-the complete Markdown handoff for script, timing, arithmetic and draft labels.
-FFTW's primary accuracy notes and the original 3Blue1Brown Fourier lesson
-were retrieved on 30 October 2026 for source/credit verification. No quotes,
-third-party footage, music or voices are used. No research conclusions added.
-
-Render status: no new render needed or claimed; this handoff describes v4,
-80.000 seconds, silent, SHA256
-`2035c73833e041e6eee7317705139660cfdc2c68c11907c435b4d14ec39abd37`.
-The existing review MP4 is not republished or replaced for a documentation change.
-No full human playback or actual-tablet accessibility review is marked complete.
-
-Next bounded step: perform a read-only publication-readiness check of the
-pilot's Pages/Actions state and the end-card call-to-action; if not live, keep
-the explicit placeholder and record the exact missing gate. Do not enable
-Pages or alter settings without approval. Incorporate any Karin feedback
-before producing another cosmetic render. Full review, audio choice, live
-lesson URL and explicit publication approval remain release blockers, not
-technical-render blockers. No merge, public upload, purchase, account change
-or new automation performed. Other agents' files remain untouched.
-
-## 30 October 2026 · FFT/latency visual draft v4
-
-**State:** reusable-model/code increment with rerendered original review pilot;
-not a new episode or approved public release.
-
-### Retrieved state and files
-
-Fresh main `c9fdf98729379dd404afce99daad1a6aa042156e`; open pilot PR #1
-at `7905dc2b30ad9c05436f4db4a03d9cfe34224ffc`; video PR #2 at
-`0aaa36497a78ccdd03306dada72c324f9507e04d` before this increment. Read
-remote main/pilot README, AGENTS, ROADMAP, sources, concept links and pilot
-notebook; then video README/status/render/tests/data. No new PR #2 comments.
-Local editable video sources matched the remote head before edits.
-All modifications remain under `videos/` on `codex/video-fft-latency`.
-
-Added `lesson_model.py` and `fft-latency/scenarios/half-share.json`; changed
-lesson templates, renderer, tests, generated VTT, README and this log.
-Numeric captions/labels now share exact rational calculations; bar lengths
-scale against the baseline, rather than a fixed 100 ms assumption.
-Added input/precision guards and exact-versus-rounded quotient notation.
-The public pilot stays 100 → 90 ms; alternate 200 → 125 ms is only a reuse test.
-
-### Verification
-
-- Initial new text-capture test sampled the second result cue rather than its
-  sum cue, so its expectation failed. Corrected test sample to 28 s; no
-  production change was needed for that failure.
-- Final locked run from `videos/`: 9 tests pass in 23.461 seconds,
-  including arithmetic/text assertions and bar-color pixel
-  checks for the alternate scenario; VTT freshness; cue/focus synchronization;
-  invalid/rounded-input guards; all 3,840 frames across both scenarios fit.
-- A verification invocation from the repo root failed to import `test_video`;
-  rerunning from the documented `videos/` directory passed. No dependency fix
-  or project-wide environment change was needed. Whitespace checks pass.
-- Full original pilot render `out/v4/fft-latency-draft.mp4`: H.264, 720p,
-  24 fps, 1,920 frames, 80.000 s, 694,441 bytes, deliberately no audio.
-- Full encoded-file decode succeeds; extracted original result frame at 28 s.
-  Original formula and alternate formula/bar/ceiling stills inspected, with
-  correct 125 ms / 1.60× / 2.00× alternate results and no visible clipping.
-- Alternate CLI still export succeeds; no alternate full MP4 is claimed.
-- Original MP4 SHA256:
-  `2035c73833e041e6eee7317705139660cfdc2c68c11907c435b4d14ec39abd37`.
-- Python's official Fraction docs and FFmpeg legal page checked on 30 October
-  2026. Existing Python/Pillow/FFmpeg tool choice and dependency lock retained;
-  no paid service, new package, downloaded asset or redistributed binary.
-- No notebook, source registry, research conclusion, public upload or merge
-  changed. Open Notebook deployment and Pages availability remain unverified.
-
-### Next bounded step / exact remaining gates
-
-Before adding another topic, prepare an editorial handoff for this pilot:
-plain script, shot-level review checklist and draft description/source links,
-all explicitly marked for Karin's approval. These can be reviewed on a tablet
-without running the renderer. Publication still needs full human/tablet playback,
-audio-format decision and verified live Marimo link. No technical render blocker.
-
-## 29 October 2026 · FFT/latency visual draft v3
-
-**State:** updated rendered review draft; no publication approval claimed.
-
-### Retrieved state
-
-- Fresh main remains `c9fdf98729379dd404afce99daad1a6aa042156e`.
-- Open PR #1 remains at `7905dc2b30ad9c05436f4db4a03d9cfe34224ffc`;
-  video PR #2 at `e1aba4305ab5cc7e031b1e47e870db80f757dbfc` before this increment.
-- Read current remote README, pilot AGENTS/ROADMAP/source and concept registries,
-  video README/status/render/data/tests. PR #2 has no review comments.
-- Editable local source files matched the inspected remote head before edits.
-  Continuing the same dedicated branch; no changes outside `videos/`.
-
-### Bounded changes
-
-- Opening now asks the question instead of displaying a not-equal answer during
-  the prediction pause. The mathematical conclusion is unchanged.
-- Four distinct 3-second captions now each have one outlined, labelled focus
-  card. Card content moved into lesson data; muted cards remain legible.
-- Added shared `cue_at()` timing for captions and attention cues, pixel-level
-  focus tests at incoming/outgoing boundaries and VTT freshness regression test.
-- Updated lesson JSON, renderer, tests, regenerated VTT, storyboard, README and
-  this status log. No new external assets/dependencies or narration.
-
-### Validation actually completed
-
-- Same pinned Pillow 12.3.0/uv lock; 6 unittest tests pass in 12.759 seconds,
-  including all 1,920 frame text-fit checks and caption reading-rate guard.
-- Full render: `uv run --locked python render.py --out out/v3` succeeds.
-- FFprobe: H.264, 1280×720, 24 fps, 1,920 frames, 80.000 seconds,
-  672,514 bytes, deliberately no audio.
-- Full encoded video decodes without reported errors. Inspected opening and
-  card stills plus four encoded samples from 49–61 seconds: focus progresses
-  complexity, stability, latency, readiness with its matching caption; no
-  visible clipping. These are sampled checks, not full human playback review.
-- New MP4 SHA256:
-  `478ac6d896bb557dad694c1cd1e8ff4de90d76fc10e3c080fbb937a96b40cebd`.
-- Output remains ignored, not committed. Updating the existing review-copy
-  identity preserves the prior version. Nothing uploaded to a public platform.
-- Pillow drawing/docs/license rechecked; no renderer change or paid service.
-  The FFmpeg legal page timed out on recheck; the prior build/license caveat in
-  README remains unchanged. No binaries/fonts are redistributed.
-- No notebook modified; pilot/tablet/Pages validation is not reclassified as
-  complete. No research material or conclusions changed.
-
-### Next action and blockers
-
-Next code increment, if editorial feedback is not yet available: remove the
-remaining hard-coded numerical labels/scales and add a second synthetic
-parameter set to test reuse without caption/graphics contradictions.
-Release still requires full human/tablet playback review, the silent-versus-
-authorized-human-narration decision, a verified live lesson link and publication
-approval. Technical rendering is not blocked. PR #1 is still unmerged.
-
-## 29 October 2026 · FFT/latency visual draft v2
-
-**State:** rendered technical preview, not editorially approved or published.
-
-### Retrieved state and provenance
-
-- Fresh remote `main`: `c9fdf98729379dd404afce99daad1a6aa042156e`.
-- Only open PR at retrieval: #1, head
-  `7905dc2b30ad9c05436f4db4a03d9cfe34224ffc` (unmerged).
-- Read main README and PR-head README, AGENTS, ROADMAP, source/concept registries
-  and `apps/fft_and_latency.py`. No prior video status/branch existed.
-- Dedicated branch `codex/video-fft-latency` starts from main; all changes
-  confined to `videos/`. PR #1 and research conclusions are untouched.
-- No Open Notebook deployment assumed. No private notes, telemetry or credentials.
-
-### Delivered files
-
-Python renderer/reusable components; lesson/scene data; script in caption data;
-storyboard; WebVTT captions; README with commands, provenance and license notes;
-exact Pillow dependency + uv lock; tests; this log.
-Generated MP4 and eight review stills live in ignored `videos/out/v2/` locally,
-not as binary files in the source PR. A review copy is delivered separately.
-
-### Validation actually completed
-
-- `uv lock`, `uv sync --locked`: successful. Pillow 12.3.0, Python 3.12.14.
-- `uv run --locked python -m unittest test_video -v`: 4 tests pass (22.817 s).
-  Includes 1,920 frame render/text-fit checks, arithmetic, scene/caption coverage,
-  <=21 caption characters/second and boundary/glyph smoke checks.
-- First test caught overflowing intermediate decimal labels; display rounding
-  repaired. Visual inspection caught exact-equals on a rounded quotient; changed
-  to approximation sign, separated variable definitions and rerendered v2.
-- `uv run --locked python render.py --out out/v2`: successful.
-- FFprobe: H.264, 1280×720, 24 fps, 1,920 frames, 80.000 s, 650,856 bytes,
-  no audio stream (deliberate).
-- Full encoded-file FFmpeg decode to null: successful, no reported errors.
-- Inspected all eight scene midpoint stills (across v1/v2) and v2 encoded frame
-  at 35 s: text/notation/bars readable, no visible clipping. This is sampled
-  visual QA, not a complete human playback review or accessibility certification.
-- MP4 SHA256:
-  `222507bf0c654a8d120688a9580ef5f8fdeea3a64182cd61e34224609f906646`.
-- Captions burned in from canonical cue data; separate VTT from the same data.
-  No speech exists, so audio synchronization is not yet applicable.
-- `git diff --check`: clean. No Marimo notebook modified; notebook integration
-  still depends on unmerged PR #1 and unverified Pages/tablet checks.
-
-### Next bounded increment / exact remaining gates
-
-1. Review complete playback and scene transitions at tablet size; improve pace
-   and the four-question card if comprehension needs more breathing room.
-2. Karin chooses silent version or an authorized human narration; record and
-   retime captions if narration is chosen. No fabricated/cloned voice.
-3. Replace repository-path call to action with a verified published Marimo URL
-   once the separate pilot clears its gates.
-
-No technical render blocker remains. Outstanding release gates: human editorial/
-mathematical review, real tablet usability, final audio decision, verified lesson
-link and explicit publication approval. No uploads, merges, paid services,
-account changes or new automations performed.
+Current review: [the complete source-only draft](fft-latency/SOURCE_PLAYBACK_REVIEW.md).
+It remains unadopted and unapproved. History is retained in the
+[10–12 December archive](STATUS_2026-12-10_2026-12-12.md),
+[7–9 December archive](STATUS_2026-12-07_2026-12-09.md),
+[29 November–6 December archive](STATUS_2026-11-29_2026-12-06.md), and
+[archive through 28 November](STATUS_ARCHIVE.md). Those dated records are
+not the current review request.
+
+## 16 December 2026 · morning, pause at the editorial decision gate
+
+Source: current PR #4 head 3519270cb664d2f04257371147079577997114ab,
+read through the configured GitHub connection. Read main/video README,
+current status and exact-copy manifest/resolved lesson; retained #1 contributor
+instructions/roadmap at unchanged 7905dc2b. Root/video instruction files absent.
+#1–4 remain open/unmerged. #4 comments/reviews and issue #5 comments empty;
+all three issue decisions remain unchecked. No approval inferred.
+
+The first milestone is NOT finished: complete intended-device feedback,
+source-only ending/route adoption and silent-versus-human-audio direction
+require Karin's decisions in [issue #5](https://github.com/jeunjetta/math-in-context-/issues/5).
+Further unreviewed variants, helper documents or cosmetic maintenance would
+not resolve those gates. Unattended video runs are now paused at this human
+decision dependency; existing prompt/schedule retained for later resumption.
+Only the video task was paused, not Navier–Stokes or other project tasks.
+No new automation, issue, draft, tool selection or external publication.
+
+Resumption: record actionable playback feedback/route/audio direction in
+issue #5, or an explicit scope decision, then ask to resume video work.
+A comment will NOT automatically restart the paused task. If the movie is
+unavailable, record that access gap; links in the issue do not supply media.
+On resumption, inspect fresh issue/PR state and implement ONE observed fix
+or controlled candidate/caption/package reconciliation. No auto-adoption.
+
+Validation: issue/PR feedback fetched live; paused task identity matched its
+video title/prompt/schedule and disabled state was read back. Prompt/schedule
+unchanged. Manifest remains false-approval, same 80s/silent 732,406-byte copy
+and reference hash 790584a85d73529c882106a0202a26fbdd512018433441d8088f5ad069dbeb5e;
+resolved synthetic inputs remain 100/20/2, giving 90 ms. These are source/
+state checks, NOT a new movie read, test-suite, encode/decode/frame inspection,
+playback, speech-sync or browser/device review. Historic tests remain dated.
+Local TLS/browser-policy blockers were not retried/bypassed; no known technical
+movie-render blocker is claimed as the reason for this editorial pause.
+
+Repository change: videos/STATUS.md only on codex/video-teaser-pacing / PR #4;
+prior history preserved. Movie/captions/lesson/renderer/package, pins/lock,
+notebooks/research and archived receipts unchanged. Human math/editorial/rights,
+accessibility/text equivalence, parent reconciliation, authorized destination
+and exact-version publication approval remain open. No merge, upload/post,
+purchase, hosting/account change, private data or assumed deployment.
+
+## 15 December 2026 · evening, make the review entry point consistent
+
+Source: live PR #4 head 552d18da53b38bea658f6f362bcbd691c228e4a7;
+current connected repository snapshot, not a stale checkout. Read main/video
+README and status, #1 README/AGENTS/ROADMAP/registry/FFT source at unchanged
+7905dc2b, current rebuild note/receipt and open PRs. Root/video instruction
+files absent. #1–4 open/unmerged; #4 feedback empty. Issue #5 remains open
+with three unchecked decisions and no comments. No decision inferred.
+
+Bounded docs fix: videos/README.md now links issue #5 immediately after
+the review steps. Also corrects its reproduction summary: the 14 December
+MP4/captions/resolved lesson matched, but the new report's 7.1.6 tool-version
+fields differed from the historical 7.1.5 report. It no longer implies that
+both reports are byte-identical. Dated receipts and movie identity untouched.
+No new review document, duplicate issue, variant, helper, speech or adoption.
+
+Validation: fetched the issue target and dated rebuild receipt; reference
+movie hash/false approval and 7.1.6 strings agree with the dated note. Static
+checks pass for both new README passages, preserved review/access/approval
+language, relative link targets against the immutable tree and exact prior-
+content reconstruction. Expected two-file commit diff is checked before push. No local unit/full-suite, clone, new media read,
+render/decode/frame/playback/speech-sync or browser/device result claimed.
+Morning's TLS clone failure was not retried or bypassed; configured GitHub
+connection used for this docs-only change. No new tool/license selection.
+
+Files: videos/README.md and this log, on codex/video-teaser-pacing / PR #4.
+All production code/data/captions/movie, dependencies/lock, notebooks/research
+and archived evidence unchanged. Next: issue #5's intended-device feedback,
+route and audio decisions, then one observed fix or controlled reconciliation.
+Human math/editorial/rights, accessibility/text equivalence, parent/package,
+authorized destination and exact-version publication gates remain open.
+Browser-policy blocker unchanged/not retried; no known movie-render blocker.
+Nothing uploaded/posted/merged/purchased or deployed; no settings, credentials,
+private data, new automation or assumed Open Notebook deployment.
+
+## 15 December 2026 · morning, track the pending editorial decisions
+
+Source: live PR #4 head 6759397adfa719b5472cc55fae55e46a91819af0;
+read the current repository through the configured GitHub connection, not a
+stale checkout. Read main/video README, #1 README/AGENTS/ROADMAP/source
+registry/FFT notebook, current status, playback sheet and resolved lesson/
+render evidence. Root/video AGENTS/ROADMAP absent. #1–4 remain open/unmerged;
+#4 comments/reviews empty. All issues, open and closed, checked for duplication.
+
+Bounded coordination increment: [issue #5](https://github.com/jeunjetta/math-in-context-/issues/5)
+tracks one complete intended-device pass, source-only ending/route decision
+and silent-versus-human-audio direction. It links the EXISTING exact-copy
+worksheet/text alternative/rebuild evidence at this source snapshot. No new
+checklist document, variant, helper or film adoption. File-unavailable and
+hash-not-checked responses remain valid; repository links do not supply media.
+No assignee, deadline, labels or authorization inferred. Checkboxes are not
+publication approval. Next: record those decisions, then implement one observed
+fix or reconcile candidate/captions/package after an explicit route decision.
+
+Validation: connected issue readback equals submitted body; source links exist
+at the pinned tree. Reference movie hash/size/80s/no-audio/false-approval match
+the archived render manifest and playback sheet; resolved synthetic arithmetic
+still gives 80+20/2=90 ms. Historical 251-test/rebuild evidence remains dated,
+not a new run. Local clone failed TLS certificate verification; no verification
+setting or credential workaround was used. Continued via the existing GitHub
+connection. No local regression, render/decode/frame/playback/audio-sync or
+browser/device result is claimed. Status entry preserves prior log content.
+
+Repository file change: videos/STATUS.md only, on codex/video-teaser-pacing /
+PR #4; issue #5 is the separate tracked handoff. No movie/lesson/caption,
+renderer, dependency/lock, notebook/research or license/tool selection change.
+Human math/editorial/rights, accessible playback/text equivalence, audio/route,
+parent reconciliation, authorized destination and exact-version publication
+approval remain open. Browser-policy blocker unchanged/not retried; no known
+technical movie-render blocker. Nothing uploaded/posted/merged/purchased,
+no account/hosting or automation change, no assumed Open Notebook deployment.
+
+## 14 December 2026 · evening, keep the working handoff short
+
+Source: live PR #4 head a1682a927a05b933de449547045bd92b8ddb3e67;
+fresh clone on codex/video-teaser-pacing. Read main/video README, #1 README/
+AGENTS/ROADMAP/registry/FFT source, current status and open PRs. Root/video
+AGENTS/ROADMAP absent; #1–4 open/unmerged; #4 feedback empty. Morning's
+251-test exact-rebuild result remains dated evidence, not a new run here.
+
+Bounded maintenance: move six 10–12 December entries verbatim to
+STATUS_2026-12-10_2026-12-12.md and link it here. Keep the current review
+link and 13–14 December work in this shorter log. No further variant,
+exercise, helper, tool selection or claim added. Validate exact preservation,
+entry coverage, local links and focused public-package regressions.
+Validation: all 15,177 archived body bytes match the old six entries exactly;
+full prior status is reconstructible from retained current entries plus archive
+and the original split-boundary blank line. Initial checker omitted that
+separator; restoring it gives exact byte equality, with no missing entry.
+Both documents' local links resolve; no repository STATUS.md anchor links
+were found. Warning-strict test_package/test_source_only_review/
+test_descriptive_transcript: 21 tests pass in 0.301s; git diff --check clean.
+uv sync --locked retains Python 3.12.16/Pillow 12.3.0; no lock change.
+No full-suite or render/decode/frame/playback/audio-sync/browser claim this run.
+
+Files: this log and the new archive (both videos/ only). Movie, lesson,
+renderers, captions, package identities, dependencies/lock, notebooks and
+research unchanged. No licensing decision, new assets, voice, paid service,
+private/operator data, publication, merge, account/hosting change or automation.
+Next remains complete intended-device feedback for the exact source-only
+copy; keep/fix and route adoption need a human decision. Browser-policy
+blocker unchanged/not retried; no technical render blocker. All human math/
+editorial/rights, accessibility/text-equivalence, audio/route, parent/package,
+authorized destination and exact-version publication gates remain open.
+
+## 14 December 2026 · morning, reproduce the current copy across tool metadata drift
+
+Source: live PR #4 head 729e130e4a5c410ccc8aa711b28ab1891a79fef4;
+fresh clone on codex/video-teaser-pacing. Read main/video README, #1 README/
+AGENTS/ROADMAP/source registry/FFT notebook and current status/open PRs.
+Root/video AGENTS/ROADMAP absent; #1–4 remain open/unmerged; #4 feedback empty.
+No new lesson/variant/helper: selected full current-code regression and an
+actual reproduction of the existing full source-only copy.
+
+uv sync --locked created this checkout's environment; Python 3.12.16 /
+Pillow 12.3.0 imports checked locally. Hardlink-to-copy warning was harmless.
+Warning-strict full unittest discovery: 251 tests pass in 151.902s. Expected
+no-overwrite CLI errors in negative tests are not suite failures.
+source_only_review.py --out out/rebuild-20261214 succeeds; MP4 SHA256 remains
+790584a85d73529c882106a0202a26fbdd512018433441d8088f5ad069dbeb5e,
+732,406 bytes. VTT/resolved lesson byte-identical; all twelve render-source
+and both font hashes match. New render report differs ONLY in tools.ffmpeg
+and tools.ffprobe: system 7.1.6 versus archived 7.1.5. New report SHA256
+f64a7e6fbc3073bff41dc06a8e44ceae5dcda40c989ebb381039d9605a05058a.
+No archive replaced or claim that manifests are byte-identical.
+
+Fresh exact-copy verifier receipt records complete decode, all 1,920 frame
+timestamps, 80.000s, 24fps, 1280x720 H.264 and no audio. Assistant inspected
+six full-size decoded samples 840/1176/1248/1320/1392/1919: equation, four
+question focuses and final disclosure match; no clipping/focus-caption
+mismatch seen there. No full human playback, continuous-motion, reduced-size,
+device, comprehension or accessibility/equivalence pass. Speech synchronization
+is not applicable to this silent copy. Rebuild remains ignored/not redistributed.
+
+Bounded documentation improvement: CLEAN_REBUILD.md now separates today's
+matching movie from changed external-tool metadata and explains why exact
+render-report cmp differs without weakening movie identity gates. Retains
+the complete November record. New source-only-review/copy-check-20261214.json
+is generated by the existing verifier; this log is the third changed file.
+After additions, warning-strict test_verify_source_review/test_source_only_review/
+test_package: 22 tests pass in 0.533s; new receipt scope, local document links
+and git diff --check pass. No additional production code was introduced.
+No renderer/model/lesson/caption/movie source, dependency/lock, notebook or
+research change. Official Pillow/FFmpeg docs/legal checked; stable Pillow docs
+now describe 13, while pin remains 12.3.0. Its version-specific page retrieval
+failed; no license-change inference. Actual external GPL/libx264 build is
+not bundled, and existing font/codec/distribution caveats remain.
+
+Next: full intended-device feedback for the existing exact source-only copy,
+then one observed fix or adoption decision. Browser-policy blocker unchanged,
+not retried/bypassed; no technical render blocker. Human math/editorial/rights,
+text-equivalence/accessibility, audio/route choice, parent/package reconciliation,
+authorized destination and exact-version publication gates remain open. Nothing
+uploaded to YouTube, posted, merged, purchased or deployed; no account/hosting
+change, private data, assumed Open Notebook deployment or new automation.
+
+## 13 December 2026 · evening, one-time setup versus first-workload time
+
+Source: live PR #4 head 91d5524c16b1cb3b4f8e38bb48eb9d372f78cb06;
+fresh clone on codex/video-teaser-pacing. Read main/video README, #1 README/
+AGENTS/ROADMAP/source registry/FFT notebook, log and open PRs. Root/video
+AGENTS/ROADMAP absent; #1–4 open/unmerged; #4 feedback empty. Research untouched.
+
+Bounded content increment: optional unpublished SETUP_COST_CHECK.md + editable
+setup-cost-check.json. Same synthetic pilot: 90 ms reuse cost, 8 ms new setup
+paid once INSIDE the timed batch. Four workloads take 98,90,90,90 ms: 368 ms
+total / 92 ms mean, but the first remains 98 ms. Contrast recurring 8 ms:
+392 ms for four workloads. Original derivation, prediction/feedback, exact table,
+typed concept edges and explicit unchanged-accuracy/sequential/compatible-reuse
+assumptions. This is a separate after-video exercise, not another movie, a
+change to the crowded four-question scene, plan-reuse guarantee or adoption.
+
+Primary FFTW manual introduction and license page checked today. Planning /
+execution motivates the timing-region question, not the invented values or
+speedup. No vendor code, figure, benchmark, quote or binary copied; FFTW is
+not installed/linked/redistributed. Its GPL/alternative-commercial terms are
+linked, not assumed unrestricted. Existing renderer/font/codec caveats retained;
+no new tool choice, dependency/lock change, purchase, service or voice.
+
+Validation: four new exact-rational regressions bind the unapproved reference
+identity, table, per-workload list, one-time/recurring distinction and scope.
+Also 60 synthetic setup/count cases and a slower-first/faster-mean counterexample;
+finite checks support the displayed algebra, not hardware or learner evidence.
+Initial prose guard failed on a Markdown line break, corrected to normalize
+whitespace; no arithmetic discrepancy. uv sync --locked; Python 3.12.16 /
+Pillow 12.3.0 retained. DeprecationWarning-as-error test_setup_cost_check,
+test_overhead_check, test_amdahl_accounting, test_package: 24 tests pass in
+0.187s; git diff --check clean. No full-suite, new movie read/render/decode,
+frame/equation/clipping inspection, playback, audio-sync or browser/device claim.
+
+Files: fft-latency/SETUP_COST_CHECK.md, fft-latency/setup-cost-check.json,
+test_setup_cost_check.py, README.md and this log (all videos/). Frozen lesson,
+models/renderers/captions/movie, publication package and research unchanged.
+Next: human editorial review of this optional exercise alongside the exact full
+source-only movie, not expansion of the pilot without a decision. Intended-
+device/accessibility/text-equivalence, human math/editorial/rights, audio/route
+choice, parent/package reconciliation, authorized destination and exact-version
+publication approval remain open. Browser-policy blocker unchanged/not retried;
+no technical render blocker. No upload/post/merge, account/hosting change,
+private/operator data, assumed Open Notebook deployment or new automation.
+
+## 13 December 2026 · morning, exact-file keyboard-review handoff
+
+Source: live PR #4 head 88ea47e4824b46413e0f1b08295d15e4259d8bd4;
+fresh clone on codex/video-teaser-pacing. Read current main/video README,
+#1 README/AGENTS/ROADMAP/source registry/FFT notebook, log and open PRs.
+Root/video AGENTS/ROADMAP absent; #1–4 open/unmerged; #4 feedback empty.
+
+Selected pending keyboard check using the available sanctioned browser,
+without retrying the old local Chromium process/socket failure. Its documented
+shared directory received an exact copy of DESCRIPTIVE_TRANSCRIPT.html:
+11,489 bytes, SHA256 71395f86588094219fef37458882a47c562c63373826ba3b2712d6c5e7351855.
+Browser selection succeeded; local-file navigation was denied by URL policy
+before acquiring a document/tab: only HTTP/HTTPS are permitted. Stopped there;
+no alternate scheme/server, security setting or permission workaround. No DOM,
+focus, screenshot, reflow, keyboard, screen-reader or browser pass obtained.
+This is not an observed HTML defect or a technical movie-render blocker.
+
+Concrete partial increment: READING_KEYBOARD_REVIEW.md binds a short manual
+sequence and unanswered result template to that exact HTML; separates a local
+hash check from its printed reference, explains the long next-Tab jump to the
+first source link, and records the blocked attempt without clearing a gate.
+README links it. One new regression checks its exact hash/byte count and review
+limits. No production helper or renderer change. W3C G1 primary guidance checked
+today; source markup alone does not establish real focus movement.
+
+Validation: uv sync --locked (Python 3.12.16/Pillow 12.3.0 retained).
+Before additions, 25 focused tests pass in 0.194s. After additions,
+DeprecationWarning-as-error test_transcript_reading_view,
+test_descriptive_transcript, test_package: 26 tests pass in 0.167s;
+transcript_reading_view.py --check and git diff --check pass. No full-suite,
+new MP4 encode/decode/frame/equation inspection, playback or speech-sync claim.
+Files: fft-latency/READING_KEYBOARD_REVIEW.md, README.md,
+test_transcript_reading_view.py and this log (all videos/). HTML/lesson/captions,
+movie/audio, archived receipts, dependencies/lock, notebooks/research unchanged.
+
+Next: complete the worksheet in a permitted existing browser and full intended-
+device playback of the exact source-only movie. Browser URL policy is the exact
+blocker for THIS keyboard attempt; overall production is not fully blocked.
+Human math/editorial/rights, text-equivalence/accessibility review, audio/route
+choice, parent/package reconciliation, authorized destination and exact-version
+publication approval remain open. No upload/post/merge, account/hosting/security
+change, private/operator data, purchase, assumed deployment or new automation.

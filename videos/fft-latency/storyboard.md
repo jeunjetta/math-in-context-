@@ -1,5 +1,9 @@
 # Twice as fast. But only ten milliseconds saved?
 
+Historical v7 storyboard. For the current unadopted source-only review,
+use the separate [source edit map](SOURCE_EDIT_MAP.md), especially its
+70–80 s source-code ending. No storyboard pointer adopts a release route.
+
 80-second silent visual draft; captions are the canonical script. The video
 does not depend on the viewer knowing an FFT implementation.
 

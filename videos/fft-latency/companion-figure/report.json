@@ -1,0 +1,181 @@
+{
+  "status": "unadopted companion illustration",
+  "publication_approved": false,
+  "source_baseline": "7e53d578bf89b27664418099236d5b8ed56a1cff",
+  "reference_movie_sha256": "790584a85d73529c882106a0202a26fbdd512018433441d8088f5ad069dbeb5e",
+  "resolved_lesson_sha256": "b7bbd15d8b8eb88bd4325b8f9f010988f49c8ba56d706c7f837de35babed46d5",
+  "pillow": "12.3.0",
+  "media_opened": false,
+  "geometry": [
+    {
+      "y": 240,
+      "first": 200,
+      "other": 800,
+      "total": 1000
+    },
+    {
+      "y": 400,
+      "first": 100,
+      "other": 800,
+      "total": 900
+    }
+  ],
+  "text_boxes": [
+    {
+      "text": "MATH IN CONTEXT · DRAFT",
+      "bounds": [
+        80,
+        28,
+        475,
+        47
+      ],
+      "size": 26
+    },
+    {
+      "text": "Half the Fourier time. Not half the job.",
+      "bounds": [
+        80,
+        80,
+        1079,
+        125
+      ],
+      "size": 46
+    },
+    {
+      "text": "Fourier computation",
+      "bounds": [
+        116,
+        145,
+        400,
+        172
+      ],
+      "size": 28
+    },
+    {
+      "text": "Other work",
+      "bounds": [
+        556,
+        145,
+        713,
+        166
+      ],
+      "size": 28
+    },
+    {
+      "text": "BEFORE · 100 ms total",
+      "bounds": [
+        80,
+        192,
+        483,
+        216
+      ],
+      "size": 32
+    },
+    {
+      "text": "20 ms",
+      "bounds": [
+        84,
+        263,
+        172,
+        282
+      ],
+      "size": 26
+    },
+    {
+      "text": "80 ms",
+      "bounds": [
+        304,
+        263,
+        399,
+        283
+      ],
+      "size": 28
+    },
+    {
+      "text": "AFTER · 90 ms total",
+      "bounds": [
+        80,
+        352,
+        434,
+        376
+      ],
+      "size": 32
+    },
+    {
+      "text": "10 ms",
+      "bounds": [
+        84,
+        423,
+        172,
+        442
+      ],
+      "size": 26
+    },
+    {
+      "text": "80 ms",
+      "bounds": [
+        204,
+        423,
+        299,
+        443
+      ],
+      "size": 28
+    },
+    {
+      "text": "10 ms saved · 10% less elapsed time",
+      "bounds": [
+        80,
+        510,
+        826,
+        545
+      ],
+      "size": 36
+    },
+    {
+      "text": "Overall speedup: 100 / 90 ≈ 1.11×, not 2×",
+      "bounds": [
+        80,
+        564,
+        771,
+        595
+      ],
+      "size": 32
+    },
+    {
+      "text": "Sequential work · same accuracy · no added overhead",
+      "bounds": [
+        80,
+        634,
+        734,
+        657
+      ],
+      "size": 24
+    },
+    {
+      "text": "Other work unchanged · synthetic, not a grid benchmark",
+      "bounds": [
+        80,
+        672,
+        764,
+        695
+      ],
+      "size": 24
+    }
+  ],
+  "font_sha256": {
+    "DejaVuSans.ttf": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e",
+    "DejaVuSans-Bold.ttf": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890"
+  },
+  "source_sha256": {
+    "companion_figure.py": "89717cc7a47eaf24704ac05b80c8d0d8244af8678cb0a23fe9e27e2bd5cfbf2f",
+    "fft-latency/companion-figure.json": "00f485632c1f453ec9c5ab16650ed52f640ff016f77766b37649f45ea0aab64f",
+    "lesson_model.py": "bb1dc4939db2806b136986f5f287f9d5ecea4f2b9d93336434c96ecde852bc5c",
+    "render.py": "186ca20d2a95d9cb10b728edecf786ddc5c47a7ac70ede9f0ae76df70b17b1f1",
+    "descriptive_transcript.py": "5fe8c8fe67c64a06ff41d414c8a4e05cf90123ab2bb51661c3eb9e3bc3b74fab"
+  },
+  "output_sha256": {
+    "figure-1280.png": "32bd2761d1d7b6fe4ab2355ab4082d09f550e683833a97ad1283987a5224fc84",
+    "figure-640.png": "f89db4cd40db98323787d7552dcd008d6d74e9825d7c8150c0ff87e5fd4b45f6",
+    "alt.txt": "afb605f69896d04c6b4540809b00e278e750c94ef94dd7d64558604425932f6e"
+  }
+}
