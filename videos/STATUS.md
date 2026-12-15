@@ -8,6 +8,41 @@ It remains unadopted and unapproved. History is retained in the
 [archive through 28 November](STATUS_ARCHIVE.md). Those dated records are
 not the current review request.
 
+## 15 December 2026 · evening, make the review entry point consistent
+
+Source: live PR #4 head 552d18da53b38bea658f6f362bcbd691c228e4a7;
+current connected repository snapshot, not a stale checkout. Read main/video
+README and status, #1 README/AGENTS/ROADMAP/registry/FFT source at unchanged
+7905dc2b, current rebuild note/receipt and open PRs. Root/video instruction
+files absent. #1–4 open/unmerged; #4 feedback empty. Issue #5 remains open
+with three unchecked decisions and no comments. No decision inferred.
+
+Bounded docs fix: videos/README.md now links issue #5 immediately after
+the review steps. Also corrects its reproduction summary: the 14 December
+MP4/captions/resolved lesson matched, but the new report's 7.1.6 tool-version
+fields differed from the historical 7.1.5 report. It no longer implies that
+both reports are byte-identical. Dated receipts and movie identity untouched.
+No new review document, duplicate issue, variant, helper, speech or adoption.
+
+Validation: fetched the issue target and dated rebuild receipt; reference
+movie hash/false approval and 7.1.6 strings agree with the dated note. Static
+checks pass for both new README passages, preserved review/access/approval
+language, relative link targets against the immutable tree and exact prior-
+content reconstruction. Expected two-file commit diff is checked before push. No local unit/full-suite, clone, new media read,
+render/decode/frame/playback/speech-sync or browser/device result claimed.
+Morning's TLS clone failure was not retried or bypassed; configured GitHub
+connection used for this docs-only change. No new tool/license selection.
+
+Files: videos/README.md and this log, on codex/video-teaser-pacing / PR #4.
+All production code/data/captions/movie, dependencies/lock, notebooks/research
+and archived evidence unchanged. Next: issue #5's intended-device feedback,
+route and audio decisions, then one observed fix or controlled reconciliation.
+Human math/editorial/rights, accessibility/text equivalence, parent/package,
+authorized destination and exact-version publication gates remain open.
+Browser-policy blocker unchanged/not retried; no known movie-render blocker.
+Nothing uploaded/posted/merged/purchased or deployed; no settings, credentials,
+private data, new automation or assumed Open Notebook deployment.
+
 ## 15 December 2026 · morning, track the pending editorial decisions
 
 Source: live PR #4 head 6759397adfa719b5472cc55fae55e46a91819af0;

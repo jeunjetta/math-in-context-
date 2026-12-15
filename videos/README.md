@@ -32,6 +32,11 @@ grant media access or imply a public video destination.
 3. Return the worksheet's timestamped feedback for that file: keep, one specific
    fix, or cannot assess. A review recommendation does not authorize publication.
 
+Record playback feedback, the source-only route decision and audio direction
+in [issue #5](https://github.com/jeunjetta/math-in-context-/issues/5).
+An issue response is not a movie-access link, candidate adoption or publication
+approval; use the worksheet's file-unavailable option when necessary.
+
 Prioritize 49–61 s (the four distinctions) and 70–80 s (the source-only ending).
 For editing/retiming reference, the [frame-exact source edit map](fft-latency/SOURCE_EDIT_MAP.md)
 and [JSON](fft-latency/source-edit-map.json) list the current eight scenes,
@@ -167,10 +172,12 @@ has been adopted or release gate cleared by moving these notes.
 
 ## Reproduce
 
-The [fresh-environment source-only rebuild](fft-latency/CLEAN_REBUILD.md)
-reproduces the existing MP4, manifest, captions and lesson byte-for-byte on
-the same host. It checks a new local environment, not cross-machine output
-or release approval; no new version of the movie is distributed.
+The [dated source-only rebuild checks](fft-latency/CLEAN_REBUILD.md)
+record exact MP4, caption and resolved-lesson reproduction on the same host.
+On 14 December, movie bytes still matched, but render-report tool-version
+fields changed from 7.1.5 to 7.1.6: that report was NOT byte-identical.
+These are dated technical checks, not cross-machine or release approval;
+no new version of the movie is distributed.
 
 From `videos/`, with Python 3.11–3.13, uv, FFmpeg (libx264 enabled) and
 DejaVu Sans installed:
